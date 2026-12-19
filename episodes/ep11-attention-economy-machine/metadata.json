@@ -1,0 +1,25 @@
+{
+  "episode": "ep11-attention-economy-machine",
+  "longform": {
+    "primaryTitle": "How Algorithms Turned Human Attention Into a $600 Billion Asset",
+    "abTitleVariants": [
+      "The $1 Trillion Machine Powered by Your Spare Seconds",
+      "Why 'Free' Feeds Make $425 Billion a Year From Two Companies"
+    ],
+    "description": "In 2024, global advertising crossed $1 trillion for the first time — hitting roughly $1.04 trillion, with digital formats clearing $600 billion years earlier. Just two companies — Alphabet ($264.6B) and Meta (~$160.9B) — pulled in over $425 billion from selling human attention.\n\nIn this 15-minute feature documentary from The Hidden Ledger, we trace Herbert Simon's 1971 attention prophecy, step inside a 100-millisecond real-time ad auction, expose B.F. Skinner's variable-ratio slot machine embedded in infinite scroll, audit the FY2024 Form 10-K filings of Alphabet, Meta, and Amazon ($56.2B retail media), and examine Europe's Digital Services Act, U.S. antitrust rulings, and Australia's 2024 under-16 ban.\n\nChapters:\n00:00 Cold Open: $1.04 Trillion for Your Eyes\n00:53 Act I: When Scarcity Flipped\n03:26 Act II: Inside the 100-Millisecond Auction\n05:58 Act III: The Slot Machine in Your Pocket\n08:31 Act IV: The Financial Architecture of Two Empires\n11:04 Act V: The Hidden Costs & Regulatory Pushback\n13:36 Epilogue: Reclaiming 365 Hours a Year\n\nSources:\n- GroupM This Year, Next Year Global Advertising Forecast (December 2024: $1.04T; ~41% triopoly share)\n- Alphabet Inc. FY2024 Annual Report (Form 10-K: $264.6B ads / $350B total revenue)\n- Meta Platforms, Inc. FY2024 Annual Report (Form 10-K: ~$160.94B ads / $164.50B total; 97.8% share)\n- Amazon.com, Inc. FY2024 Annual Report (Form 10-K: $56.2B ad services)\n- Herbert A. Simon — Designing Organizations for an Information-Rich World (1971)\n- B.F. Skinner / Ferster & Skinner — Schedules of Reinforcement (1957)\n- DataReportal Digital 2024 Global Overview Report (5.04B social identities; ~2h 23m daily average)\n- ISBA / PwC Programmatic Supply Chain Transparency Study (2020)\n- European Union Digital Services Act (Regulation (EU) 2022/2065)\n- U.S. v. Google LLC Memorandum Opinion (Aug. 5, 2024) & Australia Online Safety Amendment (2024)\n\n#attentioneconomy #algorithms #bigtech #economics #documentary #thehiddenledger",
+    "tags": [
+      "attention economy",
+      "how algorithms make money",
+      "digital advertising revenue",
+      "alphabet meta ad revenue",
+      "infinite scroll psychology",
+      "real time bidding auctions",
+      "tech documentary",
+      "hidden economics",
+      "digital services act",
+      "the hidden ledger"
+    ],
+    "thumbnailHeadline": "YOU ARE SOLD",
+    "thumbnailVisual": "Sleek dark obsidian portrait silhouette of a glowing smartphone casting golden auction ticker bars ('$0.08', '$425B', '$1.04T') across the outline of a human iris. Minimal bold serif headline 'YOU ARE SOLD' in crisp white and gold."
+  }
+}

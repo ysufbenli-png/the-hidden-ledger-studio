@@ -1,0 +1,129 @@
+{
+  "id": "s08-mcdonalds-real-estate",
+  "title": "McDonald's Isn't a Burger Company",
+  "format": "short",
+  "fps": 30,
+  "voice": "am_michael",
+  "showCaptions": true,
+  "seriesLabel": "THE HIDDEN LEDGER",
+  "scenes": [
+    {
+      "id": "hook",
+      "type": "hook-title",
+      "kicker": "HIDDEN BUSINESS MODEL",
+      "headline": "McDonald's Doesn't Sell Burgers",
+      "subheadline": "The Golden Arches sit on one of Earth's biggest real estate empires.",
+      "narration": "McDonald's isn't really a burger company. It's a global landlord that happens to sell fries.",
+      "durationSec": 4.4,
+      "accent": "gold",
+      "sfx": "sub-boom"
+    },
+    {
+      "id": "quote-sonneborn",
+      "type": "newspaper-quote",
+      "publication": "GRINDING IT OUT",
+      "dateLabel": "HARRY SONNEBORN, CFO",
+      "headline": "The Truth About the Arches",
+      "quote": "We are not technically in the food business. We are in the real estate business.",
+      "highlightText": "We are in the real estate business",
+      "narration": "As McDonald's first CFO famously put it: we aren't in the food business. We are in real estate.",
+      "durationSec": 5.0,
+      "accent": "gold",
+      "source": "Attributed to Harry Sonneborn via Ray Kroc Memoir",
+      "sfx": "paper"
+    },
+    {
+      "id": "stat-franchised",
+      "type": "kinetic-stat",
+      "label": "Stores Operated by Franchisees",
+      "value": 95,
+      "prefix": "~",
+      "suffix": "%",
+      "decimals": 0,
+      "caption": "Corporate owns or controls prime corners while franchisees run the grill.",
+      "comparisonPct": 95,
+      "comparisonLabel": "Share of global restaurants franchised",
+      "narration": "Roughly ninety-five percent of McDonald's restaurants are run by franchisees — not corporate employees.",
+      "durationSec": 4.9,
+      "accent": "green",
+      "source": "McDonald's FY2024 Form 10-K",
+      "sfx": "click"
+    },
+    {
+      "id": "split-roles",
+      "type": "split-compare",
+      "title": "Who Takes What Risk?",
+      "leftTitle": "Franchisee",
+      "leftValue": "Kitchen & Staff",
+      "leftDetail": "Pays labor, beef, electricity",
+      "rightTitle": "McDonald's HQ",
+      "rightValue": "Land & Rent",
+      "rightDetail": "Collects rent + sales royalty",
+      "narration": "The franchisee handles workers, beef, and fryers. Headquarters buys the corner lot and collects rent every month.",
+      "durationSec": 5.2,
+      "accent": "blue",
+      "sfx": "whoosh"
+    },
+    {
+      "id": "chart-rent",
+      "type": "animated-chart",
+      "chartType": "bar",
+      "title": "McDonald's Annual Revenue Mix ($B)",
+      "unitPrefix": "$",
+      "unitSuffix": "B",
+      "callout": "Rent Alone ≈ $10B/yr",
+      "data": [
+        { "label": "Company Stores", "value": 9.8, "highlight": false },
+        { "label": "Royalties & Fees", "value": 5.7, "highlight": false },
+        { "label": "Franchise Rent", "value": 10.0, "highlight": true }
+      ],
+      "narration": "Look at the ledger: McDonald's collects roughly ten billion dollars a year purely in rent from its franchisees.",
+      "durationSec": 5.3,
+      "accent": "gold",
+      "source": "McDonald's FY2024 Form 10-K (Approximate)",
+      "sfx": "whoosh"
+    },
+    {
+      "id": "phone-leverage",
+      "type": "phone-mockup",
+      "appName": "REAL ESTATE MOAT",
+      "badge": "COMPOUNDING ASSET",
+      "headline": "Burgers Fund the Mortgage",
+      "priceTag": "PRIME CORNERS",
+      "subline": "Each Big Mac pays down land in the busiest cities on Earth.",
+      "alertText": "When property rises, the franchisee's rent rises too.",
+      "narration": "Burgers just pay the mortgage. Decade after decade, McDonald's locks up the most valuable corners in town.",
+      "durationSec": 5.1,
+      "accent": "green",
+      "sfx": "click"
+    },
+    {
+      "id": "map-corners",
+      "type": "world-map",
+      "title": "Prime Corners on Every Continent",
+      "subtitle": "High-traffic urban real estate anchored by the arches",
+      "highlightCountries": ["840", "826", "250", "276", "392"],
+      "marker": {
+        "lon": -87.63,
+        "lat": 41.88,
+        "label": "CHICAGO HQ"
+      },
+      "narration": "From Chicago to London, Paris, Berlin, and Tokyo, the same landlord playbook runs like clockwork.",
+      "durationSec": 4.9,
+      "accent": "blue",
+      "source": "McDonald's Global Store Footprint",
+      "sfx": "whoosh"
+    },
+    {
+      "id": "closing",
+      "type": "hook-title",
+      "kicker": "THE HIDDEN LEDGER",
+      "headline": "Fries Flip. Land Compounds.",
+      "subheadline": "Follow The Hidden Ledger for hidden economics daily.",
+      "narration": "The burgers bring the cash flow. The dirt builds the empire. Follow The Hidden Ledger for hidden economics daily.",
+      "durationSec": 4.8,
+      "accent": "gold",
+      "sfx": "sub-boom"
+    }
+  ]
+}

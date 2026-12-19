@@ -1,0 +1,130 @@
+{
+  "id": "s10-bottled-water-markup",
+  "title": "How Tap Water Became a 2,000% Markup Empire",
+  "format": "short",
+  "fps": 30,
+  "voice": "am_michael",
+  "showCaptions": true,
+  "seriesLabel": "THE HIDDEN LEDGER",
+  "scenes": [
+    {
+      "id": "hook",
+      "type": "hook-title",
+      "kicker": "HIDDEN MARKUPS",
+      "headline": "The 2,000% Tap Water Empire",
+      "subheadline": "You're mostly buying plastic, branding, and convenience.",
+      "narration": "Bottled water might be the single greatest marketing victory in modern economics.",
+      "durationSec": 4.2,
+      "accent": "blue",
+      "sfx": "sub-boom"
+    },
+    {
+      "id": "split-gallon",
+      "type": "split-compare",
+      "title": "Price Per Gallon (Illustrative)",
+      "leftTitle": "U.S. Tap Water",
+      "leftValue": "< $0.01",
+      "leftDetail": "Delivered straight to your sink",
+      "rightTitle": "Single Bottle",
+      "rightValue": "~$11+",
+      "rightDetail": "If $1.50 per 16.9 oz bottle",
+      "narration": "In the US, tap water runs under a penny a gallon. A single convenience-store bottle averages over eleven dollars a gallon.",
+      "durationSec": 5.3,
+      "accent": "red",
+      "source": "U.S. EPA Avg / Illustrative Retail Calculation",
+      "sfx": "whoosh"
+    },
+    {
+      "id": "stat-market",
+      "type": "kinetic-stat",
+      "label": "Global Bottled Water Market",
+      "value": 300,
+      "prefix": "$",
+      "suffix": "B+",
+      "decimals": 0,
+      "caption": "Consumers spend hundreds of billions yearly on packaged water.",
+      "comparisonPct": 100,
+      "comparisonLabel": "Built on convenience & brand trust",
+      "narration": "Yet consumers around the world now spend over three hundred billion dollars every year on bottled water.",
+      "durationSec": 5.0,
+      "accent": "gold",
+      "source": "Grand View Research / Industry Estimates",
+      "sfx": "click"
+    },
+    {
+      "id": "quote-label",
+      "type": "newspaper-quote",
+      "publication": "LABEL DISCLOSURE",
+      "dateLabel": "PURIFIED WATER",
+      "headline": "Not Every Bottle Comes From a Glacier",
+      "quote": "Major purified water brands openly state on their labels that their source is a public water supply, filtered and remineralized before bottling.",
+      "highlightText": "their source is a public water supply",
+      "narration": "Check the label on purified water. Major brands openly admit it starts in a public municipal supply.",
+      "durationSec": 5.2,
+      "accent": "blue",
+      "source": "FDA Bottled Water Labeling / Brand Disclosures",
+      "sfx": "paper"
+    },
+    {
+      "id": "chart-breakdown",
+      "type": "animated-chart",
+      "chartType": "bar",
+      "title": "Inside a $1.50 Bottle (Illustrative)",
+      "unitPrefix": "$",
+      "unitSuffix": "",
+      "callout": "The Water Costs Almost $0",
+      "data": [
+        { "label": "Water Itself", "value": 0.01, "highlight": false },
+        { "label": "Bottle & Ship", "value": 0.35, "highlight": false },
+        { "label": "Brand & Retail", "value": 1.14, "highlight": true }
+      ],
+      "narration": "Inside a dollar-fifty bottle, the water costs fractions of a cent. Plastic, trucking, and brand markup eat the rest.",
+      "durationSec": 5.3,
+      "accent": "gold",
+      "source": "Illustrative Bottled Water Cost Breakdown",
+      "sfx": "whoosh"
+    },
+    {
+      "id": "phone-fear",
+      "type": "phone-mockup",
+      "appName": "MARKETING LEVER",
+      "badge": "PORTABLE SAFETY",
+      "headline": "Selling Peace of Mind",
+      "priceTag": "2,000%+ MARKUP",
+      "subline": "Crisp labels turned an everyday utility into a grab-and-go status habit.",
+      "alertText": "You're paying for refrigeration, fear, and a bottle cap.",
+      "narration": "You aren't buying mountain purity. You're buying cold refrigeration, a screw cap, and instant convenience.",
+      "durationSec": 5.1,
+      "accent": "red",
+      "sfx": "click"
+    },
+    {
+      "id": "map-consumption",
+      "type": "world-map",
+      "title": "A Global Packaging Habit",
+      "subtitle": "Major bottled water producers and consumer markets",
+      "highlightCountries": ["840", "250", "380", "276", "392"],
+      "marker": {
+        "lon": 6.14,
+        "lat": 46.2,
+        "label": "ALPINE BRANDS"
+      },
+      "narration": "From alpine brands in Europe to mega-bottlers in America and Japan, packaging turned free flow into billions.",
+      "durationSec": 5.0,
+      "accent": "blue",
+      "source": "Global Beverage Market Reports",
+      "sfx": "whoosh"
+    },
+    {
+      "id": "closing",
+      "type": "hook-title",
+      "kicker": "THE HIDDEN LEDGER",
+      "headline": "You Bought the Bottle. Not the Water.",
+      "subheadline": "Follow The Hidden Ledger for hidden economics daily.",
+      "narration": "Next time grab a reusable flask. Follow The Hidden Ledger for hidden economics daily.",
+      "durationSec": 4.6,
+      "accent": "gold",
+      "sfx": "sub-boom"
+    }
+  ]
+}

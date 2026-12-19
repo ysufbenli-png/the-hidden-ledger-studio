@@ -1,0 +1,1586 @@
+{
+  "id": "ep09-longform",
+  "title": "How a Simple Metal Box Built the Modern Global Economy",
+  "format": "longform",
+  "fps": 30,
+  "voice": "am_michael",
+  "showCaptions": true,
+  "seriesLabel": "THE HIDDEN LEDGER",
+  "scenes": [
+    {
+      "id": "co-01-hook",
+      "type": "hook-title",
+      "kicker": "DOCUMENTARY · EPISODE 09",
+      "headline": "How a Simple Metal Box Built the Modern Global Economy",
+      "subheadline": "Not a microchip. Not an algorithm. One steel rectangle that rewired every supply chain on Earth.",
+      "narration": "Look around the room right now. Your shirt, your desk, your phone—almost every physical object near you crossed an ocean inside one corrugated steel rectangle.",
+      "durationSec": 10.4,
+      "accent": "gold",
+      "sfx": "sub-boom"
+    },
+    {
+      "id": "co-02-ocean-stat",
+      "type": "kinetic-stat",
+      "label": "Global Trade Volume Carried by Sea",
+      "value": 80,
+      "prefix": ">",
+      "suffix": "%",
+      "decimals": 0,
+      "caption": "Over four-fifths of all physical merchandise traded worldwide still travels by ocean.",
+      "comparisonPct": 80,
+      "comparisonLabel": "Share of global trade volume riding on ships",
+      "narration": "Despite satellites and cargo jets, over eighty percent of global trade volume still travels by sea, packed neatly inside a single standardized metal box invented in 1956.",
+      "durationSec": 10.5,
+      "accent": "blue",
+      "source": "UN Trade and Development (UNCTAD) Review of Maritime Transport",
+      "sfx": "whoosh"
+    },
+    {
+      "id": "co-03-cost-split",
+      "type": "split-compare",
+      "title": "Port Loading Cost per Ton (1956)",
+      "leftTitle": "Break-Bulk Cargo",
+      "leftValue": "$5.86",
+      "leftDetail": "Hand-stacked sacks, barrels, weeks stuck in port",
+      "rightTitle": "Ideal X Box",
+      "rightValue": "$0.16",
+      "rightDetail": "Crane-lifted detachable steel trailer bodies",
+      "narration": "Before that box, loading loose cargo onto a freighter cost nearly six dollars a ton. One stubborn trucking entrepreneur cut that bill below sixteen cents overnight.",
+      "durationSec": 10.4,
+      "accent": "gold",
+      "source": "Port of Newark / Ideal X Historical Cost Records (1956)",
+      "sfx": "click"
+    },
+    {
+      "id": "co-04-quote-trade",
+      "type": "newspaper-quote",
+      "publication": "ECONOMIC HISTORY STUDY",
+      "dateLabel": "BERNHOFEN ET AL.",
+      "headline": "Bigger Than Every Free-Trade Agreement Combined",
+      "quote": "Empirical economists found that containerization acted as a larger driver of bilateral global trade growth than every tariff cut and bilateral trade agreement signed in the twentieth century.",
+      "highlightText": "larger driver of bilateral global trade growth",
+      "narration": "Historians credit politicians and trade treaties for globalization. Economists proved something far stranger: one metal box expanded world trade more than every tariff cut combined.",
+      "durationSec": 10.7,
+      "accent": "green",
+      "source": "Bernhofen, El-Sahli & Kneller (2016), Journal of International Economics",
+      "sfx": "paper"
+    },
+    {
+      "id": "co-05-phone-penny",
+      "type": "phone-mockup",
+      "appName": "GLOBAL CHECKOUT RECEIPT",
+      "badge": "INVISIBLE FREIGHT",
+      "headline": "Trans-Pacific Shipping on a $30 Shirt",
+      "priceTag": "~$0.10",
+      "subline": "Illustrative ocean freight share inside a normal container load",
+      "alertText": "Crossing 6,000 miles of ocean costs less than driving across town",
+      "narration": "Today, hauling a cotton shirt six thousand miles across the Pacific costs roughly ten cents. This is the hidden ledger of the container shipping empire.",
+      "durationSec": 10.2,
+      "accent": "gold",
+      "source": "Illustrative Per-Unit Container Freight Allocation",
+      "sfx": "click"
+    },
+    {
+      "id": "a1-00-card",
+      "type": "chapter-card",
+      "chapterNumber": "ACT I",
+      "title": "The Trucker Who Hated Waiting",
+      "subtitle": "How one man’s fury over dockyard chaos ended five thousand years of hand-loaded trade.",
+      "narration": "Act one: the chaotic world before the shipping container existed.",
+      "durationSec": 4.9,
+      "accent": "gold",
+      "sfx": "whoosh"
+    },
+    {
+      "id": "a1-01-breakbulk-quote",
+      "type": "newspaper-quote",
+      "publication": "MARITIME HISTORY ARCHIVE",
+      "dateLabel": "PRE-1956",
+      "headline": "Five Thousand Years of Loading Cargo by Hand",
+      "quote": "From Phoenician galleys to 1950s steamships, break-bulk shipping required dock gangs to hoist individual crates, barrels, coffee sacks, and lumber one net at a time.",
+      "highlightText": "hoist individual crates, barrels, coffee sacks, and lumber",
+      "narration": "For five thousand years, ocean freight barely changed. Whether Roman grain or 1950s steel parts, gangs of workers hoisted every crate, sack, and barrel individually by hand.",
+      "durationSec": 10.7,
+      "accent": "blue",
+      "source": "Marc Levinson, The Box (Princeton University Press)",
+      "sfx": "paper"
+    },
+    {
+      "id": "a1-02-idle-stat",
+      "type": "kinetic-stat",
+      "label": "Time Ships Spent Sitting Idle in Port",
+      "value": 50,
+      "prefix": "~",
+      "suffix": "%+",
+      "decimals": 0,
+      "caption": "Break-bulk freighters routinely spent half or more of their working lives tied to piers.",
+      "comparisonPct": 55,
+      "comparisonLabel": "Expensive steel ships earning zero while being hand-packed",
+      "narration": "Ships didn’t earn money tied to docks, yet break-bulk loading moved painfully slow. Ocean freighters routinely sat idle at port for half their entire working lives.",
+      "durationSec": 10.5,
+      "accent": "red",
+      "source": "Maritime Economic History / Marc Levinson, The Box",
+      "sfx": "whoosh"
+    },
+    {
+      "id": "a1-03-split-chaos",
+      "type": "split-compare",
+      "title": "The Hidden Tax of Break-Bulk Docks",
+      "leftTitle": "Pilferage & Shrinkage",
+      "leftValue": "Rampant",
+      "leftDetail": "Open wooden crates invited easy theft on dark piers",
+      "rightTitle": "Damage & Delays",
+      "rightValue": "Weeks Lost",
+      "rightDetail": "Rain, shifting seas & hand-repacking broke fragile goods",
+      "narration": "Ports leaked fortunes through breakage, storms, and rampant theft. Dockworkers joked that a longshoreman’s unofficial wage always included a loose bottle of whiskey off the ship.",
+      "durationSec": 10.6,
+      "accent": "red",
+      "source": "Historical Port Insurance & Maritime Labor Records",
+      "sfx": "click"
+    },
+    {
+      "id": "a1-04-mclean-hook",
+      "type": "hook-title",
+      "kicker": "MALCOM McLEAN",
+      "headline": "An Outsider Reinvents the Ocean",
+      "subheadline": "Why a North Carolina trucker saw what century-old shipping dynasties missed.",
+      "narration": "The breakthrough didn’t come from London shipowners or naval architects. It came from Malcom McLean, a North Carolina entrepreneur who started hauling cotton with one secondhand truck.",
+      "durationSec": 10.3,
+      "accent": "gold",
+      "source": "North Carolina Business History / Levinson, The Box",
+      "sfx": "sub-boom"
+    },
+    {
+      "id": "a1-05-hoboken-map",
+      "type": "world-map",
+      "title": "New Jersey: Birthplace of Modern Trade",
+      "subtitle": "Frustrations at Hoboken & Port Newark docks sparked the intermodal revolution",
+      "highlightCountries": [
+        "840"
+      ],
+      "marker": {
+        "lon": -74.15,
+        "lat": 40.68,
+        "label": "PORT NEWARK, NJ"
+      },
+      "narration": "Waiting hours along New Jersey piers to watch cotton bales hand-transferred onto ships, McLean asked an obvious question: why unload the truck at all? Lift the box.",
+      "durationSec": 10.4,
+      "accent": "blue",
+      "source": "Port Newark / Hoboken Trucking History (1937–1956)",
+      "sfx": "whoosh"
+    },
+    {
+      "id": "a1-06-icc-rule",
+      "type": "split-compare",
+      "title": "The Regulatory Wall McLean Smashed",
+      "leftTitle": "U.S. ICC Rules (1955)",
+      "leftValue": "Blocked",
+      "leftDetail": "Trucking companies legally barred from owning ship lines",
+      "rightTitle": "McLean’s Bold Gamble",
+      "rightValue": "Sell Trucking",
+      "rightDetail": "Sold McLean Trucking & bought Pan-Atlantic Steamship",
+      "narration": "Federal regulators barred trucking companies from owning ocean vessels. So in 1955, McLean bet everything: he sold his trucking empire and bought an aging steamship line.",
+      "durationSec": 10.6,
+      "accent": "gold",
+      "source": "Interstate Commerce Commission / Sea-Land Corporate History",
+      "sfx": "click"
+    },
+    {
+      "id": "a1-07-tantlinger-quote",
+      "type": "newspaper-quote",
+      "publication": "ENGINEERING PATENT RECORD",
+      "dateLabel": "1956",
+      "headline": "Keith Tantlinger Invents the Twistlock Corner",
+      "quote": "Engineer Keith Tantlinger designed reinforced container frames fitted with forged corner castings and twistlocks, allowing heavy boxes to be stacked safely on storm-tossed ocean decks.",
+      "highlightText": "forged corner castings and twistlocks",
+      "narration": "To make stacking survive violent Atlantic storms, McLean hired engineer Keith Tantlinger. Together they perfected the steel corner casting and twistlock—the mechanical heart of modern trade.",
+      "durationSec": 10.7,
+      "accent": "blue",
+      "source": "Keith Tantlinger / U.S. Container Corner Fitting Patents",
+      "sfx": "paper"
+    },
+    {
+      "id": "a1-08-idealx-stat",
+      "type": "kinetic-stat",
+      "label": "Aluminum Boxes Aboard the Ideal X",
+      "value": 58,
+      "prefix": "",
+      "suffix": " boxes",
+      "decimals": 0,
+      "caption": "Maiden container voyage sailed from Port Newark to Houston on April 26, 1956.",
+      "comparisonPct": 24,
+      "comparisonLabel": "Tiny prototype compared to 24,000+ TEU mega-ships today",
+      "narration": "On April twenty-sixth, 1956, a converted World War Two oil tanker named Ideal X steamed out of Port Newark carrying fifty-eight aluminum trailer bodies bolted on deck.",
+      "durationSec": 10.8,
+      "accent": "gold",
+      "source": "Port of Newark Historical Records (April 26, 1956)",
+      "sfx": "sub-boom"
+    },
+    {
+      "id": "a1-09-cost-chart",
+      "type": "animated-chart",
+      "chartType": "bar",
+      "title": "1956 Loading Cost per Ton (USD)",
+      "unitPrefix": "$",
+      "unitSuffix": "",
+      "callout": "~97% Cost Collapse",
+      "data": [
+        {
+          "label": "Break-Bulk Avg.",
+          "value": 5.86,
+          "highlight": false
+        },
+        {
+          "label": "Ideal X (1956)",
+          "value": 0.16,
+          "highlight": true
+        }
+      ],
+      "narration": "Five days later in Houston, accountants stared in disbelief. Conventional loading cost five dollars eighty-six cents a ton. Ideal X loaded freight for under sixteen cents.",
+      "durationSec": 10.6,
+      "accent": "green",
+      "source": "Ideal X Cost Comparison Records / Levinson, The Box",
+      "sfx": "whoosh"
+    },
+    {
+      "id": "a1-10-route-map",
+      "type": "world-map",
+      "title": "The Five-Day Voyage That Shook Global Trade",
+      "subtitle": "Ideal X carried 58 boxes down the U.S. coast from Newark to Houston",
+      "highlightCountries": [
+        "840"
+      ],
+      "marker": {
+        "lon": -95.26,
+        "lat": 29.73,
+        "label": "PORT OF HOUSTON"
+      },
+      "narration": "It wasn’t even an international trip—just a five-day coastal hop from New Jersey to Texas. Yet by erasing ninety-seven percent of dock costs, geography died overnight.",
+      "durationSec": 10.3,
+      "accent": "gold",
+      "source": "Ideal X Maiden Voyage Route (1956)",
+      "sfx": "whoosh"
+    },
+    {
+      "id": "a1-11-union-shock",
+      "type": "split-compare",
+      "title": "The Human Cost on the Waterfront",
+      "leftTitle": "Before Containers",
+      "leftValue": "Massive Crews",
+      "leftDetail": "Over 100,000+ dockworkers across major U.S. ports",
+      "rightTitle": "After Cranes Arrived",
+      "rightValue": "Automated Piers",
+      "rightDetail": "A handful of crane operators replaced entire gangs",
+      "narration": "What thrilled executives terrified waterfront towns. Gantry cranes wiped out entire longshoreman livelihoods overnight, sparking fierce strikes along Brooklyn, Manhattan, and San Francisco piers.",
+      "durationSec": 10.4,
+      "accent": "red",
+      "source": "U.S. Waterfront Labor History (1956–1970)",
+      "sfx": "click"
+    },
+    {
+      "id": "a1-12-ilwu-quote",
+      "type": "newspaper-quote",
+      "publication": "WEST COAST LABOR ACCORD",
+      "dateLabel": "OCT 1960",
+      "headline": "Mechanization and Modernization Agreement Signed",
+      "quote": "Under union leader Harry Bridges, West Coast longshoremen traded work-rule resistance for hefty retirement funds and guaranteed pay protections as cranes reshaped Pacific docks.",
+      "highlightText": "traded work-rule resistance for hefty retirement funds",
+      "narration": "On the West Coast, union leader Harry Bridges cut a landmark 1960 deal. Rather than fight inevitable cranes, dockworkers secured generous buyouts, pensions, and modernization funds.",
+      "durationSec": 10.5,
+      "accent": "blue",
+      "source": "ILWU / PMA Mechanization & Modernization Agreement (1960)",
+      "sfx": "paper"
+    },
+    {
+      "id": "a1-13-manhattan-shift",
+      "type": "phone-mockup",
+      "appName": "PORT REAL ESTATE SHIFT",
+      "badge": "CITY TRANSFORMATION",
+      "headline": "Manhattan Piers Obsolete Within a Decade",
+      "priceTag": "MOVE WEST",
+      "subline": "Rail yards & asphalt staging replaced narrow brick finger piers",
+      "alertText": "Global cargo migrated to deepwater mega-terminals in New Jersey",
+      "narration": "Tight wooden finger piers along Manhattan suddenly couldn’t hold cranes or truck queues. Shipping abandoned dense city centers for vast asphalt terminals across Newark Bay and Oakland.",
+      "durationSec": 10.4,
+      "accent": "blue",
+      "source": "Port Authority of New York & New Jersey History",
+      "sfx": "click"
+    },
+    {
+      "id": "a1-14-fragmentation",
+      "type": "animated-chart",
+      "chartType": "bar",
+      "title": "Early Competing Container Lengths (Feet)",
+      "unitPrefix": "",
+      "unitSuffix": " ft",
+      "callout": "Incompatible Tower of Babel",
+      "data": [
+        {
+          "label": "Grace Line",
+          "value": 17,
+          "highlight": false
+        },
+        {
+          "label": "Matson",
+          "value": 24,
+          "highlight": false
+        },
+        {
+          "label": "Sea-Land",
+          "value": 35,
+          "highlight": true
+        },
+        {
+          "label": "ISO Future Std.",
+          "value": 40,
+          "highlight": false
+        }
+      ],
+      "narration": "Still, one fatal flaw threatened to strangle the revolution. Early carriers built mismatched boxes—seventeen feet, twenty-four feet, thirty-five feet—none fitting another company’s cranes or railcars.",
+      "durationSec": 10.6,
+      "accent": "red",
+      "source": "ISO Technical Committee 104 Historical Records",
+      "sfx": "whoosh"
+    },
+    {
+      "id": "a1-15-act1-bridge",
+      "type": "kinetic-stat",
+      "label": "Royalty McLean Charged for Corner Patents",
+      "value": 0,
+      "prefix": "$",
+      "suffix": "",
+      "decimals": 0,
+      "caption": "Sea-Land released twistlock corner patents royalty-free to unlock global adoption.",
+      "comparisonPct": 100,
+      "comparisonLabel": "Giving away the lock built an unstoppable global network",
+      "narration": "How did the world agree on one rectangle? Malcom McLean made a move most modern tech monopolies would call crazy: he gave his crucial patent away for zero dollars.",
+      "durationSec": 10.6,
+      "accent": "green",
+      "source": "ISO Standardization / Sea-Land Patent Release",
+      "sfx": "sub-boom"
+    },
+    {
+      "id": "a2-00-card",
+      "type": "chapter-card",
+      "chapterNumber": "ACT II",
+      "title": "War & The Universal Box",
+      "subtitle": "How open patents and the Vietnam War forged the twenty-foot global standard.",
+      "narration": "Act two: how one standard and a brutal war wired the Pacific.",
+      "durationSec": 4.9,
+      "accent": "blue",
+      "sfx": "whoosh"
+    },
+    {
+      "id": "a2-01-iso-quote",
+      "type": "newspaper-quote",
+      "publication": "ISO STANDARDIZATION RECORD",
+      "dateLabel": "1968–1970",
+      "headline": "Global Dimensions Locked for Intermodal Cargo",
+      "quote": "By adopting uniform twenty-foot and forty-foot external dimensions with standardized twistlock corners, ISO enabled any ship, train, or truck worldwide to carry the same box.",
+      "highlightText": "twenty-foot and forty-foot external dimensions",
+      "narration": "By 1970, international engineers locked in uniform twenty-foot and forty-foot dimensions. From that day forward, one global unit ruled shipping: the twenty-foot equivalent unit, or TEU.",
+      "durationSec": 10.6,
+      "accent": "blue",
+      "source": "ISO 668 / ISO 1161 Freight Container Standards",
+      "sfx": "paper"
+    },
+    {
+      "id": "a2-02-teu-split",
+      "type": "split-compare",
+      "title": "The Universal Currency of Volume",
+      "leftTitle": "20-Foot Box (1 TEU)",
+      "leftValue": "Heavy Cargo",
+      "leftDetail": "Dense items like metal coils, tiles, machinery, rice",
+      "rightTitle": "40-Foot Box (2 TEU)",
+      "rightValue": "Lighter Volume",
+      "rightDetail": "Consumer goods: shoes, electronics, furniture, apparel",
+      "narration": "Twenty-foot boxes handle heavy industrial freight like metal coils and machinery. Forty-foot boxes dominate retail—packing sneakers, televisions, sofas, and seasonal clothes straight from Asian factory gates.",
+      "durationSec": 10.5,
+      "accent": "gold",
+      "source": "UNCTAD / Global Intermodal Equipment Standards",
+      "sfx": "click"
+    },
+    {
+      "id": "a2-03-vietnam-hook",
+      "type": "hook-title",
+      "kicker": "1965–1967 CATALYST",
+      "headline": "The Vietnam War Scales the Box",
+      "subheadline": "Logistical disaster in Southeast Asia gave McLean his breakthrough contract.",
+      "narration": "Global standards were finally set, yet European and Asian ports still dragged their feet. It took the sheer logistical meltdown of the Vietnam War to force global adoption.",
+      "durationSec": 10.4,
+      "accent": "red",
+      "source": "U.S. Military Sealift / Levinson, The Box",
+      "sfx": "sub-boom"
+    },
+    {
+      "id": "a2-04-camranh-map",
+      "type": "world-map",
+      "title": "Cam Ranh Bay: Containerization Goes Global",
+      "subtitle": "Sea-Land bypassed Saigon pier chaos and built rapid container logistics in Vietnam",
+      "highlightCountries": [
+        "840",
+        "704",
+        "392"
+      ],
+      "marker": {
+        "lon": 109.2,
+        "lat": 11.9,
+        "label": "CAM RANH BAY, VIETNAM"
+      },
+      "narration": "By 1966, hundreds of military supply ships floated helplessly outside Saigon while food rotted in monsoon heat. McLean convinced the Pentagon to let Sea-Land build Cam Ranh Bay.",
+      "durationSec": 10.7,
+      "accent": "gold",
+      "source": "U.S. Department of Defense / Sea-Land Vietnam Contract (1967)",
+      "sfx": "whoosh"
+    },
+    {
+      "id": "a2-05-pentagon-stat",
+      "type": "kinetic-stat",
+      "label": "Time Cut Unloading Military Cargo (Days)",
+      "value": 15,
+      "prefix": "~",
+      "suffix": " hrs",
+      "decimals": 0,
+      "caption": "Container ships unloaded in roughly a day vs. weeks of break-bulk port gridlock.",
+      "comparisonPct": 88,
+      "comparisonLabel": "Turnaround revolution that proved trans-oceanic reliability",
+      "narration": "What once choked docks for weeks suddenly cleared in under a day. Cargo stayed dry, locked, and theft-proof—earning Sea-Land massive, guaranteed Pentagon revenue across the Pacific.",
+      "durationSec": 10.5,
+      "accent": "green",
+      "source": "U.S. Army Logistics History (Vietnam Containerization)",
+      "sfx": "whoosh"
+    },
+    {
+      "id": "a2-06-japan-trick",
+      "type": "split-compare",
+      "title": "The Empty Backhaul Jackpot (1968)",
+      "leftTitle": "Westbound to Vietnam",
+      "leftValue": "Full Military",
+      "leftDetail": "Paid for entirely by U.S. Pentagon contracts",
+      "rightTitle": "Eastbound via Japan",
+      "rightValue": "Cheap Return",
+      "rightDetail": "Stopped in Yokohama to haul cameras & electronics",
+      "narration": "Then McLean spotted a goldmine on the return trip. Instead of sailing empty containers back to California, his ships stopped in Japan—carrying televisions and cameras almost free.",
+      "durationSec": 10.7,
+      "accent": "gold",
+      "source": "Marc Levinson, The Box (Japan Trans-Pacific Backhaul)",
+      "sfx": "click"
+    },
+    {
+      "id": "a2-07-japan-map",
+      "type": "world-map",
+      "title": "The Trans-Pacific Factory Loop Is Born",
+      "subtitle": "Military backhaul economics ignited East Asia’s export miracle",
+      "highlightCountries": [
+        "392",
+        "410",
+        "158",
+        "840"
+      ],
+      "marker": {
+        "lon": 139.64,
+        "lat": 35.44,
+        "label": "YOKOHAMA / TOKYO BAY"
+      },
+      "narration": "Suddenly, Japanese automakers and electronics factories could compete right inside American malls. South Korea, Taiwan, and Hong Kong raced immediately behind to build deepwater container terminals.",
+      "durationSec": 10.6,
+      "accent": "blue",
+      "source": "East Asian Maritime Trade History (1968–1985)",
+      "sfx": "whoosh"
+    },
+    {
+      "id": "a2-08-rotterdam-quote",
+      "type": "newspaper-quote",
+      "publication": "PORT OF ROTTERDAM ARCHIVE",
+      "dateLabel": "1966–1975",
+      "headline": "Europe Builds Its Mega-Gateway to the Atlantic",
+      "quote": "When the first transatlantic container ship reached Rotterdam in 1966, Dutch planners raced to dredge deepwater basins and wire direct rail corridors deep into Germany’s industrial heartland.",
+      "highlightText": "direct rail corridors deep into Germany’s industrial heartland",
+      "narration": "Across the Atlantic, Rotterdam bet its future on concrete cranes and dredged channels. By seamlessly linking ocean ships with Rhine barges and German trains, it conquered European trade.",
+      "durationSec": 10.8,
+      "accent": "blue",
+      "source": "Port of Rotterdam Historical Containerization Records",
+      "sfx": "paper"
+    },
+    {
+      "id": "a2-09-rail-magic",
+      "type": "phone-mockup",
+      "appName": "INTERMODAL RELAY",
+      "badge": "ZERO REPACKING",
+      "headline": "Factory → Ship → Train → Warehouse",
+      "priceTag": "1 SEAL",
+      "subline": "Double-stack rail flatcars carry 2 containers vertically across continents",
+      "alertText": "Tamper-evident bolt lock stays shut for 10,000 miles",
+      "narration": "The true miracle was intermodal handoff. One sealed box swung off a ship onto a double-stack train, then dropped onto a semi-truck without one human touching inside.",
+      "durationSec": 10.5,
+      "accent": "green",
+      "source": "Association of American Railroads / Intermodal History",
+      "sfx": "click"
+    },
+    {
+      "id": "a2-10-freight-drop",
+      "type": "animated-chart",
+      "chartType": "line",
+      "title": "Illustrative Long-Run Ocean Freight Index",
+      "unitPrefix": "",
+      "unitSuffix": " idx",
+      "callout": "Distance Collapses (1955 = 100)",
+      "data": [
+        {
+          "label": "1955",
+          "value": 100,
+          "highlight": false
+        },
+        {
+          "label": "1970",
+          "value": 58,
+          "highlight": false
+        },
+        {
+          "label": "1985",
+          "value": 36,
+          "highlight": false
+        },
+        {
+          "label": "2000",
+          "value": 24,
+          "highlight": true
+        }
+      ],
+      "narration": "Between 1955 and 2000, the real cost of moving manufactured goods across oceans collapsed. Insurance tumbled, delivery windows became clockwork, and inventory predictability revolutionized corporate boardrooms.",
+      "durationSec": 10.4,
+      "accent": "gold",
+      "source": "Illustrative Trend Based on Maritime Freight Cost Literature",
+      "sfx": "whoosh"
+    },
+    {
+      "id": "a2-11-steel-count",
+      "type": "kinetic-stat",
+      "label": "Global Shipping Container Fleet (Est.)",
+      "value": 50,
+      "prefix": "~",
+      "suffix": "M+ TEU",
+      "decimals": 0,
+      "caption": "Tens of millions of intermodal containers circulate continuously across oceans, rails, and yards.",
+      "comparisonPct": 86,
+      "comparisonLabel": "Backbone steel inventory keeping shelves stocked globally",
+      "narration": "Today, more than fifty million TEU worth of containers constantly circle the planet—stacked on ships, rolling across prairies, and piling high behind suburban retail warehouses.",
+      "durationSec": 10.2,
+      "accent": "blue",
+      "source": "Drewry / UNCTAD Container Equipment Estimates",
+      "sfx": "whoosh"
+    },
+    {
+      "id": "a2-12-mclean-fate",
+      "type": "newspaper-quote",
+      "publication": "CORPORATE LEDGER ARCHIVE",
+      "dateLabel": "1969–1986",
+      "headline": "Pioneer McLean Loses His Own Creation",
+      "quote": "After selling Sea-Land to R.J. Reynolds in 1969 and later building giant fuel-efficient vessels under United States Lines, Malcom McLean went bankrupt in 1986 when oil prices plunged.",
+      "highlightText": "went bankrupt in 1986 when oil prices plunged",
+      "narration": "Ironically, the pioneer didn’t keep his kingdom. McLean sold Sea-Land, gambled on slow fuel-saving mega-ships under United States Lines, and went bankrupt when oil unexpectedly plunged.",
+      "durationSec": 10.6,
+      "accent": "red",
+      "source": "United States Lines Chapter 11 (1986) / Levinson",
+      "sfx": "paper"
+    },
+    {
+      "id": "a2-13-maersk-acquires",
+      "type": "split-compare",
+      "title": "How Denmark Claimed McLean’s Legacy",
+      "leftTitle": "Sea-Land (1956)",
+      "leftValue": "U.S. Pioneer",
+      "leftDetail": "Invented modern container trade & twistlock ecosystem",
+      "rightTitle": "Maersk Buyout (1999)",
+      "rightValue": "Global Giant",
+      "rightDetail": "Acquired Sea-Land’s international shipping empire",
+      "narration": "By 1999, Danish shipping titan Maersk acquired Sea-Land’s international container business. The American invention that transformed trade now sailed primarily under European and Asian flags.",
+      "durationSec": 10.4,
+      "accent": "blue",
+      "source": "A.P. Moller - Maersk Historical Acquisitions (1999)",
+      "sfx": "click"
+    },
+    {
+      "id": "a2-14-world-ports",
+      "type": "world-map",
+      "title": "Gravity of World Trade Shifts East",
+      "subtitle": "Singapore, Busan, and Rotterdam anchored rising intercontinental mega-routes",
+      "highlightCountries": [
+        "528",
+        "458",
+        "360",
+        "410",
+        "392"
+      ],
+      "marker": {
+        "lon": 103.82,
+        "lat": 1.35,
+        "label": "SINGAPORE HUB"
+      },
+      "narration": "Global logistics no longer centered on Manhattan or Liverpool. Massive automated hubs in Singapore, Busan, and Rotterdam turned ocean transit into a synchronized global conveyor belt.",
+      "durationSec": 10.5,
+      "accent": "green",
+      "source": "UNCTAD Liner Shipping Connectivity Index",
+      "sfx": "whoosh"
+    },
+    {
+      "id": "a2-15-act2-bridge",
+      "type": "hook-title",
+      "kicker": "THE SECOND ACT OF GLOBALIZATION",
+      "headline": "When Geography Stopped Protecting Factories",
+      "subheadline": "With shipping near zero, companies chased the lowest wage anywhere on Earth.",
+      "narration": "Once hauling steel boxes across an ocean cost pennies, geography stopped protecting local factories. What happened next reshaped politics, cities, and paychecks in every country.",
+      "durationSec": 10.3,
+      "accent": "gold",
+      "source": "Global Supply Chain Economic History",
+      "sfx": "sub-boom"
+    },
+    {
+      "id": "a3-00-card",
+      "type": "chapter-card",
+      "chapterNumber": "ACT III",
+      "title": "The Floating Warehouse",
+      "subtitle": "How cheap ocean boxes moved global manufacturing across hemispheres.",
+      "narration": "Act three: offshoring, just-in-time logistics, and ships the size of skyscrapers.",
+      "durationSec": 4.9,
+      "accent": "green",
+      "sfx": "whoosh"
+    },
+    {
+      "id": "a3-01-china-wto",
+      "type": "newspaper-quote",
+      "publication": "WORLD TRADE RECORD",
+      "dateLabel": "DEC 2001",
+      "headline": "China Joins the World Trade Organization",
+      "quote": "When China entered the WTO in December 2001, containerized ocean logistics unlocked hundreds of millions of factory workers for Western retail giants within a single decade.",
+      "highlightText": "unlocked hundreds of millions of factory workers",
+      "narration": "When China joined the World Trade Organization in 2001, the container box became rocket fuel. Western brands could suddenly plug low-cost Asian factories directly into American strip malls.",
+      "durationSec": 10.7,
+      "accent": "gold",
+      "source": "WTO Accession Archive (Dec 2001)",
+      "sfx": "paper"
+    },
+    {
+      "id": "a3-02-shanghai-stat",
+      "type": "kinetic-stat",
+      "label": "Port of Shanghai Annual Volume (2024)",
+      "value": 51,
+      "prefix": ">",
+      "suffix": "M TEU",
+      "decimals": 0,
+      "caption": "World’s busiest container port — crossing 50M TEU in a single calendar year.",
+      "comparisonPct": 100,
+      "comparisonLabel": "First port in history to handle over 50 million TEU",
+      "narration": "Look at the scale of China’s export machine. In 2024, the Port of Shanghai became the first port in history to surpass fifty million container units.",
+      "durationSec": 10.4,
+      "accent": "gold",
+      "source": "Shanghai International Port Group (SIPG) 2024 Data",
+      "sfx": "sub-boom"
+    },
+    {
+      "id": "a3-03-top-ports-chart",
+      "type": "animated-chart",
+      "chartType": "bar",
+      "title": "World’s Busiest Container Ports (Approx. M TEU)",
+      "unitPrefix": "~",
+      "unitSuffix": "M",
+      "callout": "Asia Dominates Top 5",
+      "data": [
+        {
+          "label": "Shanghai",
+          "value": 51,
+          "highlight": true
+        },
+        {
+          "label": "Singapore",
+          "value": 41,
+          "highlight": false
+        },
+        {
+          "label": "Ningbo-Zhoushan",
+          "value": 39,
+          "highlight": false
+        },
+        {
+          "label": "Shenzhen",
+          "value": 33,
+          "highlight": false
+        },
+        {
+          "label": "Qingdao",
+          "value": 31,
+          "highlight": false
+        }
+      ],
+      "narration": "Check the leaderboard of global container ports. Shanghai, Singapore, Ningbo, Shenzhen, and Qingdao dominate the top slots—each moving more cargo yearly than entire European nations.",
+      "durationSec": 10.6,
+      "accent": "blue",
+      "source": "Lloyd’s List / Port Authority Annual Data (~2024)",
+      "sfx": "whoosh"
+    },
+    {
+      "id": "a3-04-jit-split",
+      "type": "split-compare",
+      "title": "The Warehouse Moved Onto the Ocean",
+      "leftTitle": "Old “Just-in-Case”",
+      "leftValue": "Giant Stockrooms",
+      "leftDetail": "Months of parts tying up capital & real estate",
+      "rightTitle": "New “Just-in-Time”",
+      "rightValue": "Floating Inventory",
+      "rightDetail": "Boxes arrive at factory doors hours before assembly",
+      "narration": "With containers arriving like Swiss trains, manufacturers emptied expensive warehouses. Why store steel parts inside Detroit when rolling ships act as a floating warehouse on demand?",
+      "durationSec": 10.6,
+      "accent": "green",
+      "source": "Toyota Production System / Modern Supply Chain Management",
+      "sfx": "click"
+    },
+    {
+      "id": "a3-05-size-chart",
+      "type": "animated-chart",
+      "chartType": "bar",
+      "title": "The Mega-Ship Capacity Explosion (TEU)",
+      "unitPrefix": "",
+      "unitSuffix": "",
+      "callout": "240× Bigger Since 1956",
+      "data": [
+        {
+          "label": "Ideal X (1956)",
+          "value": 100,
+          "highlight": false
+        },
+        {
+          "label": "Encounter Bay (1968)",
+          "value": 1500,
+          "highlight": false
+        },
+        {
+          "label": "Regina Maersk (1996)",
+          "value": 6000,
+          "highlight": false
+        },
+        {
+          "label": "Emma Maersk (2006)",
+          "value": 15000,
+          "highlight": false
+        },
+        {
+          "label": "MSC Irina (2023)",
+          "value": 24346,
+          "highlight": true
+        }
+      ],
+      "narration": "To squeeze fuel costs lower still, engineers built floating cities. From Ideal X carrying roughly a hundred equivalent units, today’s MSC Irina stacks over twenty-four thousand boxes.",
+      "durationSec": 10.8,
+      "accent": "gold",
+      "source": "Shipbuilder Specs / Lloyd’s Register / MSC Press Data",
+      "sfx": "whoosh"
+    },
+    {
+      "id": "a3-06-length-split",
+      "type": "split-compare",
+      "title": "Visualizing a Modern Ultra-Large Vessel",
+      "leftTitle": "Empire State Building",
+      "leftValue": "381 m",
+      "leftDetail": "Roof height of the iconic New York skyscraper",
+      "rightTitle": "Ultra-Large Ship",
+      "rightValue": "~400 m",
+      "rightDetail": "Longer than a skyscraper laid flat on water",
+      "narration": "Picture the sheer physics. A modern ultra-large container ship stretches roughly four hundred meters—longer than the Empire State Building—stacked over twenty stories high in steel boxes.",
+      "durationSec": 10.7,
+      "accent": "blue",
+      "source": "Vessel Dimensions (Ever Alot / MSC Irina Class)",
+      "sfx": "click"
+    },
+    {
+      "id": "a3-07-crew-stat",
+      "type": "kinetic-stat",
+      "label": "Crew Running a 24,000-TEU Mega-Ship",
+      "value": 25,
+      "prefix": "~",
+      "suffix": " crew",
+      "decimals": 0,
+      "caption": "Extreme automation lets roughly two dozen mariners sail billions in cargo.",
+      "comparisonPct": 12,
+      "comparisonLabel": "Stunning labor efficiency per ton of global freight",
+      "narration": "And how many humans sail that four-hundred-meter titan across typhoons carrying billions in electronics? Roughly twenty to twenty-five crew members—an astonishing triumph of industrial automation.",
+      "durationSec": 10.4,
+      "accent": "green",
+      "source": "International Chamber of Shipping Vessel Manning Benchmarks",
+      "sfx": "whoosh"
+    },
+    {
+      "id": "a3-08-rust-belt",
+      "type": "world-map",
+      "title": "The Flip Side: Factory Towns Hollowed Out",
+      "subtitle": "Manufacturing migrated from U.S. & European industrial belts to coastal Asia",
+      "highlightCountries": [
+        "840",
+        "276",
+        "826",
+        "156",
+        "704"
+      ],
+      "marker": {
+        "lon": -83.05,
+        "lat": 42.33,
+        "label": "DETROIT / RUST BELT"
+      },
+      "narration": "Yet cheap freight cut two ways. While shoppers enjoyed cheaper TVs and clothing, manufacturing hubs across Ohio, Michigan, and northern England lost millions of stable factory jobs.",
+      "durationSec": 10.6,
+      "accent": "red",
+      "source": "Autor, Dorn & Hanson — The China Syndrome (AER, 2013)",
+      "sfx": "whoosh"
+    },
+    {
+      "id": "a3-09-phone-laptop",
+      "type": "phone-mockup",
+      "appName": "CONSUMER COST BREAKDOWN",
+      "badge": "ILLUSTRATIVE UNIT",
+      "headline": "Shipping a $1,000 Laptop From Asia",
+      "priceTag": "~$1.50–$4",
+      "subline": "Normal ocean freight vs. $25–$40 air express rush",
+      "alertText": "Standard box shipping costs fractions of a percent of retail price",
+      "narration": "Check the math on a thousand-dollar laptop. Normal container ocean shipping adds just a couple dollars—often less than the cardboard packaging protecting it inside the box.",
+      "durationSec": 10.4,
+      "accent": "gold",
+      "source": "Illustrative Per-Unit Freight Cost Allocation",
+      "sfx": "click"
+    },
+    {
+      "id": "a3-10-co2-compare",
+      "type": "animated-chart",
+      "chartType": "bar",
+      "title": "Illustrative CO2 per Ton-Kilometer (Grams)",
+      "unitPrefix": "~",
+      "unitSuffix": " g",
+      "callout": "Most Efficient Heavy Transit",
+      "data": [
+        {
+          "label": "Air Freight",
+          "value": 500,
+          "highlight": false
+        },
+        {
+          "label": "Heavy Truck",
+          "value": 85,
+          "highlight": false
+        },
+        {
+          "label": "Freight Rail",
+          "value": 25,
+          "highlight": false
+        },
+        {
+          "label": "Container Ship",
+          "value": 12,
+          "highlight": true
+        }
+      ],
+      "narration": "Pound for pound, giant ships are astonishingly clean per mile. Moving cargo by ocean emits a tiny fraction of the carbon produced by trucking or cargo planes.",
+      "durationSec": 10.6,
+      "accent": "green",
+      "source": "Illustrative Mode Averages (GLEC / IMO Emissions Benchmarks)",
+      "sfx": "whoosh"
+    },
+    {
+      "id": "a3-11-empty-boxes",
+      "type": "split-compare",
+      "title": "The Asymmetric Global Flow Problem",
+      "leftTitle": "East Asia → U.S./EU",
+      "leftValue": "Packed Full",
+      "leftDetail": "Electronics, appliances, apparel, solar panels, toys",
+      "rightTitle": "U.S./EU → East Asia",
+      "rightValue": "Mostly Air",
+      "rightDetail": "Millions of empty containers shipped back for refills",
+      "narration": "There is one absurd quirk in modern trade: America imports far more goods than it exports. Consequently, ships haul millions of completely empty steel boxes back east.",
+      "durationSec": 10.6,
+      "accent": "red",
+      "source": "Trans-Pacific Container Trade Balance Disclosures",
+      "sfx": "click"
+    },
+    {
+      "id": "a3-12-walmart-quote",
+      "type": "newspaper-quote",
+      "publication": "RETAIL LOGISTICS HISTORY",
+      "dateLabel": "1990s–2020s",
+      "headline": "Big-Box Retailers Built Empires on Container Predictability",
+      "quote": "Ultra-low shipping costs and reliable arrival schedules allowed mega-retailers like Walmart, IKEA, and Amazon to treat overseas factories as seamless extensions of domestic aisles.",
+      "highlightText": "seamless extensions of domestic aisles",
+      "narration": "Mega-retailers mastered this orchestra. IKEA designed flat-pack sofas strictly to cram maximum units per forty-foot box, while Walmart and Amazon turned docks into automated supply machines.",
+      "durationSec": 10.5,
+      "accent": "blue",
+      "source": "Global Retail Supply Chain Case Studies",
+      "sfx": "paper"
+    },
+    {
+      "id": "a3-13-reefer-stat",
+      "type": "kinetic-stat",
+      "label": "Global Banana & Produce Exports via Reefers",
+      "value": 90,
+      "prefix": ">",
+      "suffix": "%",
+      "decimals": 0,
+      "caption": "Refrigerated “reefer” containers ended seasonal grocery limits worldwide.",
+      "comparisonPct": 90,
+      "comparisonLabel": "Fresh berries, avocados & medicine shipped chilled at sea",
+      "narration": "Plugged-in refrigerated containers called reefers transformed diets too. Fresh Chilean blueberries, Peruvian avocados, and temperature-sensitive medicines now reach wintry northern supermarkets every month of the year.",
+      "durationSec": 10.7,
+      "accent": "green",
+      "source": "FAO / UNCTAD Cold-Chain Maritime Reports",
+      "sfx": "whoosh"
+    },
+    {
+      "id": "a3-14-chile-map",
+      "type": "world-map",
+      "title": "Cold-Chain Trade Erased Winter Seasons",
+      "subtitle": "Reefer boxes connect Southern Hemisphere harvests straight to northern grocers",
+      "highlightCountries": [
+        "152",
+        "076",
+        "840",
+        "528"
+      ],
+      "marker": {
+        "lon": -71.61,
+        "lat": -33.04,
+        "label": "VALPARAISO / CHILE"
+      },
+      "narration": "Controlled atmospheres inside chilled forty-foot boxes literally put fruit to sleep for weeks at sea—waking fresh cherries and avocados right when they hit American shelves.",
+      "durationSec": 10.3,
+      "accent": "blue",
+      "source": "Global Cold-Chain Shipping Logistics",
+      "sfx": "whoosh"
+    },
+    {
+      "id": "a3-15-act3-bridge",
+      "type": "hook-title",
+      "kicker": "WHO HOLDS THE KEYS?",
+      "headline": "Ten Giants Own the Ocean",
+      "subheadline": "Behind global free trade sits an ultra-concentrated shipping oligopoly.",
+      "narration": "Most shoppers imagine hundreds of scrappy shipping companies competing fiercely on price. Pull back the manifest, and you discover something startling: ten giants control the oceans.",
+      "durationSec": 10.4,
+      "accent": "red",
+      "source": "Alphaliner Top 100 Fleet Capacity Ranking",
+      "sfx": "sub-boom"
+    },
+    {
+      "id": "a4-00-card",
+      "type": "chapter-card",
+      "chapterNumber": "ACT IV",
+      "title": "The Ocean Oligopoly",
+      "subtitle": "How consolidation and pandemic chaos minted historic shipping windfalls.",
+      "narration": "Act four: the ten mega-carriers holding leverage over global freight.",
+      "durationSec": 4.8,
+      "accent": "red",
+      "sfx": "whoosh"
+    },
+    {
+      "id": "a4-01-top10-stat",
+      "type": "kinetic-stat",
+      "label": "Global Capacity Held by Top 10 Lines",
+      "value": 84,
+      "prefix": "~",
+      "suffix": "%",
+      "decimals": 0,
+      "caption": "Consolidation shrank dozens of rival carriers into a tight club of global mega-lines.",
+      "comparisonPct": 84,
+      "comparisonLabel": "Share of world container ship capacity controlled by top 10",
+      "narration": "According to Alphaliner data, just ten container shipping lines control roughly eighty-four percent of global fleet capacity. A century of fragmentation collapsed into a handful of boardrooms.",
+      "durationSec": 10.6,
+      "accent": "red",
+      "source": "Alphaliner / UNCTAD Review of Maritime Transport",
+      "sfx": "sub-boom"
+    },
+    {
+      "id": "a4-02-carriers-chart",
+      "type": "animated-chart",
+      "chartType": "bar",
+      "title": "Leading Container Lines Share (Approx. % Fleet)",
+      "unitPrefix": "~",
+      "unitSuffix": "%",
+      "callout": "MSC Overtakes Maersk",
+      "data": [
+        {
+          "label": "MSC (Swiss)",
+          "value": 20,
+          "highlight": true
+        },
+        {
+          "label": "Maersk (Denmark)",
+          "value": 14,
+          "highlight": false
+        },
+        {
+          "label": "CMA CGM (France)",
+          "value": 12,
+          "highlight": false
+        },
+        {
+          "label": "COSCO (China)",
+          "value": 11,
+          "highlight": false
+        },
+        {
+          "label": "Hapag-Lloyd (Ger.)",
+          "value": 7,
+          "highlight": false
+        }
+      ],
+      "narration": "Privately held Swiss giant MSC quietly overtook Denmark’s Maersk as number one. Together with France’s CMA CGM, China’s COSCO, and Germany’s Hapag-Lloyd, five firms dominate global waves.",
+      "durationSec": 10.8,
+      "accent": "gold",
+      "source": "Alphaliner Public Fleet Market Share Data (2024)",
+      "sfx": "whoosh"
+    },
+    {
+      "id": "a4-03-europe-map",
+      "type": "world-map",
+      "title": "Geneva, Copenhagen, Marseille & Hamburg",
+      "subtitle": "Surprisingly, European family & corporate dynasties control the biggest fleets",
+      "highlightCountries": [
+        "756",
+        "208",
+        "250",
+        "276"
+      ],
+      "marker": {
+        "lon": 6.14,
+        "lat": 46.2,
+        "label": "GENEVA / MSC HQ"
+      },
+      "narration": "Surprisingly, America barely owns a major global container line anymore. Headquarters in Geneva, Copenhagen, Marseille, and Hamburg—plus Beijing and Tokyo—command the arteries feeding U.S. ports.",
+      "durationSec": 10.7,
+      "accent": "blue",
+      "source": "Global Maritime Corporate Headquarters",
+      "sfx": "whoosh"
+    },
+    {
+      "id": "a4-04-alliances-split",
+      "type": "split-compare",
+      "title": "How Vessel-Sharing Alliances Work",
+      "leftTitle": "Normal Antitrust Law",
+      "leftValue": "Illegal",
+      "leftDetail": "Rivals rarely allowed to coordinate schedules & capacity",
+      "rightTitle": "Maritime Exemptions",
+      "rightValue": "Permitted",
+      "rightDetail": "Carriers share megaship slots inside global alliances",
+      "narration": "For decades, shipping enjoyed rare antitrust exemptions allowing rivals to form giant alliances sharing ships and sailing schedules—stabilizing razor-thin profits during brutal downturns.",
+      "durationSec": 10.4,
+      "accent": "gold",
+      "source": "EU Consortia Block Exemption Regulation / FMC Oversight",
+      "sfx": "click"
+    },
+    {
+      "id": "a4-05-covid-chaos",
+      "type": "phone-mockup",
+      "appName": "PORT CONGESTION ALERT",
+      "badge": "LATE 2021 PEAK",
+      "headline": "100+ Ships Anchored Off Los Angeles",
+      "priceTag": "WAIT: 3 WKS",
+      "subline": "Pandemic stimulus + warehouse gridlock choked Southern California",
+      "alertText": "Global schedule reliability crashed from ~80% to near 35%",
+      "narration": "Then 2020 slammed the accelerator. Americans stuck indoors ordered furniture and electronics nonstop. Over a hundred massive ships queued offshore near Los Angeles, choking supply chains worldwide.",
+      "durationSec": 10.7,
+      "accent": "red",
+      "source": "Marine Exchange of Southern California / Sea-Intelligence",
+      "sfx": "click"
+    },
+    {
+      "id": "a4-06-spot-chart",
+      "type": "animated-chart",
+      "chartType": "line",
+      "title": "Shanghai → LA 40ft Box Spot Rate (Approx. USD)",
+      "unitPrefix": "$",
+      "unitSuffix": "",
+      "callout": "10× Pandemic Explosion",
+      "data": [
+        {
+          "label": "2019 Avg.",
+          "value": 1500,
+          "highlight": false
+        },
+        {
+          "label": "Late 2020",
+          "value": 4200,
+          "highlight": false
+        },
+        {
+          "label": "Late 2021 Peak",
+          "value": 12400,
+          "highlight": true
+        },
+        {
+          "label": "Late 2023",
+          "value": 2100,
+          "highlight": false
+        }
+      ],
+      "narration": "When capacity vanished, spot prices exploded violently. A single forty-foot box from Shanghai to Los Angeles jumped from fifteen hundred dollars to well over ten thousand dollars.",
+      "durationSec": 10.7,
+      "accent": "red",
+      "source": "Drewry World Container Index (Approx. Annual/Peak Levels)",
+      "sfx": "whoosh"
+    },
+    {
+      "id": "a4-07-profit-stat",
+      "type": "kinetic-stat",
+      "label": "Global Container Carrier Profit (2022 Est.)",
+      "value": 200,
+      "prefix": ">$",
+      "suffix": "B",
+      "decimals": 0,
+      "caption": "Estimated industry operating profit surged past $200B in 2022—surpassing decades combined.",
+      "comparisonPct": 95,
+      "comparisonLabel": "Historic windfall rivaling Big Tech profit pools",
+      "narration": "In 2022 alone, global container shipping lines pocketed over two hundred billion dollars in estimated profits—more than the entire industry earned across the previous decade combined.",
+      "durationSec": 10.6,
+      "accent": "gold",
+      "source": "Drewry / John McCown Container Report Estimates (2022)",
+      "sfx": "sub-boom"
+    },
+    {
+      "id": "a4-08-maersk-record",
+      "type": "split-compare",
+      "title": "Maersk’s Wild Swing (Denmark’s Bellwether)",
+      "leftTitle": "2016–2019 Era",
+      "leftValue": "Razor Thin",
+      "leftDetail": "Overcapacity crushed returns to low single digits",
+      "rightTitle": "2022 Net Profit",
+      "rightValue": "$29.3B",
+      "rightDetail": "Largest annual profit in Danish corporate history",
+      "narration": "Look at Maersk alone. After years scraping by against brutal overcapacity, the Danish giant posted twenty-nine point three billion dollars in 2022 net profit—a national record.",
+      "durationSec": 10.5,
+      "accent": "green",
+      "source": "A.P. Moller - Maersk FY2022 Annual Report",
+      "sfx": "click"
+    },
+    {
+      "id": "a4-09-eu-cber-quote",
+      "type": "newspaper-quote",
+      "publication": "EUROPEAN COMMISSION",
+      "dateLabel": "APRIL 2024",
+      "headline": "Brussels Ends Shipping Antitrust Block Exemption",
+      "quote": "After intense shipper backlash over record pandemic freight rates, the European Union declined to renew the CBER antitrust exemption for liner shipping consortia in April 2024.",
+      "highlightText": "declined to renew the CBER antitrust exemption",
+      "narration": "Angry retailers and manufacturers demanded regulators act. In April 2024, Brussels let the shipping consortia antitrust exemption expire, forcing alliances to reorganize under standard competition law.",
+      "durationSec": 10.7,
+      "accent": "red",
+      "source": "European Commission CBER Expiry Notice (April 2024)",
+      "sfx": "paper"
+    },
+    {
+      "id": "a4-10-vertical-push",
+      "type": "phone-mockup",
+      "appName": "CARRIER STRATEGY 2025",
+      "badge": "DOOR-TO-DOOR",
+      "headline": "Carriers Buy Planes, Ports & Warehouses",
+      "priceTag": "INTEGRATED",
+      "subline": "CMA CGM Air Cargo · Maersk Logistics · Private Port Terminals",
+      "alertText": "Turning commodity ocean freight into end-to-end empires",
+      "narration": "Armed with pandemic cash mountains, carriers went shopping. They bought air cargo fleets, inland trucking firms, customs brokers, and warehouses—trying to capture your entire supply chain.",
+      "durationSec": 10.5,
+      "accent": "blue",
+      "source": "Maersk / CMA CGM / MSC Post-2021 M&A Disclosures",
+      "sfx": "click"
+    },
+    {
+      "id": "a4-11-orderbook-stat",
+      "type": "kinetic-stat",
+      "label": "Global New Ship Orderbook Peak (vs. Fleet)",
+      "value": 25,
+      "prefix": "~",
+      "suffix": "%+",
+      "decimals": 0,
+      "caption": "Record 2021–2022 profits triggered massive orders for new ultra-large ships.",
+      "comparisonPct": 75,
+      "comparisonLabel": "Classic shipping boom-and-bust capacity cycle",
+      "narration": "Yet shipping suffers an ancient curse: high profits always trigger excessive ship orders. Carriers ordered millions of TEU in new hulls, setting up a fierce overcapacity hangover.",
+      "durationSec": 10.3,
+      "accent": "gold",
+      "source": "Alphaliner / Clarksons Orderbook Data (2023–2024)",
+      "sfx": "whoosh"
+    },
+    {
+      "id": "a4-12-gemini-split",
+      "type": "split-compare",
+      "title": "Alliance Reshuffle (Early 2025)",
+      "leftTitle": "2M Alliance (2015–25)",
+      "leftValue": "Dissolved",
+      "leftDetail": "MSC chose to sail solo with world’s largest fleet",
+      "rightTitle": "Gemini Cooperation",
+      "rightValue": "Hub & Spoke",
+      "rightDetail": "Maersk & Hapag-Lloyd targeting 90%+ schedule reliability",
+      "narration": "By early 2025, the mighty 2M alliance shattered. MSC sailed alone, while Maersk teamed with Hapag-Lloyd inside Gemini—promising airline-style hub-and-spoke reliability across volatile oceans.",
+      "durationSec": 10.5,
+      "accent": "blue",
+      "source": "Maersk / Hapag-Lloyd Gemini Cooperation Launch (2025)",
+      "sfx": "click"
+    },
+    {
+      "id": "a4-13-infl-quote",
+      "type": "newspaper-quote",
+      "publication": "IMF WORKING PAPER",
+      "dateLabel": "GLOBAL MACRO",
+      "headline": "Shipping Spikes Feed Straight Into Consumer Prices",
+      "quote": "When global container freight rates surge abruptly, importers pass elevated logistics bills along supply chains, lifting retail goods inflation within months across major economies.",
+      "highlightText": "lifting retail goods inflation within months",
+      "narration": "Remember why those rates hit your own wallet. Economists at the IMF documented how sustained shipping spikes ripple straight into store prices inside months, amplifying global inflation.",
+      "durationSec": 10.6,
+      "accent": "red",
+      "source": "International Monetary Fund (IMF) Shipping & Inflation Study",
+      "sfx": "paper"
+    },
+    {
+      "id": "a4-14-act4-bridge",
+      "type": "hook-title",
+      "kicker": "THE ACHILLES HEEL",
+      "headline": "Four Narrow Water Gaps Rule Everything",
+      "subheadline": "When efficiency runs razor thin, one stuck ship shakes the world.",
+      "narration": "Even a fleet of giant vessels carries one terrifying vulnerability. Global trade doesn’t cross open empty ocean—it squeezes tightly through four razor-thin maritime chokepoints.",
+      "durationSec": 10.4,
+      "accent": "red",
+      "source": "Global Maritime Chokepoints Analysis",
+      "sfx": "sub-boom"
+    },
+    {
+      "id": "a5-00-card",
+      "type": "chapter-card",
+      "chapterNumber": "ACT V",
+      "title": "The Four Chokepoints",
+      "subtitle": "When droughts, gusts of wind, and missiles bend the modern economy.",
+      "narration": "Act five: the fragile chokepoints keeping global civilization connected.",
+      "durationSec": 4.9,
+      "accent": "red",
+      "sfx": "whoosh"
+    },
+    {
+      "id": "a5-01-evergiven-quote",
+      "type": "newspaper-quote",
+      "publication": "LLOYD’S LIST · MARCH 2021",
+      "dateLabel": "MAR 23–29, 2021",
+      "headline": "Ever Given Wedges Diagonally Across Suez Canal",
+      "quote": "The four-hundred-meter container vessel ran aground inside Egypt’s Suez Canal for six days, halting an estimated nine point six billion dollars in daily global trade.",
+      "highlightText": "nine point six billion dollars in daily global trade",
+      "narration": "In March 2021, high winds shoved one four-hundred-meter vessel sideways inside the Suez Canal. For six days, a single sandbank froze nearly ten billion dollars of daily trade.",
+      "durationSec": 10.7,
+      "accent": "red",
+      "source": "Lloyd’s List Trade Valuation (March 2021)",
+      "sfx": "paper"
+    },
+    {
+      "id": "a5-02-suez-map",
+      "type": "world-map",
+      "title": "Suez Canal & Red Sea Gateway",
+      "subtitle": "Before the 2024 diversions, ~12% of global trade & ~30% of containers squeezed here",
+      "highlightCountries": [
+        "818",
+        "682",
+        "887"
+      ],
+      "marker": {
+        "lon": 32.34,
+        "lat": 30.58,
+        "label": "SUEZ CANAL, EGYPT"
+      },
+      "narration": "Egypt’s narrow artificial trench normally connects Asian factories straight to European ports—handling roughly thirty percent of global container volume without rounding Africa’s stormy southern tip.",
+      "durationSec": 10.5,
+      "accent": "gold",
+      "source": "Suez Canal Authority / UNCTAD Reports",
+      "sfx": "whoosh"
+    },
+    {
+      "id": "a5-03-redsea-stat",
+      "type": "kinetic-stat",
+      "label": "Extra Distance Around Cape of Good Hope",
+      "value": 3500,
+      "prefix": "+",
+      "suffix": " nm",
+      "decimals": 0,
+      "caption": "Red Sea diversions added ~3,500 nautical miles and 10–14 days per voyage.",
+      "comparisonPct": 78,
+      "comparisonLabel": "Fuel, insurance & global fleet capacity absorbed instantly",
+      "narration": "Then late 2023 brought Houthi missile attacks near Yemen. Container giants fled around South Africa’s Cape of Good Hope—adding three thousand five hundred nautical miles per trip.",
+      "durationSec": 10.7,
+      "accent": "red",
+      "source": "UNCTAD / BIMCO Red Sea Diversion Estimates (2024)",
+      "sfx": "sub-boom"
+    },
+    {
+      "id": "a5-04-cape-map",
+      "type": "world-map",
+      "title": "Back to the 1860s Detour",
+      "subtitle": "Ships burn extra weeks rounding South Africa to dodge Red Sea conflict",
+      "highlightCountries": [
+        "710",
+        "818",
+        "887",
+        "528",
+        "156"
+      ],
+      "marker": {
+        "lon": 18.47,
+        "lat": -34.36,
+        "label": "CAPE OF GOOD HOPE"
+      },
+      "narration": "Forced back onto nineteenth-century sailing routes, those longer loops soaked up global ship capacity overnight—proving that even brand-new ships couldn’t outrun a localized conflict.",
+      "durationSec": 10.4,
+      "accent": "blue",
+      "source": "Global Rerouting Tracking (2024)",
+      "sfx": "whoosh"
+    },
+    {
+      "id": "a5-05-panama-split",
+      "type": "split-compare",
+      "title": "Panama Canal Drought Shock (2023–2024)",
+      "leftTitle": "Normal Daily Transits",
+      "leftValue": "36–38 ships",
+      "leftDetail": "Freshwater locks fed by abundant Gatun Lake rain",
+      "rightTitle": "Drought Restriction",
+      "rightValue": "22–24 ships",
+      "rightDetail": "Low water slashed slots; auctions spiked near $4M",
+      "narration": "On the opposite side of the planet, climate struck Panama. Severe El Niño drought drained Gatun Lake, forcing canal operators to slash transits—with auctioned priority slots hitting four million.",
+      "durationSec": 10.8,
+      "accent": "gold",
+      "source": "Panama Canal Authority (ACP) Notices (2023–2024)",
+      "sfx": "click"
+    },
+    {
+      "id": "a5-06-panama-map",
+      "type": "world-map",
+      "title": "Gatun Lake: Where Rain Moves Global Cargo",
+      "subtitle": "Every ship locking through Panama flushes tens of millions of gallons of freshwater",
+      "highlightCountries": [
+        "591",
+        "840"
+      ],
+      "marker": {
+        "lon": -79.92,
+        "lat": 9.1,
+        "label": "PANAMA CANAL"
+      },
+      "narration": "Every ship climbing Panama’s locks drains roughly fifty million gallons of freshwater into the sea. When rain stops falling in Central America, East Coast U.S. ports immediately feel it.",
+      "durationSec": 10.7,
+      "accent": "blue",
+      "source": "Panama Canal Authority Technical Data",
+      "sfx": "whoosh"
+    },
+    {
+      "id": "a5-07-malacca-chart",
+      "type": "animated-chart",
+      "chartType": "bar",
+      "title": "Approx. Share of Global Seaborne Trade",
+      "unitPrefix": "~",
+      "unitSuffix": "%",
+      "callout": "Concentrated Fragility",
+      "data": [
+        {
+          "label": "Strait of Malacca",
+          "value": 28,
+          "highlight": true
+        },
+        {
+          "label": "Suez Canal (Pre-Crisis)",
+          "value": 12,
+          "highlight": false
+        },
+        {
+          "label": "Panama Canal",
+          "value": 5,
+          "highlight": false
+        }
+      ],
+      "narration": "Yet one bottleneck dwarfs them all. Over a quarter of all seaborne trade funnels through the narrow Strait of Malacca between Malaysia and Indonesia—guarded closely by Singapore.",
+      "durationSec": 10.5,
+      "accent": "red",
+      "source": "U.S. EIA / UNCTAD Maritime Chokepoint Estimates",
+      "sfx": "whoosh"
+    },
+    {
+      "id": "a5-08-jit-shift",
+      "type": "split-compare",
+      "title": "Supply Chain Pivot After 2020–2024",
+      "leftTitle": "Pure “Just-in-Time”",
+      "leftValue": "Lowest Cost",
+      "leftDetail": "Single factory, zero buffer, exposed to one shock",
+      "rightTitle": "“China Plus One”",
+      "rightValue": "Resilience",
+      "rightDetail": "Extra stock + plants in Vietnam, India & Mexico",
+      "narration": "Boards finally learned efficiency has a price. Companies once obsessed with Just-in-Time now preach resilience—adding backup inventory and diversifying plants into Vietnam, India, and Mexico.",
+      "durationSec": 10.4,
+      "accent": "green",
+      "source": "Global Corporate Supply Chain Surveys (2023–2024)",
+      "sfx": "click"
+    },
+    {
+      "id": "a5-09-mexico-stat",
+      "type": "kinetic-stat",
+      "label": "U.S. Top Goods Import Source (2023 Shift)",
+      "value": 1,
+      "prefix": "#",
+      "suffix": " Mexico",
+      "decimals": 0,
+      "caption": "In 2023, Mexico surpassed China as the largest source of U.S. goods imports.",
+      "comparisonPct": 100,
+      "comparisonLabel": "First shift in roughly two decades toward nearshoring",
+      "narration": "In 2023, Mexico officially overtook China as America’s number one source of imported goods—the clearest proof yet that nearshoring is actively rewriting old container lanes.",
+      "durationSec": 10.4,
+      "accent": "gold",
+      "source": "U.S. Census Bureau International Trade Data (2023)",
+      "sfx": "whoosh"
+    },
+    {
+      "id": "a5-10-mexico-map",
+      "type": "world-map",
+      "title": "Nearshoring Still Runs on Containers",
+      "subtitle": "Asian components ship into Mexico, Vietnam & India before reaching final consumers",
+      "highlightCountries": [
+        "484",
+        "840",
+        "156",
+        "704",
+        "356"
+      ],
+      "marker": {
+        "lon": -100.3,
+        "lat": 25.69,
+        "label": "MONTERREY / NEARSHORING"
+      },
+      "narration": "Still, don’t mistake nearshoring for de-globalization. Many factories in Monterrey or Ho Chi Minh City simply import Chinese components by container ship for final assembly.",
+      "durationSec": 10.4,
+      "accent": "blue",
+      "source": "Global Intermediate Goods Trade Analysis",
+      "sfx": "whoosh"
+    },
+    {
+      "id": "a5-11-green-quote",
+      "type": "newspaper-quote",
+      "publication": "INTL. MARITIME ORGANIZATION",
+      "dateLabel": "2023–2050 TARGET",
+      "headline": "Shipping Commits to Net-Zero Transition",
+      "quote": "Representing roughly two to three percent of global greenhouse gas emissions, international shipping is investing heavily in methanol and ammonia dual-fuel container ships to hit net-zero targets.",
+      "highlightText": "two to three percent of global greenhouse gas emissions",
+      "narration": "Meanwhile, a carbon reckoning approaches. Shipping generates roughly three percent of global greenhouse emissions—pushing Maersk and peers to order expensive green methanol and dual-fuel mega-ships.",
+      "durationSec": 10.7,
+      "accent": "green",
+      "source": "IMO 2023 GHG Strategy / Carrier Fleet Orders",
+      "sfx": "paper"
+    },
+    {
+      "id": "a5-12-auto-port",
+      "type": "phone-mockup",
+      "appName": "AUTONOMOUS TERMINAL",
+      "badge": "24/7 ROBOTICS",
+      "headline": "Unmanned Cranes & Electric Carriers",
+      "priceTag": "ZERO LIGHTS",
+      "subline": "Qingdao, Rotterdam & LA testing automated stacking yards",
+      "alertText": "AI optimizes every container slot to shave minutes off port calls",
+      "narration": "Inside the newest terminals from Qingdao to Rotterdam, driverless electric carriers glide silently beneath robotic cranes—shaving precious minutes off turnaround times twenty-four hours a day.",
+      "durationSec": 10.3,
+      "accent": "blue",
+      "source": "Automated Container Terminal Benchmarks (2024)",
+      "sfx": "click"
+    },
+    {
+      "id": "a5-13-irreplaceable",
+      "type": "split-compare",
+      "title": "70 Years Later: Still Zero Rival",
+      "leftTitle": "Cargo Airplanes",
+      "leftValue": "<1% Volume",
+      "leftDetail": "Crucial for urgent chips, phones & organs, far too pricey",
+      "rightTitle": "Corrugated Box",
+      "rightValue": ">80% Volume",
+      "rightDetail": "Still undefeated backbone of physical civilization",
+      "narration": "Airplanes race urgent chips and vaccines; trains cross single continents. Yet nearly seventy years after Ideal X, nothing rivals the humble corrugated box for feeding a connected planet.",
+      "durationSec": 10.6,
+      "accent": "gold",
+      "source": "UNCTAD / Global Trade Volume vs. Value Breakdown",
+      "sfx": "click"
+    },
+    {
+      "id": "a5-14-act5-bridge",
+      "type": "kinetic-stat",
+      "label": "Years Since Ideal X Sailed (1956 → 2026)",
+      "value": 70,
+      "prefix": "",
+      "suffix": " yrs",
+      "decimals": 0,
+      "caption": "Seven decades after 58 boxes sailed from Newark, every home still runs on them.",
+      "comparisonPct": 100,
+      "comparisonLabel": "One rectangle quietly redesigned the entire modern world",
+      "narration": "Seven decades after fifty-eight aluminum boxes steamed quietly past Manhattan, every grocery shelf, closet, and living room on Earth still balances on that single invention.",
+      "durationSec": 10.5,
+      "accent": "gold",
+      "source": "Historical Timeline (1956–2026)",
+      "sfx": "sub-boom"
+    },
+    {
+      "id": "ep-01-hook",
+      "type": "hook-title",
+      "kicker": "EPILOGUE",
+      "headline": "No Nobel Prize. Yet Everything Changed.",
+      "subheadline": "Malcom McLean died quietly while his steel rectangle wired humanity together.",
+      "narration": "Malcom McLean never won a Nobel Prize, and his name rarely fills history textbooks. Yet his quiet obsession with wasted dock time reshaped modern human prosperity.",
+      "durationSec": 10.4,
+      "accent": "gold",
+      "sfx": "sub-boom"
+    },
+    {
+      "id": "ep-02-lesson",
+      "type": "split-compare",
+      "title": "The Real Lesson of The Hidden Ledger",
+      "leftTitle": "Flashy Headlines",
+      "leftValue": "Apps & Treaties",
+      "leftDetail": "Software & summits steal the economic spotlight",
+      "rightTitle": "True Foundations",
+      "rightValue": "Standards & Math",
+      "rightDetail": "One open corner lock beat a century of diplomacy",
+      "narration": "Headlines obsess over presidents, billion-dollar apps, and diplomatic summits. Real economic history often turns on dull standards—a corner lock, a patent released free, and pennies saved.",
+      "durationSec": 10.5,
+      "accent": "blue",
+      "source": "The Hidden Ledger Series Thesis",
+      "sfx": "click"
+    },
+    {
+      "id": "ep-03-callback",
+      "type": "kinetic-stat",
+      "label": "The Drop That Built Globalization",
+      "value": 97,
+      "prefix": "~",
+      "suffix": "%",
+      "decimals": 0,
+      "caption": "From $5.86/ton break-bulk to $0.16/ton containerized on April 26, 1956.",
+      "comparisonPct": 97,
+      "comparisonLabel": "Next time you pass a freight train, see the spine of world trade",
+      "narration": "Next time you wait at a railroad crossing watching rusted steel boxes clatter past, look closer. You are staring straight at the invisible spine of the global economy.",
+      "durationSec": 10.6,
+      "accent": "gold",
+      "source": "Ideal X 1956 Cost Comparison / Levinson, The Box",
+      "sfx": "whoosh"
+    },
+    {
+      "id": "ep-04-bridge-quote",
+      "type": "newspaper-quote",
+      "publication": "THE HIDDEN LEDGER · NEXT EPISODE",
+      "dateLabel": "EPISODE 10",
+      "headline": "From Ocean Freight to the Invisible Checkout Tax",
+      "quote": "Container shipping made physical goods astonishingly cheap to deliver. Next, we zoom inside your pocket to reveal how credit card rewards silently tax every checkout transaction.",
+      "highlightText": "silently tax every checkout transaction",
+      "narration": "Shipping made moving physical goods astonishingly cheap. Next time, we zoom straight inside your wallet—to expose how credit card rewards quietly tax every single checkout tap.",
+      "durationSec": 10.4,
+      "accent": "red",
+      "source": "The Hidden Ledger Series",
+      "sfx": "paper"
+    },
+    {
+      "id": "ep-05-outro",
+      "type": "hook-title",
+      "kicker": "THE HIDDEN LEDGER · EPISODE 09",
+      "headline": "Follow the Box. Follow the Money.",
+      "subheadline": "Subscribe for Episode 10: The Credit Card Rewards Trap.",
+      "narration": "If you love peeling back the hidden architecture behind everyday life, subscribe for Episode Ten—where we trace the silent swipe-fee machine hiding inside modern rewards cards.",
+      "durationSec": 10.1,
+      "accent": "gold",
+      "sfx": "sub-boom"
+    }
+  ]
+}

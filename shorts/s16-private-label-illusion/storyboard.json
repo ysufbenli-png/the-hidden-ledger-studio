@@ -1,0 +1,130 @@
+{
+  "id": "s16-private-label-illusion",
+  "title": "Why Store Brands Come From the Same Factory",
+  "format": "short",
+  "fps": 30,
+  "voice": "am_michael",
+  "showCaptions": true,
+  "seriesLabel": "THE HIDDEN LEDGER",
+  "scenes": [
+    {
+      "id": "hook",
+      "type": "hook-title",
+      "kicker": "RETAIL ECONOMICS",
+      "headline": "Same Factory. Half the Price.",
+      "subheadline": "You're often paying extra for the cardboard box.",
+      "narration": "Grab the name-brand cereal and the store brand right next to it. Often, they rolled off the exact same factory line.",
+      "durationSec": 4.9,
+      "accent": "green",
+      "sfx": "sub-boom"
+    },
+    {
+      "id": "split-label",
+      "type": "split-compare",
+      "title": "What Changes Between Boxes",
+      "leftTitle": "National Brand",
+      "leftValue": "$6.49",
+      "leftDetail": "TV ads, slotting fees, agency markups",
+      "rightTitle": "Store Brand",
+      "rightValue": "$3.79",
+      "rightDetail": "Zero ad spend, retailer owns shelf",
+      "narration": "Inside the bag, ingredients are frequently near-identical. Outside the bag, you pay for Super Bowl ads, agencies, and shelf-space fees.",
+      "durationSec": 5.3,
+      "accent": "gold",
+      "source": "Illustrative",
+      "sfx": "whoosh"
+    },
+    {
+      "id": "stat-us",
+      "type": "kinetic-stat",
+      "label": "U.S. Store-Brand Sales",
+      "value": 282.8,
+      "prefix": "$",
+      "suffix": "B",
+      "decimals": 1,
+      "caption": "Private labels reached 21.3% of U.S. retail dollars and 23.5% of units sold.",
+      "comparisonPct": 24,
+      "comparisonLabel": "Share of all U.S. units sold (nearly 1 in 4)",
+      "narration": "American store brands now pull in nearly two hundred eighty-three billion dollars a year — almost one out of every four items sold.",
+      "durationSec": 5.3,
+      "accent": "green",
+      "source": "PLMA / Circana U.S. Retail Report",
+      "sfx": "whoosh"
+    },
+    {
+      "id": "chart-share",
+      "type": "animated-chart",
+      "chartType": "bar",
+      "title": "Store Brand Value Market Share",
+      "unitPrefix": "",
+      "unitSuffix": "%",
+      "callout": "Europe Leads",
+      "data": [
+        { "label": "United States", "value": 21.3, "highlight": false },
+        { "label": "Europe (17 Mkts)", "value": 38.8, "highlight": true }
+      ],
+      "narration": "And Europe goes even further. Across seventeen European markets, store brands capture nearly thirty-nine percent of grocery value.",
+      "durationSec": 5.1,
+      "accent": "blue",
+      "source": "PLMA / Circana & NielsenIQ Reports",
+      "sfx": "whoosh"
+    },
+    {
+      "id": "quote-plma",
+      "type": "newspaper-quote",
+      "publication": "PLMA RETAIL REPORT",
+      "dateLabel": "MARKET ANALYSIS",
+      "headline": "Store Brands Outgrow National Icons",
+      "quote": "Store brands grew at nearly three times the rate of national brands, accounting for roughly 47 percent of all U.S. retail dollar growth.",
+      "highlightText": "three times the rate of national brands",
+      "narration": "Data from the Private Label Manufacturers Association shows store brands grew nearly three times faster than famous national names.",
+      "durationSec": 5.2,
+      "accent": "gold",
+      "source": "Private Label Manufacturers Association (PLMA)",
+      "sfx": "paper"
+    },
+    {
+      "id": "phone-compare",
+      "type": "phone-mockup",
+      "appName": "GROCERY APP",
+      "badge": "CO-PACKED SECRET",
+      "headline": "Check the Nutrition Panel",
+      "priceTag": "-42%",
+      "subline": "Same calories, same order of ingredients, lower price.",
+      "alertText": "Recalls often hit both brand and store labels at once.",
+      "narration": "How do shoppers spot the twin? Check the ingredient order — and notice how food recalls often list brand names beside store brands.",
+      "durationSec": 5.1,
+      "accent": "green",
+      "source": "Illustrative",
+      "sfx": "click"
+    },
+    {
+      "id": "map-europe",
+      "type": "world-map",
+      "title": "Where Store Brands Win",
+      "subtitle": "UK, Germany, and France lead private-label adoption",
+      "highlightCountries": ["826", "276", "250", "380", "840"],
+      "marker": {
+        "lon": 6.96,
+        "lat": 50.94,
+        "label": "GERMAN DISCOUNTERS"
+      },
+      "narration": "Led by German discounters and British supermarkets, private labels turned retailers into the biggest brands on the aisle.",
+      "durationSec": 4.9,
+      "accent": "blue",
+      "source": "PLMA International / NielsenIQ",
+      "sfx": "whoosh"
+    },
+    {
+      "id": "closing",
+      "type": "hook-title",
+      "kicker": "THE HIDDEN LEDGER",
+      "headline": "Never Pay for the Billboard.",
+      "subheadline": "Follow The Hidden Ledger for hidden economics daily.",
+      "narration": "Flip the box over before you pay for the billboard. Follow The Hidden Ledger for hidden economics daily.",
+      "durationSec": 4.7,
+      "accent": "gold",
+      "sfx": "sub-boom"
+    }
+  ]
+}

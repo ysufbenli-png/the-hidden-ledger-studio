@@ -1,0 +1,1604 @@
+{
+  "id": "ep08-longform",
+  "title": "Airlines Aren't Travel Companies — They're Secret Banks",
+  "format": "longform",
+  "fps": 30,
+  "voice": "am_michael",
+  "showCaptions": true,
+  "seriesLabel": "THE HIDDEN LEDGER",
+  "scenes": [
+    {
+      "id": "co-01-hook",
+      "type": "hook-title",
+      "kicker": "DOCUMENTARY · EPISODE 08",
+      "headline": "Airlines Aren't Travel Companies — They're Secret Banks",
+      "subheadline": "How frequent-flyer miles quietly out-earn airplanes and backstop Wall Street balance sheets.",
+      "narration": "Operating commercial passenger jets is one of the most brutal, low-margin businesses on Earth. Yet America’s largest airlines routinely mint billions in pure cash without lifting a wing.",
+      "durationSec": 10.6,
+      "accent": "gold",
+      "sfx": "sub-boom"
+    },
+    {
+      "id": "co-02-amex-stat",
+      "type": "kinetic-stat",
+      "label": "Delta Cash Paid by Amex (2024)",
+      "value": 7.4,
+      "prefix": "$",
+      "suffix": "B",
+      "decimals": 1,
+      "caption": "Remuneration paid by American Express to Delta Air Lines in fiscal year 2024 alone.",
+      "comparisonPct": 82,
+      "comparisonLabel": "Cash tied directly to SkyMiles card activity",
+      "narration": "In 2024 alone, American Express wired Delta Air Lines seven point four billion dollars. Not for fuel, not for aircraft, but simply to purchase digital SkyMiles.",
+      "durationSec": 10.5,
+      "accent": "gold",
+      "source": "Delta Air Lines FY2024 Form 10-K",
+      "sfx": "whoosh"
+    },
+    {
+      "id": "co-03-split-identity",
+      "type": "split-compare",
+      "title": "Two Completely Different Businesses",
+      "leftTitle": "The Airline Shell",
+      "leftValue": "Planes & Fuel",
+      "leftDetail": "Weather delays, union labor, razor-thin margins",
+      "rightTitle": "The Loyalty Vault",
+      "rightValue": "Digital Currency",
+      "rightDetail": "Upfront cash from Wall Street banks",
+      "narration": "Walk through any airport gate and you are standing inside a theatrical storefront. Behind the jet bridge sits an unregulated financial machine printing proprietary digital currency.",
+      "durationSec": 10.4,
+      "accent": "blue",
+      "source": "Airline Industry Financial Analysis",
+      "sfx": "click"
+    },
+    {
+      "id": "co-04-quote-2020",
+      "type": "newspaper-quote",
+      "publication": "WALL STREET FILINGS · 2020",
+      "dateLabel": "SEPT 2020",
+      "headline": "Loyalty Divisions Appraised Higher Than Airlines",
+      "quote": "When pandemic shutdowns grounded global fleets, major U.S. carriers survived by pledging their frequent-flyer programs—valued in the tens of billions—as collateral for emergency Wall Street debt.",
+      "highlightText": "valued in the tens of billions",
+      "narration": "When global travel collapsed in 2020, Wall Street refused to lend against parked jets. Instead, lenders took collateral on frequent-flyer programs valued above the airlines themselves.",
+      "durationSec": 10.8,
+      "accent": "red",
+      "source": "U.S. Airline SEC Form 8-K Filings (2020)",
+      "sfx": "paper"
+    },
+    {
+      "id": "co-05-phone-swipe",
+      "type": "phone-mockup",
+      "appName": "EVERYDAY CHECKOUT",
+      "badge": "HIDDEN ENGINE",
+      "headline": "Your Grocery Run Funds the Jet Fleet",
+      "priceTag": "$124.80",
+      "subline": "Card swipe → bank fee → wholesale miles → airline cash",
+      "alertText": "Every tap quietly settles a multi-billion-dollar ledger",
+      "narration": "Every time someone buys coffee or groceries on an airline credit card, they feed a shadow banking system. This is the hidden ledger behind commercial aviation.",
+      "durationSec": 10.2,
+      "accent": "green",
+      "source": "U.S. Co-Brand Card Economics",
+      "sfx": "click"
+    },
+    {
+      "id": "a1-00-card",
+      "type": "chapter-card",
+      "chapterNumber": "ACT I",
+      "title": "Born Out of Deregulation",
+      "subtitle": "How a desperate 1981 marketing gimmick grew larger than the planes.",
+      "narration": "Act one: how airline deregulation accidentally invented a private currency.",
+      "durationSec": 4.9,
+      "accent": "gold",
+      "sfx": "whoosh"
+    },
+    {
+      "id": "a1-01-cab-quote",
+      "type": "newspaper-quote",
+      "publication": "FEDERAL REGISTER ARCHIVE",
+      "dateLabel": "OCT 24, 1978",
+      "headline": "President Carter Signs Airline Deregulation Act",
+      "quote": "After forty years of Civil Aeronautics Board price controls, Washington opened American skies to unrestricted route entry and ruthless ticket-price competition almost overnight.",
+      "highlightText": "ruthless ticket-price competition almost overnight",
+      "narration": "Until 1978, the federal government told airlines where to fly and what to charge. When Congress passed the Airline Deregulation Act, that cozy cartel vanished overnight.",
+      "durationSec": 10.8,
+      "accent": "blue",
+      "source": "Airline Deregulation Act of 1978 (Pub. L. 95-504)",
+      "sfx": "paper"
+    },
+    {
+      "id": "a1-02-margin-stat",
+      "type": "kinetic-stat",
+      "label": "Long-Run Global Airline Net Margin",
+      "value": 3,
+      "prefix": "~",
+      "suffix": "%",
+      "decimals": 0,
+      "caption": "Over decades, global commercial flying keeps roughly three pennies on every ticket dollar.",
+      "comparisonPct": 3,
+      "comparisonLabel": "Average net profit retained per $1 of revenue",
+      "narration": "Upstart discount carriers slashed fares in half, while oil shocks sent jet fuel skyrocketing. Across full economic cycles, global passenger aviation averages roughly three percent net margins.",
+      "durationSec": 10.5,
+      "accent": "red",
+      "source": "IATA Global Airline Industry Benchmarks",
+      "sfx": "whoosh"
+    },
+    {
+      "id": "a1-03-split-reg",
+      "type": "split-compare",
+      "title": "Before vs. After 1978",
+      "leftTitle": "Regulated Era",
+      "leftValue": "Fixed Fares",
+      "leftDetail": "Guaranteed routes, perks competed on food & lounges",
+      "rightTitle": "Deregulated Era",
+      "rightValue": "Price Wars",
+      "rightDetail": "Cutthroat discounting, commodity seats, bankruptcies",
+      "narration": "Before deregulation, carriers competed with piano bars and lobster tails because ticket prices were fixed. Afterward, seats became pure commodities, and passengers chased the cheapest fare.",
+      "durationSec": 10.3,
+      "accent": "blue",
+      "source": "U.S. Aviation Economic History",
+      "sfx": "click"
+    },
+    {
+      "id": "a1-04-may1981",
+      "type": "hook-title",
+      "kicker": "MAY 1, 1981",
+      "headline": "The Birth of AAdvantage",
+      "subheadline": "American Airlines turns a reservation mainframe into a loyalty machine.",
+      "narration": "Desperate to retain lucrative business flyers, American Airlines mined its computerized Sabre reservation database. On May first, 1981, it launched a quiet experiment called AAdvantage.",
+      "durationSec": 10.2,
+      "accent": "gold",
+      "source": "American Airlines Historical Archive",
+      "sfx": "sub-boom"
+    },
+    {
+      "id": "a1-05-sabre-map",
+      "type": "world-map",
+      "title": "The Texas Launchpad of Loyalty",
+      "subtitle": "American Airlines wired Sabre out of Dallas–Fort Worth to track every flyer",
+      "highlightCountries": [
+        "840"
+      ],
+      "marker": {
+        "lon": -97.04,
+        "lat": 32.9,
+        "label": "DALLAS / DFW HQ"
+      },
+      "narration": "Built from Dallas–Fort Worth, Sabre gave American an unprecedented software edge. For the first time, an airline could automatically identify repeat travelers and tally every mile flown.",
+      "durationSec": 10.4,
+      "accent": "blue",
+      "source": "SABRE Reservation System History",
+      "sfx": "whoosh"
+    },
+    {
+      "id": "a1-06-race-chart",
+      "type": "animated-chart",
+      "chartType": "bar",
+      "title": "Early Loyalty Launch Timeline (Days After AA)",
+      "unitPrefix": "+",
+      "unitSuffix": " days",
+      "callout": "Instant Copycat Race",
+      "data": [
+        {
+          "label": "AAdvantage",
+          "value": 0,
+          "highlight": true
+        },
+        {
+          "label": "United Mileage Plus",
+          "value": 6,
+          "highlight": false
+        },
+        {
+          "label": "Delta Frequent Flyer",
+          "value": 153,
+          "highlight": false
+        }
+      ],
+      "narration": "The competitive panic was immediate. Just six days after American debuted AAdvantage, United rolled out Mileage Plus, and Delta rushed its own program live months later.",
+      "durationSec": 10.4,
+      "accent": "gold",
+      "source": "Aviation History / Airline Press Archives (1981)",
+      "sfx": "whoosh"
+    },
+    {
+      "id": "a1-07-empty-seat",
+      "type": "split-compare",
+      "title": "The Breakthrough Economic Arbitrage",
+      "leftTitle": "Unsold Cabin Seat",
+      "leftValue": "$0",
+      "leftDetail": "Perishes instantly once boarding doors lock",
+      "rightTitle": "Award Redemption",
+      "rightValue": "Near $0 Cost",
+      "rightDetail": "Extra peanut bag, minor fuel burn on empty seat",
+      "narration": "The genius of early miles lay in perishable inventory. An empty seat generates zero dollars once doors close, so awarding it costs an airline almost nothing.",
+      "durationSec": 10.3,
+      "accent": "green",
+      "source": "Airline Yield Management Fundamentals",
+      "sfx": "click"
+    },
+    {
+      "id": "a1-08-banker-twist",
+      "type": "hook-title",
+      "kicker": "THE 1987 PIVOT",
+      "headline": "Selling Miles to Strangers",
+      "subheadline": "The moment points stopped requiring an airplane ticket at all.",
+      "narration": "For six years, miles remained a clever marketing rebate for actual passengers. Then in 1987, airlines discovered something far richer: selling miles directly to credit card banks.",
+      "durationSec": 10,
+      "accent": "gold",
+      "source": "History of Co-Branded Credit Cards",
+      "sfx": "sub-boom"
+    },
+    {
+      "id": "a1-09-citi-quote",
+      "type": "newspaper-quote",
+      "publication": "CARD INDUSTRY CHRONICLE",
+      "dateLabel": "1987",
+      "headline": "First Major Airline Co-Branded Card Debuts",
+      "quote": "When Citibank partnered with American Airlines in 1987 to award one mile per dollar spent, consumers suddenly chased plane tickets at the grocery register instead of the gate.",
+      "highlightText": "one mile per dollar spent",
+      "narration": "Citibank and American Airlines pioneered the modern template in 1987. By offering one mile per dollar spent, credit card plastic turned everyday errands into future vacations.",
+      "durationSec": 10.6,
+      "accent": "gold",
+      "source": "Citi / AAdvantage Partnership History",
+      "sfx": "paper"
+    },
+    {
+      "id": "a1-10-break-stat",
+      "type": "kinetic-stat",
+      "label": "Years Delta & Amex Have Partnered",
+      "value": 28,
+      "prefix": "",
+      "suffix": "+ yrs",
+      "decimals": 0,
+      "caption": "Delta launched its flagship American Express co-brand alliance in 1996.",
+      "comparisonPct": 90,
+      "comparisonLabel": "One of the longest co-brand alliances in finance",
+      "narration": "Delta cemented its own superpower in 1996 by aligning with American Express. Nearly three decades later, that partnership has become the single richest contract in aviation.",
+      "durationSec": 10.2,
+      "accent": "blue",
+      "source": "Delta Air Lines / American Express Disclosures",
+      "sfx": "whoosh"
+    },
+    {
+      "id": "a1-11-hub-fortress",
+      "type": "world-map",
+      "title": "Fortress Hubs Built Captive Borrowers",
+      "subtitle": "Dominating Atlanta, Dallas, and Chicago locked regional households into one card",
+      "highlightCountries": [
+        "840",
+        "124"
+      ],
+      "marker": {
+        "lon": -84.42,
+        "lat": 33.64,
+        "label": "ATLANTA / DELTA FORTRESS"
+      },
+      "narration": "Waves of airline mergers created fortress hubs across America. If Delta operates seventy percent of departures in Atlanta, every local household naturally wants a SkyMiles card.",
+      "durationSec": 10.6,
+      "accent": "gold",
+      "source": "U.S. Bureau of Transportation Statistics",
+      "sfx": "whoosh"
+    },
+    {
+      "id": "a1-12-consolidation",
+      "type": "animated-chart",
+      "chartType": "bar",
+      "title": "Approx. U.S. Domestic Capacity Share (Top 4)",
+      "unitPrefix": "~",
+      "unitSuffix": "%",
+      "callout": "Post-Merger Oligopoly",
+      "data": [
+        {
+          "label": "American",
+          "value": 18,
+          "highlight": false
+        },
+        {
+          "label": "Delta",
+          "value": 17,
+          "highlight": true
+        },
+        {
+          "label": "Southwest",
+          "value": 17,
+          "highlight": false
+        },
+        {
+          "label": "United",
+          "value": 16,
+          "highlight": false
+        },
+        {
+          "label": "All Others",
+          "value": 32,
+          "highlight": false
+        }
+      ],
+      "narration": "Decades of bankruptcies and consolidations shrunk dozens of rivals into four domestic giants. With fewer choices at the airport, co-brand credit cards gained unmatched pricing power.",
+      "durationSec": 10.5,
+      "accent": "blue",
+      "source": "U.S. BTS / Industry Capacity Share Estimates (Illustrative)",
+      "sfx": "whoosh"
+    },
+    {
+      "id": "a1-13-phone-offer",
+      "type": "phone-mockup",
+      "appName": "IN-FLIGHT PITCH",
+      "badge": "CONVERSION MACHINE",
+      "headline": "Apply Now: 60,000 Bonus Miles",
+      "priceTag": "$99–$650/yr",
+      "subline": "Flight attendants pitch credit cards at 35,000 feet",
+      "alertText": "Earn one free round-trip before landing",
+      "narration": "That is why flight attendants walk down the aisle pitching credit card applications mid-flight. You are not just a passenger; you are a high-value financial lead.",
+      "durationSec": 10.1,
+      "accent": "gold",
+      "source": "Major U.S. Airline In-Flight Acquisition Programs",
+      "sfx": "click"
+    },
+    {
+      "id": "a1-14-split-margin",
+      "type": "split-compare",
+      "title": "Core Flying vs. Mile Manufacturing",
+      "leftTitle": "Selling a Ticket",
+      "leftValue": "CapEx Heavy",
+      "leftDetail": "$100M jets, jet fuel hedges, storm cancellations",
+      "rightTitle": "Selling a Mile",
+      "rightValue": "Asset Light",
+      "rightDetail": "Database entry sold at massive upfront gross margin",
+      "narration": "Selling a seat requires hundred-million-dollar aircraft, pilots, and oil bets. Selling a mile requires updating one row in a database and collecting an immediate bank wire.",
+      "durationSec": 10.2,
+      "accent": "green",
+      "source": "Airline Financial Structure Analysis",
+      "sfx": "click"
+    },
+    {
+      "id": "a1-15-act1-bridge",
+      "type": "kinetic-stat",
+      "label": "Delta-Amex Long-Term Cash Target",
+      "value": 10,
+      "prefix": "$",
+      "suffix": "B",
+      "decimals": 0,
+      "caption": "Delta management has stated a long-term goal of reaching $10B/year from Amex.",
+      "comparisonPct": 74,
+      "comparisonLabel": "Progress reached by FY2024 ($7.4B of $10B goal)",
+      "narration": "What started as a desperate discount program mutated into a ten-billion-dollar cash target. Next, let us crack open the actual plumbing of the mileage printing press.",
+      "durationSec": 10.5,
+      "accent": "gold",
+      "source": "Delta Air Lines Investor Day Guidance",
+      "sfx": "sub-boom"
+    },
+    {
+      "id": "a2-00-card",
+      "type": "chapter-card",
+      "chapterNumber": "ACT II",
+      "title": "The Mileage Printing Press",
+      "subtitle": "Tracing every penny from your checkout tap to an airline balance sheet.",
+      "narration": "Act two: inside the accounting machine that turns credit card swipes into cash.",
+      "durationSec": 4.9,
+      "accent": "blue",
+      "sfx": "whoosh"
+    },
+    {
+      "id": "a2-01-swipe-split",
+      "type": "split-compare",
+      "title": "Anatomy of a $100 Card Swipe",
+      "leftTitle": "Merchant Keeps",
+      "leftValue": "~$97.50",
+      "leftDetail": "Pays ~$2.50 processing & interchange fee (illustrative)",
+      "rightTitle": "Bank & Airline Split",
+      "rightValue": "~$2.50",
+      "rightDetail": "Issuing bank keeps a cut, buys wholesale miles",
+      "narration": "Imagine spending one hundred dollars on an airline card. The store pays roughly two dollars fifty in swipe fees, and the bank shares that toll with the airline.",
+      "durationSec": 10.7,
+      "accent": "gold",
+      "source": "Illustrative U.S. Rewards Credit Card Interchange Model",
+      "sfx": "click"
+    },
+    {
+      "id": "a2-02-delta-growth",
+      "type": "animated-chart",
+      "chartType": "line",
+      "title": "Delta Remuneration From Amex (USD Billions)",
+      "unitPrefix": "$",
+      "unitSuffix": "B",
+      "callout": "+80% vs. 2019",
+      "data": [
+        {
+          "label": "2019",
+          "value": 4.1,
+          "highlight": false
+        },
+        {
+          "label": "2021",
+          "value": 4,
+          "highlight": false
+        },
+        {
+          "label": "2022",
+          "value": 5.7,
+          "highlight": false
+        },
+        {
+          "label": "2023",
+          "value": 6.8,
+          "highlight": false
+        },
+        {
+          "label": "2024",
+          "value": 7.4,
+          "highlight": true
+        }
+      ],
+      "narration": "Look at Delta’s audited cash curve from American Express. From four point one billion in 2019, it surged straight to seven point four billion by 2024.",
+      "durationSec": 10.6,
+      "accent": "gold",
+      "source": "Delta Air Lines Annual Form 10-K Filings (2019–2024)",
+      "sfx": "whoosh"
+    },
+    {
+      "id": "a2-03-gdp-stat",
+      "type": "kinetic-stat",
+      "label": "U.S. GDP Flowing Through Delta Amex Cards",
+      "value": 1,
+      "prefix": "~",
+      "suffix": "%",
+      "decimals": 0,
+      "caption": "Delta executives have noted card spend on co-brand portfolios approaches ~1% of U.S. GDP.",
+      "comparisonPct": 100,
+      "comparisonLabel": "Single airline loyalty portfolio rivaling national consumption",
+      "narration": "Management has openly boasted that roughly one percent of the entire United States economy flows across Delta American Express cards—far beyond airports or hotel desks.",
+      "durationSec": 10.4,
+      "accent": "blue",
+      "source": "Delta Air Lines Investor Day Presentations",
+      "sfx": "sub-boom"
+    },
+    {
+      "id": "a2-04-wholesale-quote",
+      "type": "newspaper-quote",
+      "publication": "SEC ACCOUNTING DISCLOSURES",
+      "dateLabel": "ASC 606",
+      "headline": "How Airlines Split Cash From Co-Brand Banks",
+      "quote": "When a bank buys miles in bulk, accounting standards split the cash between two buckets: deferred future air travel and immediate, ultra-high-margin marketing and brand licensing revenue.",
+      "highlightText": "deferred future air travel and immediate",
+      "narration": "Under modern accounting rules, banks buy miles upfront in giant blocks. Airlines book part as a future flight liability and immediately count the marketing slice as revenue.",
+      "durationSec": 10.8,
+      "accent": "green",
+      "source": "ASC 606 Revenue Recognition / Airline 10-K Notes",
+      "sfx": "paper"
+    },
+    {
+      "id": "a2-05-mile-price",
+      "type": "split-compare",
+      "title": "The Wholesale Spread (Illustrative)",
+      "leftTitle": "Bank Buys Mile",
+      "leftValue": "~1.2–1.5¢",
+      "leftDetail": "Paid upfront in cash, often every month",
+      "rightTitle": "Redemption Cost",
+      "rightValue": "~0.4–0.9¢",
+      "rightDetail": "Delivered later on off-peak or managed seats",
+      "narration": "Banks routinely pay roughly one point two to one point five cents per wholesale mile. If the airline fills an otherwise empty seat, its effective delivery cost plummets.",
+      "durationSec": 10.6,
+      "accent": "gold",
+      "source": "Illustrative Estimate Based on Public Loyalty Disclosures",
+      "sfx": "click"
+    },
+    {
+      "id": "a2-06-phone-wallet",
+      "type": "phone-mockup",
+      "appName": "CO-BRAND ECOSYSTEM",
+      "badge": "GROUND SPEND",
+      "headline": "Miles Earned Without Ever Flying",
+      "priceTag": "250,000 pts",
+      "subline": "Groceries · Streaming · Dining · Rental Cars · Shopping Portals",
+      "alertText": "Airline earns revenue even if your suitcase stays in the closet",
+      "narration": "You no longer need to step near a runway to enrich an airline. Dining portals, car rentals, hotels, and streaming subscriptions keep minting points every single month.",
+      "durationSec": 10.2,
+      "accent": "blue",
+      "source": "Major Airline Loyalty Program Ecosystem Disclosures",
+      "sfx": "click"
+    },
+    {
+      "id": "a2-07-big4-chart",
+      "type": "animated-chart",
+      "chartType": "bar",
+      "title": "Reported Co-Brand / Loyalty Cash Inflows (~2023–24)",
+      "unitPrefix": "$",
+      "unitSuffix": "B",
+      "callout": "$20B+ Combined Pool",
+      "data": [
+        {
+          "label": "Delta (Amex)",
+          "value": 7.4,
+          "highlight": true
+        },
+        {
+          "label": "American",
+          "value": 5.5,
+          "highlight": false
+        },
+        {
+          "label": "United",
+          "value": 5.2,
+          "highlight": false
+        },
+        {
+          "label": "Southwest",
+          "value": 4,
+          "highlight": false
+        }
+      ],
+      "narration": "Combine Delta with American, United, and Southwest, and America’s Big Four carriers collect over twenty billion dollars annually from banks and partners before selling a single seat.",
+      "durationSec": 10.7,
+      "accent": "gold",
+      "source": "Approximate Figures from FY2023–24 10-K & Investor Updates",
+      "sfx": "whoosh"
+    },
+    {
+      "id": "a2-08-float-concept",
+      "type": "hook-title",
+      "kicker": "ZERO-INTEREST FLOAT",
+      "headline": "A Loan You Never Realize You Gave",
+      "subheadline": "Upfront cash arrives today. Free flights wait months or years.",
+      "narration": "Think about the timing mismatch. Banks wire cash to the airline right now, while you hoard your points for a honeymoon two years in the future.",
+      "durationSec": 9.8,
+      "accent": "green",
+      "source": "Corporate Treasury & Float Mechanics",
+      "sfx": "sub-boom"
+    },
+    {
+      "id": "a2-09-liability-stat",
+      "type": "kinetic-stat",
+      "label": "Delta Loyalty Deferred Revenue (End 2024)",
+      "value": 8.7,
+      "prefix": "~$",
+      "suffix": "B",
+      "decimals": 1,
+      "caption": "Unredeemed SkyMiles sitting as deferred obligation on Delta’s balance sheet.",
+      "comparisonPct": 68,
+      "comparisonLabel": "Multi-billion-dollar interest-free customer float",
+      "narration": "At the end of 2024, Delta carried nearly nine billion dollars in loyalty deferred revenue. In plain English, that is interest-free cash invested before a single mile is flown.",
+      "durationSec": 10.7,
+      "accent": "blue",
+      "source": "Delta Air Lines FY2024 Form 10-K (Loyalty Program Liability)",
+      "sfx": "whoosh"
+    },
+    {
+      "id": "a2-10-breakage",
+      "type": "split-compare",
+      "title": "What Happens to Forgotten Miles",
+      "leftTitle": "Redeemed Points",
+      "leftValue": "Seat Filled",
+      "leftDetail": "Airline delivers managed, off-peak flight capacity",
+      "rightTitle": "Breakage (Unredeemed)",
+      "rightValue": "Pure Profit",
+      "rightDetail": "Forgotten accounts & closed cards stay as cash",
+      "narration": "Inside the industry, unredeemed points are politely called breakage. Every abandoned account, forgotten login, or cancelled credit card leaves cold cash sitting permanently in airline coffers.",
+      "durationSec": 10.4,
+      "accent": "red",
+      "source": "ASC 606 Breakage Recognition Disclosures",
+      "sfx": "click"
+    },
+    {
+      "id": "a2-11-annual-fee",
+      "type": "phone-mockup",
+      "appName": "PREMIUM CARD TIER",
+      "badge": "RECURRING REVENUE",
+      "headline": "Annual Fee Surge: $550 to $650+",
+      "priceTag": "$650/yr",
+      "subline": "Lounge access · Companion certificates · Priority boarding",
+      "alertText": "High-income households pay subscriptions just to hold the plastic",
+      "narration": "Then come the annual fees—jumping past five hundred fifty to six hundred fifty dollars for metal cards packed with lounge passes. High-earning travelers pay subscriptions just for status.",
+      "durationSec": 10.4,
+      "accent": "gold",
+      "source": "Public Co-Brand Credit Card Fee Schedules (2024)",
+      "sfx": "click"
+    },
+    {
+      "id": "a2-12-margin-compare",
+      "type": "animated-chart",
+      "chartType": "bar",
+      "title": "Illustrative Operating Margin Comparison",
+      "unitPrefix": "~",
+      "unitSuffix": "%",
+      "callout": "10× Profitability Gap",
+      "data": [
+        {
+          "label": "Core Passenger Flying",
+          "value": 4,
+          "highlight": false
+        },
+        {
+          "label": "Regional Feeders",
+          "value": 5,
+          "highlight": false
+        },
+        {
+          "label": "Cargo Operations",
+          "value": 12,
+          "highlight": false
+        },
+        {
+          "label": "Loyalty Unit",
+          "value": 45,
+          "highlight": true
+        }
+      ],
+      "narration": "Core passenger flying scrambles for single-digit margins, constantly hammered by weather and fuel. Loyalty units, by contrast, operate more like software networks, throwing off forty-plus percent margins.",
+      "durationSec": 10.7,
+      "accent": "green",
+      "source": "Illustrative Estimates Based on Airline Investor Presentations",
+      "sfx": "whoosh"
+    },
+    {
+      "id": "a2-13-amex-quote",
+      "type": "newspaper-quote",
+      "publication": "AMERICAN EXPRESS 10-K",
+      "dateLabel": "FY 2024",
+      "headline": "Delta Portfolio Accounts for Over 10% of Amex Volume",
+      "quote": "The Delta co-brand portfolio represents roughly eleven percent of total American Express network billed business and approximately twenty-two percent of worldwide cardmember loans.",
+      "highlightText": "eleven percent of total American Express network billed business",
+      "narration": "This dependence cuts both ways. American Express discloses that Delta cards alone generate roughly eleven percent of its network volume and over a fifth of worldwide card loans.",
+      "durationSec": 10.8,
+      "accent": "blue",
+      "source": "American Express FY2024 Form 10-K",
+      "sfx": "paper"
+    },
+    {
+      "id": "a2-14-mutual-hostage",
+      "type": "world-map",
+      "title": "Wall Street Meets Main Street Terminals",
+      "subtitle": "Atlanta (Delta) and New York (Amex) operate a mutually dependent cash corridor",
+      "highlightCountries": [
+        "840"
+      ],
+      "marker": {
+        "lon": -74,
+        "lat": 40.71,
+        "label": "NYC / AMEX HQ"
+      },
+      "narration": "Atlanta supplies the planes and loyal households; Manhattan supplies the credit lines and payment rails. Neither giant could easily walk away without triggering a shareholder earthquake.",
+      "durationSec": 10.3,
+      "accent": "gold",
+      "source": "Corporate Headquarters & Partnership Analysis",
+      "sfx": "whoosh"
+    },
+    {
+      "id": "a2-15-act2-bridge",
+      "type": "kinetic-stat",
+      "label": "Annual Credit Card Interest Rates (Avg.)",
+      "value": 21,
+      "prefix": "~",
+      "suffix": "%",
+      "decimals": 0,
+      "caption": "Banks justify rich mile purchases through interchange fees and revolving APR interest.",
+      "comparisonPct": 84,
+      "comparisonLabel": "Revolving APR fuel powering bank rewards budgets",
+      "narration": "Banks can gladly wire billions for miles because swipe fees and twenty-one percent credit card interest cover the bill. Then a global catastrophe proved exactly who mattered most.",
+      "durationSec": 10.6,
+      "accent": "red",
+      "source": "Federal Reserve G.19 Consumer Credit Report",
+      "sfx": "sub-boom"
+    },
+    {
+      "id": "a3-00-card",
+      "type": "chapter-card",
+      "chapterNumber": "ACT III",
+      "title": "The Day Wall Street Saw the Vault",
+      "subtitle": "When grounded jets forced airlines to reveal what their miles were really worth.",
+      "narration": "Act three: the 2020 crisis that exposed the real value inside airline tickers.",
+      "durationSec": 4.9,
+      "accent": "red",
+      "sfx": "whoosh"
+    },
+    {
+      "id": "a3-01-crash-stat",
+      "type": "kinetic-stat",
+      "label": "U.S. Passenger Drop at April 2020 Trough",
+      "value": 96,
+      "prefix": "-",
+      "suffix": "%",
+      "decimals": 0,
+      "caption": "TSA checkpoint screenings plunged from ~2.5M daily travelers to under 100,000.",
+      "comparisonPct": 96,
+      "comparisonLabel": "Peak domestic passenger traffic wiped out overnight",
+      "narration": "In April 2020, U.S. airport security screenings plunged ninety-six percent. Empty planes burned cash on desert runways while airlines bled tens of millions of dollars every day.",
+      "durationSec": 10.7,
+      "accent": "red",
+      "source": "U.S. Transportation Security Administration (TSA) Data",
+      "sfx": "sub-boom"
+    },
+    {
+      "id": "a3-02-desert-split",
+      "type": "split-compare",
+      "title": "What Lenders Refused vs. Accepted (2020)",
+      "leftTitle": "Physical Fleet",
+      "leftValue": "Illiquid Metal",
+      "leftDetail": "Jets parked in Mojave desert with zero lease demand",
+      "rightTitle": "Loyalty Unit",
+      "rightValue": "Prime Collateral",
+      "rightDetail": "Contracted bank cash flows still hitting accounts",
+      "narration": "Airlines desperately needed billions in rescue financing, yet bondholders hesitated to accept grounded jets as collateral. Nobody buys used airplanes during a global lockdown.",
+      "durationSec": 10.1,
+      "accent": "blue",
+      "source": "2020 Airline Debt Restructuring Markets",
+      "sfx": "click"
+    },
+    {
+      "id": "a3-03-united-hook",
+      "type": "hook-title",
+      "kicker": "JUNE 2020 FILING",
+      "headline": "United Opens the Black Box",
+      "subheadline": "MileagePlus pledged to raise $6.8 billion in survival debt.",
+      "narration": "So United Airlines pulled an unprecedented lever. In June 2020, it handed independent appraisers the secret financial statements of MileagePlus—and shocked every analyst on Wall Street.",
+      "durationSec": 10.2,
+      "accent": "gold",
+      "source": "United Airlines SEC Form 8-K (June 2020)",
+      "sfx": "sub-boom"
+    },
+    {
+      "id": "a3-04-valuation-chart",
+      "type": "animated-chart",
+      "chartType": "bar",
+      "title": "2020–21 Standalone Loyalty Appraisals (USD Billions)",
+      "unitPrefix": "$",
+      "unitSuffix": "B",
+      "callout": "Worth More Than the Airlines",
+      "data": [
+        {
+          "label": "United MileagePlus",
+          "value": 21.9,
+          "highlight": false
+        },
+        {
+          "label": "Delta SkyMiles",
+          "value": 26,
+          "highlight": true
+        },
+        {
+          "label": "AAdvantage (Midpoint)",
+          "value": 25.5,
+          "highlight": false
+        }
+      ],
+      "narration": "Appraisers valued MileagePlus at nearly twenty-two billion dollars. Delta SkyMiles drew a twenty-six billion dollar valuation. American’s AAdvantage landed between nineteen point five and thirty-one billion.",
+      "durationSec": 10.8,
+      "accent": "gold",
+      "source": "Airline SEC Form 8-K Debt Collateral Filings (2020–2021)",
+      "sfx": "whoosh"
+    },
+    {
+      "id": "a3-05-market-cap-split",
+      "type": "split-compare",
+      "title": "The Absurd 2020 Market Inversion",
+      "leftTitle": "United Entire Company",
+      "leftValue": "~$9–10B",
+      "leftDetail": "Public equity market cap during June 2020",
+      "rightTitle": "MileagePlus Alone",
+      "rightValue": "$21.9B",
+      "rightDetail": "Standalone appraised collateral valuation",
+      "narration": "Stop and absorb that arithmetic. While United’s entire stock market valuation hovered near ten billion dollars, lenders valued its frequent-flyer program alone at more than twice as much.",
+      "durationSec": 10.7,
+      "accent": "red",
+      "source": "United SEC 8-K / Historical Market Cap Data (June 2020)",
+      "sfx": "click"
+    },
+    {
+      "id": "a3-06-cayman-map",
+      "type": "world-map",
+      "title": "The Offshore Bankruptcy Firewall",
+      "subtitle": "MileagePlus and SkyMiles IP moved into Cayman Islands holding entities",
+      "highlightCountries": [
+        "840"
+      ],
+      "marker": {
+        "lon": -81.25,
+        "lat": 19.31,
+        "label": "CAYMAN ISLANDS SPVs"
+      },
+      "narration": "To seal those massive loans, carriers shifted trademarks, member databases, and bank contracts into special-purpose entities in the Cayman Islands, legally insulated from potential airline bankruptcy.",
+      "durationSec": 10.6,
+      "accent": "blue",
+      "source": "SEC 8-K Indentures (SkyMiles IP Ltd / MileagePlus IP)",
+      "sfx": "whoosh"
+    },
+    {
+      "id": "a3-07-spv-quote",
+      "type": "newspaper-quote",
+      "publication": "FINANCIAL FILINGS ANALYSIS",
+      "dateLabel": "2020",
+      "headline": "Bondholders Paid First Even If Jets Stop Flying",
+      "quote": "By transferring loyalty intellectual property into bankruptcy-remote subsidiaries, airlines reassured institutional investors that bank cash flows would continue servicing debt through severe turbulence.",
+      "highlightText": "bankruptcy-remote subsidiaries",
+      "narration": "In effect, airlines told Wall Street a quiet truth: even if the planes stop flying and enter Chapter Eleven, our credit card cash flows will keep paying you.",
+      "durationSec": 10.4,
+      "accent": "gold",
+      "source": "2020 U.S. Airline Loyalty Bond Offering Documents",
+      "sfx": "paper"
+    },
+    {
+      "id": "a3-08-delta-raise",
+      "type": "kinetic-stat",
+      "label": "Delta SkyMiles Debt Raise (Sept 2020)",
+      "value": 9,
+      "prefix": "$",
+      "suffix": "B",
+      "decimals": 1,
+      "caption": "Upsized from $6.5B after intense institutional investor demand.",
+      "comparisonPct": 90,
+      "comparisonLabel": "Record-setting airline loyalty-backed financing",
+      "narration": "Investor appetite was ferocious. Delta initially sought six point five billion against SkyMiles, but pension funds and asset managers scrambled so hard that Delta upsized it to nine billion.",
+      "durationSec": 10.8,
+      "accent": "green",
+      "source": "Delta Air Lines Press Release & SEC 8-K (Sept 2020)",
+      "sfx": "whoosh"
+    },
+    {
+      "id": "a3-09-card-spend-resilience",
+      "type": "animated-chart",
+      "chartType": "line",
+      "title": "Illustrative Pandemic Resilience (2019 = 100)",
+      "unitPrefix": "",
+      "unitSuffix": " idx",
+      "callout": "Card Cash Barely Blinked",
+      "data": [
+        {
+          "label": "Q4 2019",
+          "value": 100,
+          "highlight": false
+        },
+        {
+          "label": "Q2 2020",
+          "value": 15,
+          "highlight": false
+        },
+        {
+          "label": "Q4 2020",
+          "value": 38,
+          "highlight": false
+        },
+        {
+          "label": "Q2 2021",
+          "value": 64,
+          "highlight": true
+        }
+      ],
+      "narration": "Notice why Wall Street trusted loyalty so deeply. Even when passengers vanished, households stayed home ordering groceries, electronics, and takeout on their airline cards—keeping cash flowing.",
+      "durationSec": 10.6,
+      "accent": "blue",
+      "source": "Illustrative Recovery Index (Airline Earnings Calls, 2020–21)",
+      "sfx": "whoosh"
+    },
+    {
+      "id": "a3-10-spinoff-debate",
+      "type": "split-compare",
+      "title": "Why Don’t Airlines Spin Off Their Banks?",
+      "leftTitle": "Spin Out Loyalty",
+      "leftValue": "Quick Pop",
+      "leftDetail": "Unlock standalone tech-like valuation multiple",
+      "rightTitle": "Keep Together",
+      "rightValue": "Full Control",
+      "rightDetail": "Protect seat inventory pricing & bankruptcy lifeline",
+      "narration": "Analysts immediately asked: why not spin SkyMiles or MileagePlus off as standalone public stocks? Because separating the bank destroys the airline’s ultimate margin subsidy and crisis shield.",
+      "durationSec": 10.5,
+      "accent": "gold",
+      "source": "Wall Street Equity Research Commentary",
+      "sfx": "click"
+    },
+    {
+      "id": "a3-11-air-canada",
+      "type": "world-map",
+      "title": "Canada Tried the Spin-Off Experiment",
+      "subtitle": "Air Canada sold Aeroplan in 2005 — then paid billions to buy it back in 2019",
+      "highlightCountries": [
+        "124"
+      ],
+      "marker": {
+        "lon": -73.57,
+        "lat": 45.5,
+        "label": "MONTREAL / AIR CANADA"
+      },
+      "narration": "Canada actually tested that spin-off theory. Air Canada separated its Aeroplan loyalty unit during bankruptcy, only to realize years later it surrendered its crown jewel and bought it back.",
+      "durationSec": 10.8,
+      "accent": "blue",
+      "source": "Air Canada / Aimia Aeroplan Acquisition (2019)",
+      "sfx": "whoosh"
+    },
+    {
+      "id": "a3-12-buyback-stat",
+      "type": "kinetic-stat",
+      "label": "Air Canada Buyback of Aeroplan (2019)",
+      "value": 450,
+      "prefix": "C$",
+      "suffix": "M",
+      "decimals": 0,
+      "caption": "Cash payment plus assumption of ~C$1.9B in Aeroplan miles liability.",
+      "comparisonPct": 75,
+      "comparisonLabel": "Reuniting the loyalty bank with the airline",
+      "narration": "Air Canada paid four hundred fifty million Canadian dollars plus assumed nearly two billion in point liabilities just to regain total control over its own currency.",
+      "durationSec": 10.1,
+      "accent": "gold",
+      "source": "Air Canada FY2019 Acquisition Filing",
+      "sfx": "whoosh"
+    },
+    {
+      "id": "a3-13-negative-ev",
+      "type": "phone-mockup",
+      "appName": "WALL STREET SCREENER",
+      "badge": "STRUCTURAL TRUTH",
+      "headline": "Market Implied Airline Value: ~$0",
+      "priceTag": "LOYALTY > CAP",
+      "subline": "At panic troughs, investors priced jets & gates as free add-ons",
+      "alertText": "Flying passengers is the loss leader keeping the vault open",
+      "narration": "For Wall Street traders, 2020 permanently rewired how airline tickers get priced. In downturns, investors effectively value the airplanes at zero and treat airlines like leveraged card issuers.",
+      "durationSec": 10.7,
+      "accent": "red",
+      "source": "Institutional Airline Valuation Analysis",
+      "sfx": "click"
+    },
+    {
+      "id": "a3-14-post-pandemic",
+      "type": "newspaper-quote",
+      "publication": "QUARTERLY EARNINGS CALLS",
+      "dateLabel": "2023–2024",
+      "headline": "Premium Travel & Card Fees Lead Recovery",
+      "quote": "Even as budget airlines struggled with rising pilot wages and aircraft delays, legacy carriers delivered record loyalty revenue powered by affluent co-brand cardholders.",
+      "highlightText": "record loyalty revenue powered by affluent co-brand cardholders",
+      "narration": "Fast-forward past the pandemic, and the gap exploded wider. Budget airlines lacking giant credit card empires scrambled for profits, while legacy carriers soared on affluent cardholder fees.",
+      "durationSec": 10.7,
+      "accent": "green",
+      "source": "U.S. Airline Earnings Releases (2023–2024)",
+      "sfx": "paper"
+    },
+    {
+      "id": "a3-15-act3-bridge",
+      "type": "hook-title",
+      "kicker": "THE CATCH",
+      "headline": "Every Central Bank Faces Temptation",
+      "subheadline": "What happens when the issuer can print infinite miles—and change prices overnight?",
+      "narration": "Yet this brilliant business hides an unavoidable flaw. Just like a reckless central bank, an airline controls the printing press—and it gets to decide what your savings buy.",
+      "durationSec": 10.5,
+      "accent": "red",
+      "source": "Monetary Analogy / Airline Loyalty Economics",
+      "sfx": "sub-boom"
+    },
+    {
+      "id": "a4-00-card",
+      "type": "chapter-card",
+      "chapterNumber": "ACT IV",
+      "title": "Silent Inflation",
+      "subtitle": "How dynamic pricing quietly erodes every point sitting in your account.",
+      "narration": "Act four: silent inflation inside your frequent-flyer balance.",
+      "durationSec": 4.8,
+      "accent": "red",
+      "sfx": "whoosh"
+    },
+    {
+      "id": "a4-01-no-fdic",
+      "type": "split-compare",
+      "title": "Real Dollars vs. Airline Miles",
+      "leftTitle": "U.S. Bank Deposit",
+      "leftValue": "FDIC Insured",
+      "leftDetail": "Federal reserve rules, statutory consumer protections",
+      "rightTitle": "Frequent-Flyer Mile",
+      "rightValue": "Zero Guarantee",
+      "rightDetail": "Program rules can change anytime without notice",
+      "narration": "Real bank deposits carry federal insurance and legally enforceable withdrawal rights. Airline miles sit inside unregulated corporate terms allowing the carrier to rewrite values anytime it pleases.",
+      "durationSec": 10.5,
+      "accent": "red",
+      "source": "Airline Loyalty Terms & Conditions",
+      "sfx": "click"
+    },
+    {
+      "id": "a4-02-dynamic-shift",
+      "type": "newspaper-quote",
+      "publication": "TRAVEL INDUSTRY ARCHIVE",
+      "dateLabel": "2015–2023",
+      "headline": "Major U.S. Carriers Abandon Fixed Award Charts",
+      "quote": "By retiring published zone-based redemption tables in favor of opaque algorithmic dynamic pricing, airlines gained total flexibility to raise mile costs whenever cash tickets surged.",
+      "highlightText": "opaque algorithmic dynamic pricing",
+      "narration": "For decades, fixed award charts guaranteed how many miles booked a flight. One by one, Delta, United, and American dismantled those charts in favor of algorithmic dynamic pricing.",
+      "durationSec": 10.8,
+      "accent": "blue",
+      "source": "Delta, United & American Loyalty Policy Changes",
+      "sfx": "paper"
+    },
+    {
+      "id": "a4-03-deval-chart",
+      "type": "animated-chart",
+      "chartType": "bar",
+      "title": "Illustrative Miles Needed (Peak Intl. Business RT)",
+      "unitPrefix": "",
+      "unitSuffix": "k",
+      "callout": "Silent Purchasing Power Erosion",
+      "data": [
+        {
+          "label": "2012 Chart",
+          "value": 100,
+          "highlight": false
+        },
+        {
+          "label": "2017 Saver",
+          "value": 140,
+          "highlight": false
+        },
+        {
+          "label": "2021 Dynamic",
+          "value": 210,
+          "highlight": false
+        },
+        {
+          "label": "2024 Peak",
+          "value": 320,
+          "highlight": true
+        }
+      ],
+      "narration": "Watch what silent inflation does to your vacation dream. An international business seat that once cost a predictable hundred thousand miles can now spike past three hundred thousand overnight.",
+      "durationSec": 10.7,
+      "accent": "red",
+      "source": "Illustrative Historical Award Redemption Comparison",
+      "sfx": "whoosh"
+    },
+    {
+      "id": "a4-04-phone-surge",
+      "type": "phone-mockup",
+      "appName": "AIRLINE BOOKING APP",
+      "badge": "DYNAMIC SURGE",
+      "headline": "Round-Trip Economy: New York → London",
+      "priceTag": "92,000 mi",
+      "subline": "Was ~45,000–60,000 miles on legacy fixed award charts",
+      "alertText": "Taxes & carrier surcharges may still apply ($200+)",
+      "narration": "Open the booking app on a holiday weekend and watch the algorithm respond. Points no longer insulate travelers from cash price spikes; they simply mirror them upward.",
+      "durationSec": 10.3,
+      "accent": "red",
+      "source": "Illustrative Award Search Example",
+      "sfx": "click"
+    },
+    {
+      "id": "a4-05-liability-trick",
+      "type": "kinetic-stat",
+      "label": "Illustrative Balance Sheet Value Shift",
+      "value": 30,
+      "prefix": "-",
+      "suffix": "%",
+      "decimals": 0,
+      "caption": "Devaluing miles reduces future seat liability while past bank cash stays banked.",
+      "comparisonPct": 30,
+      "comparisonLabel": "Illustrative drop in purchasing power when charts vanish",
+      "narration": "Here is the quiet brilliance from management’s chair. Every time they devalue miles, the real cost of settling outstanding obligations drops—while the cash banks paid years ago stays.",
+      "durationSec": 10.7,
+      "accent": "gold",
+      "source": "Illustrative Loyalty Liability Mechanics",
+      "sfx": "sub-boom"
+    },
+    {
+      "id": "a4-06-status-change",
+      "type": "hook-title",
+      "kicker": "SEPTEMBER 2023",
+      "headline": "When Flying Stopped Earning Status",
+      "subheadline": "Delta tries tying elite tiers purely to spending—and triggers a revolt.",
+      "narration": "In September 2023, Delta pushed this logic to its startling conclusion. It announced that elite frequent-flyer status would stop rewarding distance flown—and track only dollars spent.",
+      "durationSec": 10.4,
+      "accent": "blue",
+      "source": "Delta Air Lines SkyMiles Program Announcement (Sept 2023)",
+      "sfx": "sub-boom"
+    },
+    {
+      "id": "a4-07-mqd-split",
+      "type": "split-compare",
+      "title": "Old Loyalty vs. New Spend Loyalty",
+      "leftTitle": "Classic Frequent Flyer",
+      "leftValue": "Butt in Seat",
+      "leftDetail": "Long-haul segments and miles actually flown",
+      "rightTitle": "Modern Card Holder",
+      "rightValue": "MQD Spending",
+      "rightDetail": "Big card swipes & pricey cabins buy status faster",
+      "narration": "Road warriors who slept in economy seats every Monday suddenly lost priority to suburban executives buying furniture on Reserve credit cards. Customers erupted so loudly Delta partially reversed course.",
+      "durationSec": 10.8,
+      "accent": "gold",
+      "source": "Delta SkyMiles Policy Backlash & Revision (Oct 2023)",
+      "sfx": "click"
+    },
+    {
+      "id": "a4-08-lounge-crowd",
+      "type": "kinetic-stat",
+      "label": "Annual Fee of Top Co-Brand Card Tiers",
+      "value": 650,
+      "prefix": "$",
+      "suffix": "",
+      "decimals": 0,
+      "caption": "Delta SkyMiles Reserve personal card rose to $650/yr in 2024 amid lounge crowding.",
+      "comparisonPct": 65,
+      "comparisonLabel": "Rising price gate to control overcrowded airport clubs",
+      "narration": "When everyone buys priority through plastic, airport lounges turn into standing-room cafeterias. So airlines hike annual card fees to six hundred fifty dollars simply to ration the buffet.",
+      "durationSec": 10.6,
+      "accent": "red",
+      "source": "American Express / Delta Reserve Card Fee Schedule (2024)",
+      "sfx": "whoosh"
+    },
+    {
+      "id": "a4-09-regressive-quote",
+      "type": "newspaper-quote",
+      "publication": "FEDERAL RESERVE RESEARCH",
+      "dateLabel": "ECONOMIC PAPER",
+      "headline": "Who Really Pays for Credit Card Rewards?",
+      "quote": "Empirical studies show merchants embed interchange fees into uniform retail prices, transferring billions annually from cash, debit, and lower-income shoppers toward premium rewards cardholders.",
+      "highlightText": "transferring billions annually from cash, debit, and lower-income shoppers",
+      "narration": "But the most controversial ledger line stays invisible at the supermarket. Because stores rarely discount cash, debit and cash shoppers quietly subsidize wealthy travelers’ free flights.",
+      "durationSec": 10.5,
+      "accent": "red",
+      "source": "Federal Reserve Bank of Boston / Merchant Fee Research",
+      "sfx": "paper"
+    },
+    {
+      "id": "a4-10-subsidy-chart",
+      "type": "animated-chart",
+      "chartType": "bar",
+      "title": "Annual Hidden Rewards Transfer (Illustrative Avg.)",
+      "unitPrefix": "$",
+      "unitSuffix": "/yr",
+      "callout": "Reverse Robin Hood Effect",
+      "data": [
+        {
+          "label": "Cash/Debit Household",
+          "value": -150,
+          "highlight": false
+        },
+        {
+          "label": "Basic Credit User",
+          "value": 120,
+          "highlight": false
+        },
+        {
+          "label": "Premium Travel Card",
+          "value": 950,
+          "highlight": true
+        }
+      ],
+      "narration": "Think of it as a reverse Robin Hood tax built inside everyday retail prices. People using debit or cash pay higher shelf prices without ever collecting a boarding pass.",
+      "durationSec": 10.4,
+      "accent": "red",
+      "source": "Illustrative Household Distribution Based on Fed Research",
+      "sfx": "whoosh"
+    },
+    {
+      "id": "a4-11-apr-trap",
+      "type": "split-compare",
+      "title": "Chasing 2% Miles vs. Paying 21% APR",
+      "leftTitle": "Mile Rebate Earned",
+      "leftValue": "~$20",
+      "leftDetail": "Reward on a $1,000 monthly charge (illustrative)",
+      "rightTitle": "One Month Revolve",
+      "rightValue": "~$17.50+",
+      "rightDetail": "Interest charge at ~21% APR wipes out the win",
+      "narration": "And for anyone carrying a monthly balance, the math flips brutally. One month of revolving twenty-one percent interest vaporizes an entire year of glamorous frequent-flyer points.",
+      "durationSec": 10.3,
+      "accent": "blue",
+      "source": "Illustrative Credit Card Carry Cost Calculation",
+      "sfx": "click"
+    },
+    {
+      "id": "a4-12-cpp-decay",
+      "type": "animated-chart",
+      "chartType": "line",
+      "title": "Illustrative Value per Mile (Cents per Point)",
+      "unitPrefix": "",
+      "unitSuffix": "¢",
+      "callout": "Compounding Silent Decay",
+      "data": [
+        {
+          "label": "2010",
+          "value": 2,
+          "highlight": false
+        },
+        {
+          "label": "2015",
+          "value": 1.6,
+          "highlight": false
+        },
+        {
+          "label": "2020",
+          "value": 1.3,
+          "highlight": false
+        },
+        {
+          "label": "2024",
+          "value": 1.1,
+          "highlight": true
+        }
+      ],
+      "narration": "Unlike cash invested in an index fund or even a savings account, points earn zero interest. Over ten years, silent devaluation steadily shrinks their real purchasing power.",
+      "durationSec": 10.4,
+      "accent": "gold",
+      "source": "Illustrative Redemption Benchmark Trend",
+      "sfx": "whoosh"
+    },
+    {
+      "id": "a4-13-phone-expire",
+      "type": "phone-mockup",
+      "appName": "CONSUMER COMPLAINT LOG",
+      "badge": "DOT REVIEW",
+      "headline": "Account Locked · Terms Changed",
+      "priceTag": "POINTS FROZEN",
+      "subline": "Devaluations · Blackout tricks · Surprise transfer fee hikes",
+      "alertText": "Wait long enough and the goalposts move again",
+      "narration": "Consumers complain about disappearing award seats, sudden partner devaluations, and frozen accounts. Eventually, the complaints grew loud enough to draw the eyes of Washington regulators.",
+      "durationSec": 10,
+      "accent": "red",
+      "source": "U.S. DOT Public Comment & Inquiry Background",
+      "sfx": "click"
+    },
+    {
+      "id": "a4-14-act4-bridge",
+      "type": "world-map",
+      "title": "Why Don’t European Airlines Do This?",
+      "subtitle": "Crossing the Atlantic exposes one crucial rule difference inside your wallet",
+      "highlightCountries": [
+        "840",
+        "826",
+        "276",
+        "250",
+        "380",
+        "724"
+      ],
+      "marker": {
+        "lon": 4.35,
+        "lat": 50.85,
+        "label": "BRUSSELS / EU CAP"
+      },
+      "narration": "Yet here is the twist most Americans never notice. Fly to London, Paris, or Berlin, and this gigantic airline banking empire barely exists at all. Why?",
+      "durationSec": 10.2,
+      "accent": "blue",
+      "source": "Comparative Global Interchange Regulation",
+      "sfx": "whoosh"
+    },
+    {
+      "id": "a5-00-card",
+      "type": "chapter-card",
+      "chapterNumber": "ACT V",
+      "title": "The Regulatory Divide",
+      "subtitle": "One quiet swipe-fee law explains why flying banks remain distinctly American.",
+      "narration": "Act five: the single law that separates American skies from Europe.",
+      "durationSec": 4.9,
+      "accent": "green",
+      "sfx": "whoosh"
+    },
+    {
+      "id": "a5-01-eu-stat",
+      "type": "kinetic-stat",
+      "label": "EU Consumer Credit Card Fee Cap",
+      "value": 0.3,
+      "prefix": "",
+      "suffix": "%",
+      "decimals": 1,
+      "caption": "Capped by EU Interchange Fee Regulation (2015/751); debit cards capped at 0.2%.",
+      "comparisonPct": 12,
+      "comparisonLabel": "Fraction of typical ~2.0–2.5% U.S. rewards card fees",
+      "narration": "In 2015, the European Union capped consumer credit card swipe fees at zero point three percent—and debit cards at zero point two. Overnight, extravagant rewards budgets vanished.",
+      "durationSec": 10.6,
+      "accent": "green",
+      "source": "EU Interchange Fee Regulation (EU) 2015/751",
+      "sfx": "sub-boom"
+    },
+    {
+      "id": "a5-02-fee-compare",
+      "type": "animated-chart",
+      "chartType": "bar",
+      "title": "Typical Consumer Credit Interchange Rate",
+      "unitPrefix": "~",
+      "unitSuffix": "%",
+      "callout": "7× Higher in America",
+      "data": [
+        {
+          "label": "EU / UK Cap",
+          "value": 0.3,
+          "highlight": false
+        },
+        {
+          "label": "Australia Cap",
+          "value": 0.8,
+          "highlight": false
+        },
+        {
+          "label": "U.S. Rewards Avg.",
+          "value": 2.2,
+          "highlight": true
+        }
+      ],
+      "narration": "Compare those numbers side by side. European merchants pay zero point three percent. Australian caps hover near zero point eight. America stays uncapped above two percent.",
+      "durationSec": 10.5,
+      "accent": "gold",
+      "source": "EU Regulation 2015/751 / RBA / U.S. Industry Benchmarks",
+      "sfx": "whoosh"
+    },
+    {
+      "id": "a5-03-world-divide",
+      "type": "world-map",
+      "title": "Capped vs. Uncapped Swipe-Fee Worlds",
+      "subtitle": "Blue/Gold markets define where rich airline card empires can legally thrive",
+      "highlightCountries": [
+        "840",
+        "124",
+        "276",
+        "250",
+        "826",
+        "036",
+        "392"
+      ],
+      "marker": {
+        "lon": -77.03,
+        "lat": 38.9,
+        "label": "WASHINGTON / POLICY BATTLE"
+      },
+      "narration": "That single regulatory gap dictates global aviation finance. Uncapped swipe fees let North American airlines mint billions, while European carriers largely must make money flying passengers.",
+      "durationSec": 10.6,
+      "accent": "blue",
+      "source": "Global Payment Network Regulatory Comparison",
+      "sfx": "whoosh"
+    },
+    {
+      "id": "a5-04-exception-qantas",
+      "type": "split-compare",
+      "title": "One Major Non-U.S. Exception",
+      "leftTitle": "European Peers",
+      "leftValue": "Modest Card Revenue",
+      "leftDetail": "Capped 0.3% swipe fees starve co-brand payouts",
+      "rightTitle": "Qantas (Australia)",
+      "rightValue": "Profit Powerhouse",
+      "rightDetail": "Dominant domestic share & massive retail tie-ins",
+      "narration": "Australia’s Qantas stands out as a rare global exception. Even under interchange caps, Qantas built a wildly profitable loyalty arm through near-monopoly domestic flying and grocery partnerships.",
+      "durationSec": 10.5,
+      "accent": "green",
+      "source": "Qantas Group Annual Reports",
+      "sfx": "click"
+    },
+    {
+      "id": "a5-05-dot-quote",
+      "type": "newspaper-quote",
+      "publication": "U.S. DEPT. OF TRANSPORTATION",
+      "dateLabel": "SEPT 2024",
+      "headline": "DOT Opens Probe Into Big Four Rewards Programs",
+      "quote": "Transportation regulators demanded records from Delta, United, American, and Southwest examining devaluations, hidden redemption fees, dynamic pricing opacity, and unfair consumer practices.",
+      "highlightText": "devaluations, hidden redemption fees, dynamic pricing opacity",
+      "narration": "Now Washington is staring straight into the vault. In September 2024, the U.S. Department of Transportation launched a formal inquiry into America’s four largest airline loyalty programs.",
+      "durationSec": 10.7,
+      "accent": "red",
+      "source": "U.S. DOT Airline Rewards Inquiry (Sept 2024)",
+      "sfx": "paper"
+    },
+    {
+      "id": "a5-06-cfpb-hook",
+      "type": "hook-title",
+      "kicker": "REGULATORY CROSSFIRE",
+      "headline": "The Credit Card Competition Act",
+      "subheadline": "Merchants versus banks in a multi-billion-dollar lobbying war.",
+      "narration": "Simultaneously, major retailers have lobbied Congress for the Credit Card Competition Act—aimed squarely at breaking Visa and Mastercard routing dominance and slicing those lucrative swipe fees.",
+      "durationSec": 10.2,
+      "accent": "blue",
+      "source": "U.S. Senate Credit Card Competition Act Proposals",
+      "sfx": "sub-boom"
+    },
+    {
+      "id": "a5-07-lobby-split",
+      "type": "split-compare",
+      "title": "Two Titans Fighting Over Your Wallet",
+      "leftTitle": "Retail Coalition",
+      "leftValue": "Cut Swipe Fees",
+      "leftDetail": "Grocery chains & merchants want lower card costs",
+      "rightTitle": "Airlines & Banks",
+      "rightValue": "Defend Miles",
+      "rightDetail": "Warn shoppers their points & perks will vanish",
+      "narration": "The lobbying battle has turned ferocious. Grocery chains promise lower checkout prices if swipe fees fall. Airlines counter with dire warnings that Washington wants to steal vacations.",
+      "durationSec": 10.6,
+      "accent": "gold",
+      "source": "U.S. Payments Policy Lobbying Disclosures",
+      "sfx": "click"
+    },
+    {
+      "id": "a5-08-durbin-precedent",
+      "type": "kinetic-stat",
+      "label": "U.S. Debit Rewards After 2010 Durbin Cap",
+      "value": 90,
+      "prefix": "~",
+      "suffix": "%",
+      "decimals": 0,
+      "caption": "When Washington capped large-bank debit fees in 2010, debit rewards largely disappeared.",
+      "comparisonPct": 90,
+      "comparisonLabel": "Historical preview of what fee caps do to card perks",
+      "narration": "History offers a crystal-clear preview. When Congress passed the Durbin Amendment in 2010 capping debit card swipe fees, nearly all bank debit rewards vanished within months.",
+      "durationSec": 10.6,
+      "accent": "red",
+      "source": "Federal Reserve / Durbin Amendment Market Impact Studies",
+      "sfx": "whoosh"
+    },
+    {
+      "id": "a5-09-ticket-tradeoff",
+      "type": "split-compare",
+      "title": "If Swipe Fees Drop, What Replaces $20B+?",
+      "leftTitle": "Small-Town Routes",
+      "leftValue": "At Risk",
+      "leftDetail": "Thinner subsidy on lower-yield regional flying",
+      "rightTitle": "Base Ticket Fares",
+      "rightValue": "Higher Cash Price",
+      "rightDetail": "Airlines charge flyers directly instead of shoppers",
+      "narration": "Think about the uncomfortable second-order consequence. If Congress wipes out twenty billion in bank payments, airlines must replace that margin through higher base fares or cut routes.",
+      "durationSec": 10.6,
+      "accent": "blue",
+      "source": "Airline Economic Tradeoff Analysis",
+      "sfx": "click"
+    },
+    {
+      "id": "a5-10-ai-pricing",
+      "type": "phone-mockup",
+      "appName": "NEXT-GEN LOYALTY AI",
+      "badge": "2025+ FRONTIER",
+      "headline": "Hyper-Personalized Point Pricing",
+      "priceTag": "DYNAMIC 2.0",
+      "subline": "Custom card offers · Individualized award floors · Real-time burn nudges",
+      "alertText": "Algorithm estimates your exact willingness to pay—in cash or miles",
+      "narration": "Even without new laws, airlines are deploying machine learning to personalize awards. Tomorrow’s loyalty app won’t just quote one price; it will price seats specifically for you.",
+      "durationSec": 10.4,
+      "accent": "green",
+      "source": "Airline Revenue Management & AI Pricing Trends",
+      "sfx": "click"
+    },
+    {
+      "id": "a5-11-buy-now-trend",
+      "type": "animated-chart",
+      "chartType": "bar",
+      "title": "Illustrative Airline Revenue Mix Evolution",
+      "unitPrefix": "~",
+      "unitSuffix": "%",
+      "callout": "Non-Ticket Share Climbing",
+      "data": [
+        {
+          "label": "Ticket Fare (2000)",
+          "value": 92,
+          "highlight": false
+        },
+        {
+          "label": "Ancillary + Miles (2000)",
+          "value": 8,
+          "highlight": false
+        },
+        {
+          "label": "Ticket Fare (2024)",
+          "value": 78,
+          "highlight": false
+        },
+        {
+          "label": "Ancillary + Miles (2024)",
+          "value": 22,
+          "highlight": true
+        }
+      ],
+      "narration": "Step back and view the twenty-five-year arc. Base airfare keeps shrinking as a slice of airline revenue, while baggage fees, upgrades, and bank miles quietly conquer the ledger.",
+      "durationSec": 10.7,
+      "accent": "gold",
+      "source": "Illustrative Historical Share Based on Industry Filings",
+      "sfx": "whoosh"
+    },
+    {
+      "id": "a5-12-foreign-banks",
+      "type": "world-map",
+      "title": "Middle East & Asia Follow Their Own Playbook",
+      "subtitle": "State-backed carriers compete via luxury hubs rather than U.S.-style card floats",
+      "highlightCountries": [
+        "784",
+        "634",
+        "392",
+        "410"
+      ],
+      "marker": {
+        "lon": 55.36,
+        "lat": 25.25,
+        "label": "DUBAI / HUB MODEL"
+      },
+      "narration": "Outside the West, carriers like Emirates and Qatar compete with airport ecosystems and geographic hub supremacy. Every continent funds jets differently, but America uniquely weaponized the credit card.",
+      "durationSec": 10.6,
+      "accent": "blue",
+      "source": "Global Airline Business Model Comparisons",
+      "sfx": "whoosh"
+    },
+    {
+      "id": "a5-13-unbundling",
+      "type": "newspaper-quote",
+      "publication": "AVIATION STRATEGY BRIEF",
+      "dateLabel": "MODERN ERA",
+      "headline": "A Seat Is Now Just the Entry Ticket",
+      "quote": "Modern network carriers monetize every inch of the journey—from basic economy bag restrictions and seat selection fees to co-brand credit lines funding billions outside the cabin.",
+      "highlightText": "monetize every inch of the journey",
+      "narration": "In modern aviation, a ticket no longer pays for the privilege of relaxing—it grants entry inside a layered checkout funnel designed to pull extra margin at every tap.",
+      "durationSec": 10.3,
+      "accent": "gold",
+      "source": "Airline Ancillary Revenue Reports (IdeaWorks / CarTrawler)",
+      "sfx": "paper"
+    },
+    {
+      "id": "a5-14-act5-bridge",
+      "type": "kinetic-stat",
+      "label": "Global Airline Ancillary Revenue (2024 Est.)",
+      "value": 148,
+      "prefix": "~$",
+      "suffix": "B",
+      "decimals": 0,
+      "caption": "Bags, seats, upgrades, and frequent-flyer sales combined hit record global scale.",
+      "comparisonPct": 80,
+      "comparisonLabel": "Non-ticket dollars propping up global flying",
+      "narration": "By 2024, global airline ancillary revenue—bags, seats, upgrades, and miles—neared one hundred forty-eight billion dollars. So where does that leave you at the checkout counter?",
+      "durationSec": 10.5,
+      "accent": "green",
+      "source": "CarTrawler / IdeaWorks 2024 Worldwide Ancillary Estimate",
+      "sfx": "sub-boom"
+    },
+    {
+      "id": "ep-01-rule",
+      "type": "hook-title",
+      "kicker": "EPILOGUE",
+      "headline": "Earn Opportunistically. Burn Early.",
+      "subheadline": "Treat airline miles like a melting gift card, never a retirement fund.",
+      "narration": "The golden rule of loyalty finance is brutally simple. Miles are a depreciating gift card, not a savings account. Earn them opportunistically, burn them regularly, and never hoard.",
+      "durationSec": 10.5,
+      "accent": "gold",
+      "sfx": "sub-boom"
+    },
+    {
+      "id": "ep-02-checklist",
+      "type": "split-compare",
+      "title": "How Smart Travelers Beat the Ledger",
+      "leftTitle": "Lose the Game",
+      "leftValue": "Hoard & Revolve",
+      "leftDetail": "Carry 21% APR debt while dynamic pricing erodes points",
+      "rightTitle": "Play It Clean",
+      "rightValue": "Pay Full & Burn",
+      "rightDetail": "Flexible transferable points spent within 12–18 months",
+      "narration": "Never pay credit card interest to chase a free seat, and favor flexible bank points that transfer across multiple airlines whenever one carrier hikes its award chart.",
+      "durationSec": 10.5,
+      "accent": "green",
+      "source": "Consumer Personal Finance Best Practices",
+      "sfx": "click"
+    },
+    {
+      "id": "ep-03-callback",
+      "type": "kinetic-stat",
+      "label": "The Secret Cash Engine (Delta FY2024)",
+      "value": 7.4,
+      "prefix": "$",
+      "suffix": "B",
+      "decimals": 1,
+      "caption": "A single bank relationship rivaling the profits of entire global airlines.",
+      "comparisonPct": 100,
+      "comparisonLabel": "Next time you board, remember who pays for the wings",
+      "narration": "Next time your plane climbs above the clouds, glance out at the jet engine—and remember what really keeps it flying: seven point four billion dollars wired silently from Wall Street.",
+      "durationSec": 10.8,
+      "accent": "gold",
+      "source": "Delta Air Lines FY2024 Form 10-K",
+      "sfx": "whoosh"
+    },
+    {
+      "id": "ep-04-bridge-quote",
+      "type": "newspaper-quote",
+      "publication": "THE HIDDEN LEDGER · NEXT EPISODE",
+      "dateLabel": "EPISODE 09",
+      "headline": "From Flying Banks to Ocean Empires",
+      "quote": "Airlines proved that finance hides behind travel. Yet an even older invention—one humble corrugated metal box—rewired eighty percent of global trade and shifted factories across entire oceans.",
+      "highlightText": "one humble corrugated metal box",
+      "narration": "Airlines proved finance hides behind travel. Yet an even simpler object—one humble metal box—quietly built the entire modern global economy. That story awaits in Episode Nine.",
+      "durationSec": 10.4,
+      "accent": "blue",
+      "source": "The Hidden Ledger Series",
+      "sfx": "paper"
+    },
+    {
+      "id": "ep-05-outro",
+      "type": "hook-title",
+      "kicker": "THE HIDDEN LEDGER · EPISODE 08",
+      "headline": "Follow the Ledger Behind the Ticket",
+      "subheadline": "Subscribe for the next deep dive: How a Simple Metal Box Built the Global Economy.",
+      "narration": "If this peeled back the curtain on what really pays for your flight, subscribe for Episode Nine—where we crack open the steel rectangle running world trade.",
+      "durationSec": 9.8,
+      "accent": "gold",
+      "sfx": "sub-boom"
+    }
+  ]
+}

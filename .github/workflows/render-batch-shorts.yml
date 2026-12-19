@@ -1,0 +1,121 @@
+name: Render Batch Shorts (Parallel Matrix)
+
+on:
+  workflow_dispatch:
+    inputs:
+      batch:
+        description: 'Preset batch of 5 standalone Shorts to render in parallel'
+        required: true
+        default: 'batch-1'
+        type: choice
+        options:
+          - batch-1
+          - batch-2
+          - batch-3
+          - batch-4
+      edge_voice:
+        description: 'Free fallback Edge-TTS voice'
+        required: false
+        default: 'en-US-AndrewNeural'
+        type: string
+
+jobs:
+  prepare-matrix:
+    runs-on: ubuntu-latest
+    outputs:
+      paths: ${{ steps.set-matrix.outputs.paths }}
+    steps:
+      - name: Select Short batch paths
+        id: set-matrix
+        run: |
+          case "${{ inputs.batch }}" in
+            batch-1)
+              PATHS='["shorts/s01-costco-hotdog-loss-leader","shorts/s02-printer-ink-liquid-gold","shorts/s03-luxury-brand-burning","shorts/s04-ikea-maze-psychology","shorts/s05-movie-theater-popcorn"]'
+              ;;
+            batch-2)
+              PATHS='["shorts/s06-swiss-watch-quartz-crisis","shorts/s07-free-shipping-illusion","shorts/s08-mcdonalds-real-estate","shorts/s09-razors-and-blades-model","shorts/s10-bottled-water-markup"]'
+              ;;
+            batch-3)
+              PATHS='["shorts/s11-dynamic-surge-pricing","shorts/s12-casino-no-clocks-design","shorts/s13-eyewear-monopoly-luxottica","shorts/s14-gym-membership-math","shorts/s15-decoy-pricing-starbucks"]'
+              ;;
+            batch-4)
+              PATHS='["shorts/s16-private-label-illusion","shorts/s17-subscription-car-features","shorts/s18-ticket-fee-drip-pricing","shorts/s19-stock-index-trillions","shorts/s20-undersea-internet-cables"]'
+              ;;
+            *)
+              echo "Unknown batch: ${{ inputs.batch }}"
+              exit 1
+              ;;
+          esac
+          echo "paths=${PATHS}" >> "$GITHUB_OUTPUT"
+
+  render:
+    needs: prepare-matrix
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    strategy:
+      fail-fast: false
+      matrix:
+        episode_path: ${{ fromJson(needs.prepare-matrix.outputs.paths) }}
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Install FFmpeg & headless Chromium system libs
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y ffmpeg libnss3 libdbus-1-3 libatk1.0-0 libatk-bridge2.0-0 libcups2 libdrm2 libxkbcommon0 libxcomposite1 libxdamage1 libxfixes3 libxrandr2 libgbm1 libasound2t64 || sudo apt-get install -y ffmpeg libnss3 libdbus-1-3 libatk1.0-0 libatk-bridge2.0-0 libcups2 libdrm2 libxkbcommon0 libxcomposite1 libxdamage1 libxfixes3 libxrandr2 libgbm1 libasound2
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+
+      - name: Setup Python 3.11
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Install Python audio & QA dependencies
+        run: pip install --no-cache-dir -r pipeline/requirements.txt
+
+      - name: Install Remotion Studio dependencies
+        working-directory: studio
+        run: npm install
+
+      - name: Synthesize voiceover (free TTS)
+        run: python pipeline/tts_generate.py "${{ matrix.episode_path }}" --edge-voice "${{ inputs.edge_voice }}"
+
+      - name: Align word-level captions (faster-whisper)
+        run: python pipeline/align_whisper.py "${{ matrix.episode_path }}" --model base.en
+
+      - name: Master audio to -14 LUFS + procedural BGM & SFX
+        run: python pipeline/master_audio.py "${{ matrix.episode_path }}" --studio-dir studio
+
+      - name: Compute safe artifact slug
+        id: slug
+        run: |
+          SLUG=$(basename "${{ matrix.episode_path }}")
+          echo "name=${SLUG}" >> "$GITHUB_OUTPUT"
+
+      - name: Render 1080x1920 Viral Short MP4 with Remotion
+        working-directory: studio
+        run: |
+          mkdir -p out
+          npx remotion render src/index.ts ViralShort "out/${{ steps.slug.outputs.name }}.mp4" \
+            --props=public/current-episode.json \
+            --codec=h264 \
+            --crf=18 \
+            --gl=angle
+
+      - name: Run automated QA benchmark inspection
+        run: python pipeline/qa_inspect.py "studio/out/${{ steps.slug.outputs.name }}.mp4" --out-dir qa-out
+
+      - name: Upload Short artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: short-${{ steps.slug.outputs.name }}
+          path: |
+            studio/out/${{ steps.slug.outputs.name }}.mp4
+            ${{ matrix.episode_path }}/captions.srt
+            qa-out/
+          retention-days: 30

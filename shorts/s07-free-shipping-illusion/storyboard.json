@@ -1,0 +1,130 @@
+{
+  "id": "s07-free-shipping-illusion",
+  "title": "The Math Trick Behind 'Free Shipping'",
+  "format": "short",
+  "fps": 30,
+  "voice": "am_michael",
+  "showCaptions": true,
+  "seriesLabel": "THE HIDDEN LEDGER",
+  "scenes": [
+    {
+      "id": "hook",
+      "type": "hook-title",
+      "kicker": "PRICING TRICK",
+      "headline": "Free Shipping Isn't Free",
+      "subheadline": "It's the most profitable zero on the internet.",
+      "narration": "Free shipping is a brilliant math trick — and it quietly makes you spend more every week.",
+      "durationSec": 4.4,
+      "accent": "red",
+      "sfx": "sub-boom"
+    },
+    {
+      "id": "split-cart",
+      "type": "split-compare",
+      "title": "Same Product. Same Total. (Illustrative)",
+      "leftTitle": "Option A",
+      "leftValue": "$20 + $7",
+      "leftDetail": "Feels like a $7 penalty",
+      "rightTitle": "Option B",
+      "rightValue": "$27 Free",
+      "rightDetail": "Feels like a $7 gift",
+      "narration": "Most buyers hate twenty dollars plus seven shipping — yet happily click twenty-seven dollars with free shipping.",
+      "durationSec": 5.2,
+      "accent": "gold",
+      "source": "Illustrative Pricing Model",
+      "sfx": "whoosh"
+    },
+    {
+      "id": "stat-abandon",
+      "type": "kinetic-stat",
+      "label": "Carts Abandoned Over Extra Costs",
+      "value": 48,
+      "prefix": "~",
+      "suffix": "%",
+      "decimals": 0,
+      "caption": "Shipping, tax, and fees remain the #1 checkout killer online.",
+      "comparisonPct": 48,
+      "comparisonLabel": "Shoppers leaving over surprise checkout fees",
+      "narration": "Nearly half of online shoppers abandon carts when extra costs like shipping pop up at checkout.",
+      "durationSec": 5.0,
+      "accent": "red",
+      "source": "Baymard Institute Cart Abandonment Study",
+      "sfx": "click"
+    },
+    {
+      "id": "phone-threshold",
+      "type": "phone-mockup",
+      "appName": "ONLINE CHECKOUT",
+      "badge": "THRESHOLD NUDGE",
+      "headline": "Add $11 For Free Shipping",
+      "priceTag": "$24 → $42",
+      "subline": "A $7 fee disappears after you spend $18 extra.",
+      "alertText": "You just spent $18 more to avoid paying $7.",
+      "narration": "So stores wave a magic bar: add eleven dollars for free shipping — and you spend eighteen extra to dodge seven.",
+      "durationSec": 5.3,
+      "accent": "red",
+      "source": "Illustrative E-Commerce Checkout Example",
+      "sfx": "click"
+    },
+    {
+      "id": "quote-zero",
+      "type": "newspaper-quote",
+      "publication": "BEHAVIORAL ECONOMICS",
+      "dateLabel": "ZERO-PRICE EFFECT",
+      "headline": "Why the Brain Overvalues '$0'",
+      "quote": "Zero is not just another price — it triggers an emotional surge that makes consumers ignore rational math and overbuy just to avoid a small fee.",
+      "highlightText": "Zero is not just another price",
+      "narration": "Economists call it the zero-price effect. Free triggers an emotional high that switches off simple math.",
+      "durationSec": 5.1,
+      "accent": "blue",
+      "source": "Inspired by Dan Ariely Zero-Price Research (Paraphrased)",
+      "sfx": "paper"
+    },
+    {
+      "id": "chart-total",
+      "type": "animated-chart",
+      "chartType": "bar",
+      "title": "What You Actually Spend (Illustrative)",
+      "unitPrefix": "$",
+      "unitSuffix": "",
+      "callout": "Shipping Moved Into the Cart",
+      "data": [
+        { "label": "Pay $7 Fee", "value": 31, "highlight": false },
+        { "label": "Chase Free", "value": 42, "highlight": true }
+      ],
+      "narration": "Paying the seven-dollar fee costs thirty-one. Chasing free shipping leaves you forty-two dollars poorer.",
+      "durationSec": 5.0,
+      "accent": "gold",
+      "source": "Illustrative Total Cart Calculation",
+      "sfx": "whoosh"
+    },
+    {
+      "id": "map-global",
+      "type": "world-map",
+      "title": "The Global Checkout Standard",
+      "subtitle": "Where free-shipping thresholds dominate online retail",
+      "highlightCountries": ["840", "826", "276", "392"],
+      "marker": {
+        "lon": -122.3,
+        "lat": 47.6,
+        "label": "SEATTLE"
+      },
+      "narration": "From Seattle to London, Berlin, and Tokyo, every giant e-commerce checkout runs this exact nudge.",
+      "durationSec": 4.9,
+      "accent": "blue",
+      "source": "Global E-Commerce Checkout Trends",
+      "sfx": "whoosh"
+    },
+    {
+      "id": "closing",
+      "type": "hook-title",
+      "kicker": "THE HIDDEN LEDGER",
+      "headline": "Someone Always Pays the Truck.",
+      "subheadline": "Follow The Hidden Ledger for hidden economics daily.",
+      "narration": "Delivery trucks never run on vibes. Follow The Hidden Ledger for hidden economics daily.",
+      "durationSec": 4.6,
+      "accent": "gold",
+      "sfx": "sub-boom"
+    }
+  ]
+}

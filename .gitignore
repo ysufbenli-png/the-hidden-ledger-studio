@@ -6,6 +6,7 @@ __pycache__/
 *.py[cod]
 
 # Build & Render outputs
+out/
 studio/out/
 studio/build/
 *.mp4

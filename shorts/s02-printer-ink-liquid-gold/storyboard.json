@@ -1,0 +1,132 @@
+{
+  "id": "s02-printer-ink-liquid-gold",
+  "title": "Why Printer Ink Costs More Than Human Blood",
+  "format": "short",
+  "fps": 30,
+  "voice": "am_michael",
+  "showCaptions": true,
+  "seriesLabel": "THE HIDDEN LEDGER",
+  "scenes": [
+    {
+      "id": "hook",
+      "type": "hook-title",
+      "kicker": "LIQUID GOLD",
+      "headline": "Printer Ink Beats Human Blood",
+      "subheadline": "Drop for drop, your desktop cartridge is outrageously pricey.",
+      "narration": "Drop for drop, the ink in your home printer can cost more than human blood.",
+      "durationSec": 4.3,
+      "accent": "red",
+      "sfx": "sub-boom"
+    },
+    {
+      "id": "chart-liquids",
+      "type": "animated-chart",
+      "chartType": "bar",
+      "title": "Cost Per Gallon (Illustrative)",
+      "unitPrefix": "$",
+      "unitSuffix": "",
+      "callout": "Small Cartridges Hide Extreme Math",
+      "data": [
+        { "label": "Gasoline", "value": 4, "highlight": false },
+        { "label": "Champagne", "value": 250, "highlight": false },
+        { "label": "Human Blood", "value": 1500, "highlight": false },
+        { "label": "Printer Ink", "value": 4500, "highlight": true }
+      ],
+      "narration": "Shrink ten milliliters into a thirty-dollar cartridge, and the math explodes past four thousand dollars a gallon.",
+      "durationSec": 5.3,
+      "accent": "gold",
+      "source": "Illustrative Per-Gallon Retail Comparison",
+      "sfx": "whoosh"
+    },
+    {
+      "id": "split-business",
+      "type": "split-compare",
+      "title": "Two Very Different Businesses",
+      "leftTitle": "The Printer",
+      "leftValue": "$69",
+      "leftDetail": "Sold near cost to lock you in",
+      "rightTitle": "Ink Refills",
+      "rightValue": "$240+/yr",
+      "rightDetail": "Illustrative repeat cartridge spend",
+      "narration": "That's why printers sell dirt cheap. The hardware is just a subscription box disguised as electronics.",
+      "durationSec": 5.0,
+      "accent": "red",
+      "source": "Illustrative Retail Ownership Comparison",
+      "sfx": "click"
+    },
+    {
+      "id": "phone-drm",
+      "type": "phone-mockup",
+      "appName": "PRINTER ALERT",
+      "badge": "SOFTWARE LOCK",
+      "headline": "Cartridge Not Recognized",
+      "priceTag": "BLOCKED",
+      "subline": "Firmware updates can reject cheaper third-party ink chips.",
+      "alertText": "Even when ink remains, chips can shut down printing.",
+      "narration": "And when you buy cheaper third-party ink, a firmware update can suddenly say cartridge rejected.",
+      "durationSec": 5.1,
+      "accent": "red",
+      "source": "Public Consumer Reporting on Dynamic Security",
+      "sfx": "click"
+    },
+    {
+      "id": "stat-margin",
+      "type": "kinetic-stat",
+      "label": "Typical Ink Margin Potential",
+      "value": 60,
+      "prefix": "~",
+      "suffix": "%+",
+      "decimals": 0,
+      "caption": "Consumables historically carry vastly higher margins than desktop printers.",
+      "comparisonPct": 60,
+      "comparisonLabel": "High-margin supplies drive profit",
+      "narration": "Retail ink is pure margin power. While printers barely break even, supplies carry the entire division.",
+      "durationSec": 5.1,
+      "accent": "gold",
+      "source": "Illustrative Industry Margin Range",
+      "sfx": "whoosh"
+    },
+    {
+      "id": "quote-consumer",
+      "type": "newspaper-quote",
+      "publication": "CONSUMER ADVOCACY",
+      "dateLabel": "RIGHT TO REPAIR",
+      "headline": "The Chip Inside Your Cartridge",
+      "quote": "Consumer groups warn that software restrictions turn ordinary ink cartridges into locked ecosystems where buyers pay far more than necessary.",
+      "highlightText": "software restrictions turn ordinary ink cartridges into locked ecosystems",
+      "narration": "Consumer groups call it a locked ecosystem — where code forces you back to the priciest refill.",
+      "durationSec": 5.2,
+      "accent": "blue",
+      "source": "Summary of Public Right-to-Repair Arguments",
+      "sfx": "paper"
+    },
+    {
+      "id": "map-markets",
+      "type": "world-map",
+      "title": "A Worldwide Refill Engine",
+      "subtitle": "Major markets pushing back on cartridge lock-ins",
+      "highlightCountries": ["840", "826", "276", "392"],
+      "marker": {
+        "lon": -122.1,
+        "lat": 37.4,
+        "label": "SILICON VALLEY"
+      },
+      "narration": "Now regulators across the US, UK, Germany, and Japan are scrutinizing those lock-ins more closely.",
+      "durationSec": 4.9,
+      "accent": "blue",
+      "source": "Global Right-to-Repair Policy Debates",
+      "sfx": "whoosh"
+    },
+    {
+      "id": "closing",
+      "type": "hook-title",
+      "kicker": "THE HIDDEN LEDGER",
+      "headline": "Cheap Printer. Expensive Ink.",
+      "subheadline": "Follow The Hidden Ledger for hidden economics daily.",
+      "narration": "You never really bought a printer. You rented an ink tollbooth. Follow The Hidden Ledger for hidden economics daily.",
+      "durationSec": 4.8,
+      "accent": "gold",
+      "sfx": "sub-boom"
+    }
+  ]
+}

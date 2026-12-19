@@ -1,0 +1,1616 @@
+{
+  "id": "ep11-longform",
+  "title": "How Algorithms Turned Human Attention Into a $600 Billion Asset",
+  "format": "longform",
+  "fps": 30,
+  "voice": "am_michael",
+  "showCaptions": true,
+  "seriesLabel": "THE HIDDEN LEDGER",
+  "scenes": [
+    {
+      "id": "cold-open-title",
+      "type": "hook-title",
+      "kicker": "DOCUMENTARY · EPISODE 11",
+      "headline": "How Algorithms Turned Human Attention Into a $600 Billion Asset",
+      "subheadline": "You never saw a checkout page to scroll a feed — yet your spare seconds built the richest auction market in human history.",
+      "narration": "You never typed a credit card number to open a feed. Yet your spare minutes somehow built modern technology’s richest, most relentless global cash machine.",
+      "durationSec": 10.6,
+      "accent": "gold",
+      "sfx": "sub-boom"
+    },
+    {
+      "id": "cold-open-stat",
+      "type": "kinetic-stat",
+      "label": "Global Advertising Market (GroupM, 2024)",
+      "value": 1.04,
+      "prefix": "$",
+      "suffix": "T",
+      "decimals": 2,
+      "caption": "Global advertising cleared $1 trillion for the first time in 2024 — digital alone passed $600B years earlier.",
+      "comparisonPct": 73,
+      "comparisonLabel": "Digital share of total global ad spend (approx.)",
+      "narration": "Global advertising topped one trillion dollars in twenty twenty-four. Digital formats passed six hundred billion years earlier, seizing nearly three-quarters of every global advertising dollar.",
+      "durationSec": 10.7,
+      "accent": "gold",
+      "source": "GroupM Global Advertising Forecast (2024 End-of-Year Report)",
+      "sfx": "whoosh"
+    },
+    {
+      "id": "cold-open-split",
+      "type": "split-compare",
+      "title": "The Contract You Never Remember Signing",
+      "leftTitle": "What You See",
+      "leftValue": "$0.00 App",
+      "leftDetail": "Instant download, no paywall at login",
+      "rightTitle": "What Gets Sold",
+      "rightValue": "Your Next 15s",
+      "rightDetail": "Sliced, scored, and auctioned in real time",
+      "narration": "Without a price tag on screen, social apps feel free. Behind the glass, each pause gets scored, packaged, and auctioned before your eyes even finish blinking.",
+      "durationSec": 10.6,
+      "accent": "red",
+      "source": "Editorial framing of real-time digital advertising exchanges",
+      "sfx": "click"
+    },
+    {
+      "id": "cold-open-map",
+      "type": "world-map",
+      "title": "A Planetary Market for Human Focus",
+      "subtitle": "Billions of smartphones feed one synchronized auction concentrated in Silicon Valley and major global tech hubs.",
+      "highlightCountries": [
+        "840",
+        "156",
+        "826",
+        "276",
+        "392",
+        "356",
+        "076"
+      ],
+      "marker": {
+        "lon": -122.1,
+        "lat": 37.4,
+        "label": "Silicon Valley Auction Hubs"
+      },
+      "narration": "From London commuters to teenagers in São Paulo and Delhi, billions of glowing screens stream one raw commodity straight into Silicon Valley servers: finite human attention.",
+      "durationSec": 10.7,
+      "accent": "blue",
+      "source": "DataReportal Digital 2024; GroupM regional ad spend rankings",
+      "sfx": "whoosh"
+    },
+    {
+      "id": "cold-open-quote",
+      "type": "newspaper-quote",
+      "publication": "THE HIDDEN LEDGER · THESIS",
+      "dateLabel": "INVESTIGATION",
+      "headline": "When Free Stops Being Cheap",
+      "quote": "Just two companies — Alphabet and Meta — collected over $425 billion in advertising revenue in 2024 by turning everyday curiosity into an automated global exchange.",
+      "highlightText": "over $425 billion in advertising revenue in 2024",
+      "narration": "Alphabet and Meta alone collected over four hundred twenty-five billion dollars in twenty twenty-four ads. This is how modern algorithms turned human focus into money.",
+      "durationSec": 10.8,
+      "accent": "gold",
+      "source": "Alphabet Inc. & Meta Platforms FY2024 Form 10-K filings",
+      "sfx": "paper"
+    },
+    {
+      "id": "act1-card",
+      "type": "chapter-card",
+      "chapterNumber": "ACT I",
+      "title": "When Scarcity Flipped",
+      "subtitle": "How a 1971 economist predicted Big Tech before the internet existed.",
+      "narration": "Act one: when scarcity flipped to human attention.",
+      "durationSec": 5,
+      "accent": "gold",
+      "sfx": "whoosh"
+    },
+    {
+      "id": "act1-simon-quote",
+      "type": "newspaper-quote",
+      "publication": "HERBERT A. SIMON · NOBEL LAUREATE",
+      "dateLabel": "1971 LECTURE",
+      "headline": "The Prophecy That Built the Modern Web",
+      "quote": "A wealth of information creates a poverty of attention and a need to allocate that attention efficiently among the overabundance of sources that might consume it.",
+      "highlightText": "A wealth of information creates a poverty of attention",
+      "narration": "In nineteen seventy-one, Nobel laureate Herbert Simon predicted the entire modern web clearly. A wealth of information, he warned, inevitably creates a deep poverty of human attention.",
+      "durationSec": 10.5,
+      "accent": "blue",
+      "source": "Herbert A. Simon — Designing Organizations for an Information-Rich World (1971)",
+      "sfx": "paper"
+    },
+    {
+      "id": "act1-scarcity-split",
+      "type": "split-compare",
+      "title": "The Great Inversion of Media Economics",
+      "leftTitle": "20th Century",
+      "leftValue": "Scarce Content",
+      "leftDetail": "3 TV networks, costly printing presses",
+      "rightTitle": "21st Century",
+      "rightValue": "Infinite Content",
+      "rightDetail": "Zero distribution cost; attention is rare",
+      "narration": "Printing presses and broadcast towers were once rare, so distributors ruled. Once the internet collapsed distribution costs to zero, human hours became the ultimate bottleneck.",
+      "durationSec": 10.4,
+      "accent": "gold",
+      "source": "Media economics history",
+      "sfx": "click"
+    },
+    {
+      "id": "act1-upfront-phone",
+      "type": "phone-mockup",
+      "appName": "MADISON AVENUE · 1985",
+      "badge": "LEGACY MODEL",
+      "headline": "Prime-Time Broadcast Spot",
+      "priceTag": "Sold by Broad Age Group",
+      "subline": "Advertisers bought one-size-fits-all commercials hoping half the couch cared.",
+      "alertText": "John Wanamaker: \"Half the money I spend on advertising is wasted.\"",
+      "narration": "Old advertising flew half blind. Brands bought broad prime-time commercials, repeating merchant John Wanamaker’s famous joke that half their ad budget vanished straight down the drain.",
+      "durationSec": 10.5,
+      "accent": "blue",
+      "source": "Historical advertising adage attributed to John Wanamaker",
+      "sfx": "click"
+    },
+    {
+      "id": "act1-pagerank-stat",
+      "type": "kinetic-stat",
+      "label": "Year Google Launched AdWords Self-Serve Auctions",
+      "value": 2000,
+      "prefix": "",
+      "suffix": "",
+      "decimals": 0,
+      "caption": "Google turned messy web searches into a keyword-auction marketplace linking intent directly to ads.",
+      "narration": "Then PageRank arrived in nineteen ninety-eight, followed in two thousand by Google AdWords. Advertisers stopped guessing who wanted plumbers — they waited for someone to search.",
+      "durationSec": 10.5,
+      "accent": "gold",
+      "source": "Google corporate history (AdWords launch, October 2000)",
+      "sfx": "whoosh"
+    },
+    {
+      "id": "act1-intent-vs-feed-split",
+      "type": "split-compare",
+      "title": "Two Radically Different Attention Engines",
+      "leftTitle": "Search Ads",
+      "leftValue": "Harvest Intent",
+      "leftDetail": "You already know what you are buying",
+      "rightTitle": "Feed Ads",
+      "rightValue": "Manufacture Time",
+      "rightDetail": "Keep you scrolling to create new inventory",
+      "narration": "Search harvested existing buyer intent. Social feeds invented something far wilder: keep viewers scrolling longer, and you manufacture brand-new ad inventory out of thin air.",
+      "durationSec": 10.5,
+      "accent": "red",
+      "source": "Digital advertising taxonomy (intent vs. discovery media)",
+      "sfx": "click"
+    },
+    {
+      "id": "act1-digital-share-chart",
+      "type": "animated-chart",
+      "chartType": "bar",
+      "title": "2024 Global Ad Spend: Legacy vs. Digital (%)",
+      "unitPrefix": "",
+      "unitSuffix": "%",
+      "callout": "Digital Rules",
+      "data": [
+        {
+          "label": "Print / Radio / OOH",
+          "value": 14,
+          "highlight": false
+        },
+        {
+          "label": "Traditional TV",
+          "value": 13,
+          "highlight": false
+        },
+        {
+          "label": "Digital Formats",
+          "value": 73,
+          "highlight": true
+        }
+      ],
+      "narration": "Print, radio, outdoor billboards, and cable television now share roughly twenty-seven percent combined. Digital platforms swallow nearly three-quarters of every single global advertising dollar.",
+      "durationSec": 10.5,
+      "accent": "blue",
+      "source": "Illustrative channel split aligned with GroupM / DataReportal 2024 totals",
+      "sfx": "whoosh"
+    },
+    {
+      "id": "act1-adsense-quote",
+      "type": "newspaper-quote",
+      "publication": "INTERNET HISTORY · 2003–2008",
+      "dateLabel": "MONETIZING THE OPEN WEB",
+      "headline": "How Free Content Became Ad-Funded Infrastructure",
+      "quote": "When advertising networks offered free monetization to blogs, video hosts, and social apps, the default business model of the consumer internet locked around surveillance-backed attention.",
+      "highlightText": "default business model of the consumer internet",
+      "narration": "Rather than charging five dollars monthly for email, maps, or video, early startups chose advertising because it scaled faster — locking the whole web around attention.",
+      "durationSec": 10.6,
+      "accent": "gold",
+      "source": "Historical synthesis of Web 2.0 monetization (AdSense, Facebook Ads)",
+      "sfx": "paper"
+    },
+    {
+      "id": "act1-growth-line-chart",
+      "type": "animated-chart",
+      "chartType": "line",
+      "title": "Global Digital Advertising Passing $600B ($B, Est.)",
+      "unitPrefix": "$",
+      "unitSuffix": "B",
+      "callout": "Past $600B Mark",
+      "data": [
+        {
+          "label": "2018",
+          "value": 291,
+          "highlight": false
+        },
+        {
+          "label": "2020",
+          "value": 389,
+          "highlight": false
+        },
+        {
+          "label": "2021",
+          "value": 522,
+          "highlight": false
+        },
+        {
+          "label": "2022",
+          "value": 571,
+          "highlight": false
+        },
+        {
+          "label": "2023",
+          "value": 644,
+          "highlight": true
+        },
+        {
+          "label": "2024",
+          "value": 755,
+          "highlight": true
+        }
+      ],
+      "narration": "Smartphones put digital billboards inside every pocket. Global digital ad spend surged past six hundred billion in twenty twenty-three, topping seven hundred fifty billion soon after.",
+      "durationSec": 10.8,
+      "accent": "green",
+      "source": "Illustrative historical trajectory aligned with GroupM / eMarketer digital ad estimates",
+      "sfx": "whoosh"
+    },
+    {
+      "id": "act1-smartphone-stat",
+      "type": "kinetic-stat",
+      "label": "Active Social Media User Identities (DataReportal, 2024)",
+      "value": 5.04,
+      "prefix": "",
+      "suffix": "B",
+      "decimals": 2,
+      "caption": "Over 62% of the entire global population connected to algorithm-curated social platforms in early 2024.",
+      "narration": "Early twenty twenty-four saw over five billion active social identities worldwide — over sixty-two percent of humanity visiting the exact same handful of digital town squares.",
+      "durationSec": 10.7,
+      "accent": "blue",
+      "source": "DataReportal Digital 2024 Global Overview Report",
+      "sfx": "whoosh"
+    },
+    {
+      "id": "act1-newsfeed-phone",
+      "type": "phone-mockup",
+      "appName": "SOCIAL FEED · 2006",
+      "badge": "TURNING POINT",
+      "headline": "Chronological → Algorithmic",
+      "priceTag": "Engagement Wins",
+      "subline": "Platforms stopped showing every friend in order and started ranking posts by predicted reaction.",
+      "alertText": "Goal: maximize session duration and ad impressions per visit.",
+      "narration": "Early feeds listed friends chronologically in order. Then engineers swapped order for machine-learning ranking — keeping users longer and unlocking dozens more ads per session.",
+      "durationSec": 10.5,
+      "accent": "red",
+      "source": "History of Facebook News Feed (2006) & algorithmic ranking shifts",
+      "sfx": "click"
+    },
+    {
+      "id": "act1-marginal-cost-split",
+      "type": "split-compare",
+      "title": "Why Digital Attention Margins Beat Old Media",
+      "leftTitle": "Oil & Manufacturing",
+      "leftValue": "Physical Limits",
+      "leftDetail": "Drilling, shipping, and refinery overhead",
+      "rightTitle": "Algorithmic Feeds",
+      "rightValue": "Near-Zero Cost",
+      "rightDetail": "Extra scroll costs fractions of a penny",
+      "narration": "Compare crude oil against human attention. Every extra barrel needs pipelines and tankers. Serving one extra sponsored video clip costs fractions of a penny in electricity.",
+      "durationSec": 10.6,
+      "accent": "green",
+      "source": "Unit economics comparison of physical goods vs. digital ad inventory",
+      "sfx": "click"
+    },
+    {
+      "id": "act1-zuboff-quote",
+      "type": "newspaper-quote",
+      "publication": "TECHNOLOGY CRITICISM",
+      "dateLabel": "BEHAVIORAL DATA ERA",
+      "headline": "From Eyeballs to Predictions",
+      "quote": "Modern digital advertising stopped selling simple demographics and began selling predictions about exactly what a specific individual will click, watch, or buy next.",
+      "highlightText": "predictions about exactly what a specific individual will click",
+      "narration": "That transformed the core product entirely. Platforms stopped renting blank space beside articles — they began selling mathematical predictions of what you will click or buy next.",
+      "durationSec": 10.7,
+      "accent": "red",
+      "source": "Synthesis of digital ad-tech economics & behavioral prediction research",
+      "sfx": "paper"
+    },
+    {
+      "id": "act1-bridge-map",
+      "type": "world-map",
+      "title": "Inside the Millisecond Marketplace",
+      "subtitle": "How one page load triggers hundreds of automated bids across global data centers.",
+      "highlightCountries": [
+        "840",
+        "372",
+        "528",
+        "276",
+        "826"
+      ],
+      "marker": {
+        "lon": -6.26,
+        "lat": 53.35,
+        "label": "Dublin · EU Ad Server Hubs"
+      },
+      "narration": "Pause for just one single tap. Before a video loads in New York or Dublin, an automated global auction fires at breathtaking speed behind the glass.",
+      "durationSec": 10.5,
+      "accent": "blue",
+      "source": "IAB OpenRTB & cloud ad-exchange infrastructure overview",
+      "sfx": "whoosh"
+    },
+    {
+      "id": "act1-clock-stat",
+      "type": "kinetic-stat",
+      "label": "Typical Real-Time Bidding Auction Window",
+      "value": 150,
+      "prefix": "<",
+      "suffix": " ms",
+      "decimals": 0,
+      "caption": "Faster than the blink of a human eye (~300–400 ms), advertisers inspect signals and settle the price.",
+      "narration": "A human eye blink lasts three hundred milliseconds. Most real-time ad auctions finish inside half that time — scanning context, taking bids, and picking winners instantly.",
+      "durationSec": 10.6,
+      "accent": "gold",
+      "source": "IAB / programmatic ad-tech latency benchmarks",
+      "sfx": "sub-boom"
+    },
+    {
+      "id": "act2-card",
+      "type": "chapter-card",
+      "chapterNumber": "ACT II",
+      "title": "Inside the 100-Millisecond Auction",
+      "subtitle": "DSPs, SSPs, signals, and how your pause gets priced live.",
+      "narration": "Act two: inside the hundred-millisecond auction.",
+      "durationSec": 5,
+      "accent": "blue",
+      "sfx": "whoosh"
+    },
+    {
+      "id": "act2-rtb-phone",
+      "type": "phone-mockup",
+      "appName": "REAL-TIME AD EXCHANGE",
+      "badge": "AUCTION SETTLED · 118ms",
+      "headline": "Winning Bid: $0.042 CPM Unit",
+      "priceTag": "User Signal Score: 0.94",
+      "subline": "Inputs: topic history, scroll speed, device OS, local weather, time of night.",
+      "alertText": "Advertiser pays for predicted probability of conversion, not just views.",
+      "narration": "Open an app and supply platforms immediately announce an empty slot. Demand systems inspect dozens of anonymous signals and fire instant bids before pixels even settle.",
+      "durationSec": 10.5,
+      "accent": "blue",
+      "source": "Illustrative OpenRTB real-time auction telemetry",
+      "sfx": "click"
+    },
+    {
+      "id": "act2-cpm-chart",
+      "type": "animated-chart",
+      "chartType": "bar",
+      "title": "Why Some Seconds Sell for 100× More (Illustrative $ per Click/Slot)",
+      "unitPrefix": "$",
+      "unitSuffix": "",
+      "callout": "Intent Multiplies Value",
+      "data": [
+        {
+          "label": "Late-Night Meme",
+          "value": 0.02,
+          "highlight": false
+        },
+        {
+          "label": "Travel Reel View",
+          "value": 0.25,
+          "highlight": false
+        },
+        {
+          "label": "Running Shoe Ad",
+          "value": 1.4,
+          "highlight": false
+        },
+        {
+          "label": "Mortgage Search",
+          "value": 8.5,
+          "highlight": true
+        }
+      ],
+      "narration": "Human attention trades at wildly different prices. Midnight meme scrolls fetch pennies. Homeowners searching refinance rates draw bids topping eight dollars for a single click.",
+      "durationSec": 10.5,
+      "accent": "gold",
+      "source": "Illustrative comparison across entertainment vs. high-intent finance keywords",
+      "sfx": "whoosh"
+    },
+    {
+      "id": "act2-ad-rank-quote",
+      "type": "newspaper-quote",
+      "publication": "AUCTION ARCHITECTURE",
+      "dateLabel": "RANKING FORMULA",
+      "headline": "Money Alone Doesn’t Win the Slot",
+      "quote": "Modern platforms rank ads by multiplying bid price by predicted click and engagement probability — rewarding ads that capture attention rather than boring the viewer.",
+      "highlightText": "multiplying bid price by predicted click and engagement probability",
+      "narration": "Highest cash bid rarely wins alone. Platforms multiply bid price by expected click rate — because high bids nobody taps earn the platform zero dollars.",
+      "durationSec": 10.6,
+      "accent": "green",
+      "source": "Google Ads / Meta Ads public auction ranking documentation",
+      "sfx": "paper"
+    },
+    {
+      "id": "act2-gsp-vs-fp-split",
+      "type": "split-compare",
+      "title": "Evolution of Automated Ad Auctions",
+      "leftTitle": "Second-Price Era",
+      "leftValue": "Pay #2 + $0.01",
+      "leftDetail": "Classic Google AdWords auction design",
+      "rightTitle": "First-Price Programmatic",
+      "rightValue": "Pay Your Bid",
+      "rightDetail": "Standard across modern open-web exchanges",
+      "narration": "Early search auctions billed winners one penny above runner-up. By twenty nineteen, most open-web exchanges flipped toward first-price bidding — fueling algorithmic bid shading software.",
+      "durationSec": 10.5,
+      "accent": "blue",
+      "source": "Programmatic advertising history (Google Ad Manager 2019 transition)",
+      "sfx": "click"
+    },
+    {
+      "id": "act2-middlemen-stat",
+      "type": "kinetic-stat",
+      "label": "Illustrative Open-Web \"Ad-Tech Tax\" Share",
+      "value": 30,
+      "prefix": "~",
+      "suffix": "–50%",
+      "decimals": 0,
+      "caption": "Industry studies (e.g. ISBA/PwC 2020) found publishers often receive only ~51% of every programmatic ad dollar.",
+      "narration": "Outside walled gardens, ad-tech middlemen devour huge slices. One landmark British advertiser study found independent publishers received barely half of every programmatic ad dollar spent.",
+      "durationSec": 10.5,
+      "accent": "red",
+      "source": "ISBA / PwC Programmatic Supply Chain Transparency Study (2020)",
+      "sfx": "sub-boom"
+    },
+    {
+      "id": "act2-walled-garden-split",
+      "type": "split-compare",
+      "title": "Why Walled Gardens Crushed Open Websites",
+      "leftTitle": "Open News Site",
+      "leftValue": "Many Brokers",
+      "leftDetail": "Leaky supply chain; weaker data match",
+      "rightTitle": "Meta / Google / Amazon",
+      "rightValue": "Logged-In Loop",
+      "rightDetail": "Keep 100% of fee + first-party identity",
+      "narration": "Leaky open-web plumbing quietly crowned logged-in walled gardens. Inside Google, Meta, and Amazon, platforms keep every single fee dollar alongside far sharper first-party purchase tracking.",
+      "durationSec": 10.5,
+      "accent": "gold",
+      "source": "Digital advertising industry analysis",
+      "sfx": "click"
+    },
+    {
+      "id": "act2-signals-chart",
+      "type": "animated-chart",
+      "chartType": "bar",
+      "title": "What Micro-Behaviors Algorithms Quietly Score (Illustrative Weights)",
+      "unitPrefix": "",
+      "unitSuffix": "%",
+      "callout": "Dwell Time Matters",
+      "data": [
+        {
+          "label": "Explicit Like",
+          "value": 15,
+          "highlight": false
+        },
+        {
+          "label": "Share / Save",
+          "value": 25,
+          "highlight": false
+        },
+        {
+          "label": "Comment / Reply",
+          "value": 22,
+          "highlight": false
+        },
+        {
+          "label": "Dwell & Rewatch",
+          "value": 38,
+          "highlight": true
+        }
+      ],
+      "narration": "You need never hit like to train ranking machines. Algorithms monitor dwell time, pauses, volume toggles, and rewatches — reading your subconscious curiosity effortlessly.",
+      "durationSec": 10.5,
+      "accent": "blue",
+      "source": "Illustrative representation of publicly disclosed feed-ranking signals",
+      "sfx": "whoosh"
+    },
+    {
+      "id": "act2-geo-ad-map",
+      "type": "world-map",
+      "title": "Why One U.S. User Trades Higher Than Ten Elsewhere",
+      "subtitle": "Average revenue per user (ARPU) reflects local purchasing power and competitive advertiser bidding.",
+      "highlightCountries": [
+        "840",
+        "124",
+        "826",
+        "276",
+        "036",
+        "392"
+      ],
+      "marker": {
+        "lon": -98.5,
+        "lat": 39.8,
+        "label": "Highest Global ARPU Tier"
+      },
+      "narration": "Geography radically shifts global attention prices. Because North American and European shoppers carry higher spending power, advertisers bid far steeper sums to reach their screens.",
+      "durationSec": 10.6,
+      "accent": "green",
+      "source": "Meta Platforms FY2024 Form 10-K geographic revenue disclosures",
+      "sfx": "whoosh"
+    },
+    {
+      "id": "act2-arpu-quote",
+      "type": "newspaper-quote",
+      "publication": "META PLATFORMS · FORM 10-K",
+      "dateLabel": "FY2024 FILING",
+      "headline": "Every Impression Priced by Purchasing Power",
+      "quote": "While global daily users expand fastest across Asia-Pacific and rest of world, average advertising revenue per person in the U.S. and Canada remains dramatically higher than global averages.",
+      "highlightText": "U.S. and Canada remains dramatically higher than global averages",
+      "narration": "Meta’s SEC filings expose that gap starkly. Global growth delivers billions of accounts, yet North American and European eyeballs still generate the lion’s share of profits.",
+      "durationSec": 10.6,
+      "accent": "gold",
+      "source": "Meta Platforms, Inc. FY2024 Annual Report (Form 10-K)",
+      "sfx": "paper"
+    },
+    {
+      "id": "act2-lookalike-phone",
+      "type": "phone-mockup",
+      "appName": "AD TARGETING ENGINE",
+      "badge": "LOOKALIKE MODELING",
+      "headline": "Clustered Into 1,000+ Traits",
+      "priceTag": "Auction Match: 97%",
+      "subline": "Even without knowing your name, algorithms match your habits to high-spending cohorts.",
+      "alertText": "Apple ATT (2021) disrupted third-party tracking — boosting first-party AI.",
+      "narration": "When mobile privacy updates clipped cross-app cookies, giants adapted quickly — pooling first-party behavior and AI lookalike models to spot who looks ready to buy.",
+      "durationSec": 10.5,
+      "accent": "blue",
+      "source": "Digital ad industry shifts post-Apple App Tracking Transparency (2021)",
+      "sfx": "click"
+    },
+    {
+      "id": "act2-impression-growth-split",
+      "type": "split-compare",
+      "title": "Meta’s Two Growth Levers in FY2024 (10-K)",
+      "leftTitle": "Ad Impressions",
+      "leftValue": "+11% YoY",
+      "leftDetail": "More scrolling & Reels ad slots delivered",
+      "rightTitle": "Avg Price per Ad",
+      "rightValue": "+10% YoY",
+      "rightDetail": "Better AI targeting raised advertiser bids",
+      "narration": "Meta’s annual report reveals both levers firing together: ad impressions delivered jumped eleven percent while average ad prices climbed ten percent — richer volume and pricing.",
+      "durationSec": 10.6,
+      "accent": "green",
+      "source": "Meta Platforms, Inc. FY2024 Annual Report (Form 10-K)",
+      "sfx": "click"
+    },
+    {
+      "id": "act2-supply-limit-stat",
+      "type": "kinetic-stat",
+      "label": "Hours in One Human Day",
+      "value": 24,
+      "prefix": "",
+      "suffix": " hrs",
+      "decimals": 0,
+      "caption": "Sleep, work, and meals leave only a narrow window of discretionary attention — creating fierce zero-sum competition.",
+      "narration": "One stubborn biological ceiling stops endless ad growth. Software cannot invent a twenty-fifth hour — leaving competing apps fighting furiously over your remaining precious waking minutes.",
+      "durationSec": 10.4,
+      "accent": "red",
+      "source": "Biological constraint underlying attention-economy competition",
+      "sfx": "whoosh"
+    },
+    {
+      "id": "act2-competitor-quote",
+      "type": "newspaper-quote",
+      "publication": "STREAMING ERA QUOTE · 2017",
+      "dateLabel": "NETFLIX EARNINGS CALL",
+      "headline": "When Sleep Becomes the Rival",
+      "quote": "When asked to name his company’s biggest competitor, Netflix’s chief executive famously remarked that they compete with — and are losing to — human sleep.",
+      "highlightText": "compete with — and are losing to — human sleep",
+      "narration": "Netflix’s chief executive famously quipped his fiercest global competitor was human sleep itself. To stretch scarce waking hours further, engineers raided behavioral psychology laboratories.",
+      "durationSec": 10.5,
+      "accent": "gold",
+      "source": "Reed Hastings, Netflix Q1 2017 earnings remarks",
+      "sfx": "paper"
+    },
+    {
+      "id": "act2-act2-to-act3-chart",
+      "type": "animated-chart",
+      "chartType": "bar",
+      "title": "The Engineering Goal: Stretch One Session (Illustrative Minutes)",
+      "unitPrefix": "",
+      "unitSuffix": " min",
+      "callout": "Removing Exit Doors",
+      "data": [
+        {
+          "label": "Read Printed Paper",
+          "value": 12,
+          "highlight": false
+        },
+        {
+          "label": "Check Static Site",
+          "value": 6,
+          "highlight": false
+        },
+        {
+          "label": "Infinite Feed App",
+          "value": 38,
+          "highlight": true
+        }
+      ],
+      "narration": "Printed papers built natural exit doors like final back-page columns. Algorithmic feeds systematically demolished every stopping cue — turning brief check-ins into marathon ad auctions.",
+      "durationSec": 10.5,
+      "accent": "red",
+      "source": "Illustrative session-length contrast illustrating stopping-cue removal",
+      "sfx": "whoosh"
+    },
+    {
+      "id": "act3-card",
+      "type": "chapter-card",
+      "chapterNumber": "ACT III",
+      "title": "The Slot Machine in Your Pocket",
+      "subtitle": "How operant conditioning, infinite scroll, and red badges capture focus.",
+      "narration": "Act three: the slot machine in your pocket.",
+      "durationSec": 5,
+      "accent": "red",
+      "sfx": "whoosh"
+    },
+    {
+      "id": "act3-skinner-quote",
+      "type": "newspaper-quote",
+      "publication": "HARVARD PSYCHOLOGY · 1950s",
+      "dateLabel": "OPERANT CONDITIONING",
+      "headline": "Why Unpredictable Rewards Hook Deepest",
+      "quote": "B.F. Skinner’s experiments demonstrated that variable-ratio reinforcement — delivering rewards on an unpredictable schedule — produces the highest and most persistent rate of repetitive behavior.",
+      "highlightText": "variable-ratio reinforcement",
+      "narration": "In nineteen fifty-seven, psychologist B.F. Skinner proved one haunting rule. Predictable payouts bore brains quickly. Unpredictable variable-ratio rewards — like slot levers — hook human behavior relentlessly.",
+      "durationSec": 10.6,
+      "accent": "blue",
+      "source": "B.F. Skinner / Ferster & Skinner, Schedules of Reinforcement (1957)",
+      "sfx": "paper"
+    },
+    {
+      "id": "act3-lever-split",
+      "type": "split-compare",
+      "title": "Las Vegas vs. Your Thumb",
+      "leftTitle": "Casino Slot Machine",
+      "leftValue": "Pull Lever",
+      "leftDetail": "Spinning reels; random jackpot payout",
+      "rightTitle": "Pull-to-Refresh Feed",
+      "rightValue": "Swipe Down",
+      "rightDetail": "Spinning icon; random viral hit or message",
+      "narration": "Drag a social feed downward and watch that tiny spinner turn. You pulled a lever — maybe landing nothing, maybe hitting viral comedy, drama, or a reply.",
+      "durationSec": 10.5,
+      "accent": "red",
+      "source": "Analogy documented by Tristan Harris & design-ethics researchers",
+      "sfx": "click"
+    },
+    {
+      "id": "act3-infinite-scroll-stat",
+      "type": "kinetic-stat",
+      "label": "Year Infinite Scroll Was Invented (Aza Raskin)",
+      "value": 2006,
+      "prefix": "",
+      "suffix": "",
+      "decimals": 0,
+      "caption": "Originally built to save users clicking \"Next Page,\" Raskin later warned it erased the brain’s natural stopping cue.",
+      "narration": "Designer Aza Raskin invented infinite scroll in two thousand six to save clicking next page. Years later, he apologized — regretting erasing humanity’s natural visual stopping cue.",
+      "durationSec": 10.6,
+      "accent": "gold",
+      "source": "Aza Raskin interviews (BBC / Center for Humane Technology, 2018–2019)",
+      "sfx": "sub-boom"
+    },
+    {
+      "id": "act3-like-button-phone",
+      "type": "phone-mockup",
+      "appName": "ENGAGEMENT DESIGN · 2007–2009",
+      "badge": "SOCIAL VALIDATION",
+      "headline": "The Like Button & Red Badges",
+      "priceTag": "Dopamine Loop Active",
+      "subline": "Co-creator Justin Rosenstein described the Like button as \"bright dings of pseudo-pleasure.\"",
+      "alertText": "Red badges trigger urgency far more strongly than calm blue icons.",
+      "narration": "Next came quantified social approval. Facebook’s Like button launched in two thousand nine beside urgent red badges — turning ordinary friendships into real-time public validation scoreboards.",
+      "durationSec": 10.5,
+      "accent": "red",
+      "source": "Justin Rosenstein interviews (The Guardian, 2017); notification design studies",
+      "sfx": "click"
+    },
+    {
+      "id": "act3-autoplay-split",
+      "type": "split-compare",
+      "title": "Subtle Friction Removal That Multiplied Watch Time",
+      "leftTitle": "Before Autoplay",
+      "leftValue": "Active Choice",
+      "leftDetail": "Viewer clicked play to start next video",
+      "rightTitle": "After Autoplay",
+      "rightValue": "Active Effort",
+      "rightDetail": "Must intentionally intervene to stop watching",
+      "narration": "Video autoplay flipped defaults overnight. Stopping used to happen naturally when clips ended. Now quitting demands deliberate conscious effort inside a ticking five-second countdown timer.",
+      "durationSec": 10.5,
+      "accent": "blue",
+      "source": "Behavioral defaults & streaming UX research",
+      "sfx": "click"
+    },
+    {
+      "id": "act3-arousal-chart",
+      "type": "animated-chart",
+      "chartType": "bar",
+      "title": "Emotional Arousal vs. Share Likelihood (Illustrative Index)",
+      "unitPrefix": "",
+      "unitSuffix": "×",
+      "callout": "Outrage Travels Fast",
+      "data": [
+        {
+          "label": "Calm / Nuanced",
+          "value": 1,
+          "highlight": false
+        },
+        {
+          "label": "Sadness / Flat",
+          "value": 1.2,
+          "highlight": false
+        },
+        {
+          "label": "Awe / Surprise",
+          "value": 2.3,
+          "highlight": true
+        },
+        {
+          "label": "Anger / Outrage",
+          "value": 2.9,
+          "highlight": true
+        }
+      ],
+      "narration": "Modern algorithms carry zero ideology, yet adore intensity. University studies repeatedly prove high-arousal emotions — awe, surprise, and moral outrage — outrun calm nuance easily online.",
+      "durationSec": 10.5,
+      "accent": "red",
+      "source": "Illustrative index inspired by Berger & Milkman (2012) & Brady et al. (2017)",
+      "sfx": "whoosh"
+    },
+    {
+      "id": "act3-harris-quote",
+      "type": "newspaper-quote",
+      "publication": "TRISTAN HARRIS · DESIGN ETHICS",
+      "dateLabel": "EX-GOOGLE DESIGN ETHICIST",
+      "headline": "Not a Fair Fight Against Your Willpower",
+      "quote": "When you pick up your phone, a thousand engineers and supercomputers on the other side of the screen are optimizing specifically to keep you looking longer.",
+      "highlightText": "a thousand engineers and supercomputers on the other side",
+      "narration": "Former Google ethicist Tristan Harris put the asymmetry sharply: sheer willpower battles a thousand engineers and supercomputers optimizing every single pixel to hold your gaze.",
+      "durationSec": 10.4,
+      "accent": "gold",
+      "source": "Tristan Harris public talks / Center for Humane Technology",
+      "sfx": "paper"
+    },
+    {
+      "id": "act3-ab-testing-phone",
+      "type": "phone-mockup",
+      "appName": "LIVE EXPERIMENT SUITE",
+      "badge": "10,000+ TESTS/YEAR",
+      "headline": "Optimizing Thumb Velocity",
+      "priceTag": "Retention +0.8%",
+      "subline": "Micro-tests adjust font weight, autoplay countdowns, haptic buzz, and red dot shading.",
+      "alertText": "0.8% extra session time across 2B users = tens of millions in ads.",
+      "narration": "At planetary scale, tiny gains multiply insanely fast. Stretching average sessions under one percent across two billion daily accounts unlocks millions in fresh ad auctions.",
+      "durationSec": 10.5,
+      "accent": "green",
+      "source": "Illustrative scale math of large-platform A/B testing",
+      "sfx": "click"
+    },
+    {
+      "id": "act3-social-vs-interest-split",
+      "type": "split-compare",
+      "title": "The Algorithm Breakthrough of the 2020s",
+      "leftTitle": "Social Graph (2010s)",
+      "leftValue": "Who You Follow",
+      "leftDetail": "Limited by friends & accounts chosen",
+      "rightTitle": "Interest Graph (2020s)",
+      "rightValue": "What Stops You",
+      "rightDetail": "AI serves strangers tailored to each second",
+      "narration": "TikTok cracked an even stronger recommendation graph. Legacy feeds showed friends you picked. Interest graphs serve strangers’ clips instantly until AI maps your exact reflexes.",
+      "durationSec": 10.5,
+      "accent": "gold",
+      "source": "Shift from social graph to AI interest graph (TikTok, Reels, Shorts)",
+      "sfx": "click"
+    },
+    {
+      "id": "act3-short-video-stat",
+      "type": "kinetic-stat",
+      "label": "Global Daily Social Media Time (DataReportal, 2024 Avg)",
+      "value": 2.38,
+      "prefix": "",
+      "suffix": " hrs",
+      "decimals": 2,
+      "caption": "Approx. 2 hours 23 minutes daily across typical global internet users — roughly 869 hours/year (illustrative).",
+      "narration": "Global averages now hover near two hours twenty minutes daily on social media — roughly thirty-six full twenty-four-hour days staring at glowing feeds every single year.",
+      "durationSec": 10.7,
+      "accent": "red",
+      "source": "DataReportal Digital 2024 (~2h 23m avg; converted to 2.38 hrs decimal)",
+      "sfx": "whoosh"
+    },
+    {
+      "id": "act3-typing-quote",
+      "type": "newspaper-quote",
+      "publication": "PERSUASIVE DESIGN PATTERNS",
+      "dateLabel": "DARK PATTERNS AUDIT",
+      "headline": "Built-In Anxiety Hooks",
+      "quote": "Typing bubbles, expiring streaks, disappearing stories, and read receipts convert ordinary human communication into time-sensitive triggers demanding immediate visual return.",
+      "highlightText": "time-sensitive triggers demanding immediate visual return",
+      "narration": "Tiny visual symbols tug attention back too. Typing bubbles spark anticipation. Disappearing stories trigger urgency. Streaks punish anyone daring to set their phone down Sunday.",
+      "durationSec": 10.5,
+      "accent": "blue",
+      "source": "Analysis of persuasive design & streak mechanics in consumer apps",
+      "sfx": "paper"
+    },
+    {
+      "id": "act3-feedback-chart",
+      "type": "animated-chart",
+      "chartType": "line",
+      "title": "How Recommendation Loops Compound Daily Minutes (Illustrative)",
+      "unitPrefix": "",
+      "unitSuffix": "m",
+      "callout": "Cold Start → Hooked",
+      "data": [
+        {
+          "label": "Day 1",
+          "value": 8,
+          "highlight": false
+        },
+        {
+          "label": "Day 3",
+          "value": 19,
+          "highlight": false
+        },
+        {
+          "label": "Day 7",
+          "value": 34,
+          "highlight": false
+        },
+        {
+          "label": "Day 14",
+          "value": 49,
+          "highlight": true
+        },
+        {
+          "label": "Day 30",
+          "value": 62,
+          "highlight": true
+        }
+      ],
+      "narration": "Day one guesses almost blindly. By week two, hundreds of silent pauses teach the recommendation engine your humor, anxieties, and late-night habits with eerie precision.",
+      "durationSec": 10.5,
+      "accent": "red",
+      "source": "Illustrative learning curve of engagement-maximizing recommendation systems",
+      "sfx": "whoosh"
+    },
+    {
+      "id": "act3-wall-street-stat",
+      "type": "kinetic-stat",
+      "label": "Combined 2024 Ad Revenue: Google + Meta + Amazon",
+      "value": 481.7,
+      "prefix": "$",
+      "suffix": "B",
+      "decimals": 1,
+      "caption": "Alphabet ($264.6B) + Meta (~$160.9B) + Amazon ($56.2B) per FY2024 Form 10-K filings.",
+      "narration": "Trace those billions of micro-sessions straight to Wall Street. Three audited SEC filings alone reveal four hundred eighty-one point seven billion dollars in pure advertising sales.",
+      "durationSec": 10.8,
+      "accent": "gold",
+      "source": "FY2024 SEC Form 10-K filings: Alphabet, Meta Platforms, and Amazon",
+      "sfx": "sub-boom"
+    },
+    {
+      "id": "act3-bridge-map",
+      "type": "world-map",
+      "title": "Opening the Triopoly’s SEC Filings",
+      "subtitle": "Inside the financial statements turning human minutes into historic corporate cash flow.",
+      "highlightCountries": [
+        "840"
+      ],
+      "marker": {
+        "lon": -122.3,
+        "lat": 47.6,
+        "label": "Seattle & Mountain View & Menlo Park"
+      },
+      "narration": "Skip speculation entirely. Let us open the audited Form ten-K reports directly — and see how Google, Meta, and Amazon built capitalism’s wildest modern ad empire.",
+      "durationSec": 10.5,
+      "accent": "green",
+      "source": "SEC EDGAR FY2024 annual reports",
+      "sfx": "whoosh"
+    },
+    {
+      "id": "act4-card",
+      "type": "chapter-card",
+      "chapterNumber": "ACT IV",
+      "title": "The Financial Architecture of Two Empires",
+      "subtitle": "Auditing Alphabet, Meta, and Amazon’s FY2024 Form 10-K ad ledgers.",
+      "narration": "Act four: auditing the triopoly’s financial ledgers.",
+      "durationSec": 5,
+      "accent": "green",
+      "sfx": "whoosh"
+    },
+    {
+      "id": "act4-triopoly-split",
+      "type": "split-compare",
+      "title": "Two Titans Anchor the $481.7B Triopoly (FY2024)",
+      "leftTitle": "Alphabet Ads",
+      "leftValue": "$264.6B",
+      "leftDetail": "Search, YouTube & Network (Form 10-K)",
+      "rightTitle": "Meta Ads (+ Amazon $56.2B)",
+      "rightValue": "$160.9B",
+      "rightDetail": "Family of Apps across 3B+ users",
+      "narration": "Stack the giants side by side cleanly. Alphabet led at two hundred sixty-four point six billion dollars, Meta earned one hundred sixty point nine, Amazon fifty-six point two.",
+      "durationSec": 10.9,
+      "accent": "gold",
+      "source": "Alphabet, Meta Platforms & Amazon FY2024 Form 10-K SEC filings",
+      "sfx": "click"
+    },
+    {
+      "id": "act4-alphabet-breakdown-chart",
+      "type": "animated-chart",
+      "chartType": "bar",
+      "title": "Alphabet FY2024 Ad Revenue Breakdown ($264.6B Total)",
+      "unitPrefix": "$",
+      "unitSuffix": "B",
+      "callout": "Search = 75% of Ads",
+      "data": [
+        {
+          "label": "Google Network",
+          "value": 30.4,
+          "highlight": false
+        },
+        {
+          "label": "YouTube Ads",
+          "value": 36.1,
+          "highlight": true
+        },
+        {
+          "label": "Search & Other",
+          "value": 198.1,
+          "highlight": true
+        }
+      ],
+      "narration": "Inside Alphabet’s ledger, Google Network pulled thirty point four billion, YouTube hit thirty-six point one, and Search dominated at one hundred ninety-eight point one billion.",
+      "durationSec": 10.7,
+      "accent": "blue",
+      "source": "Alphabet Inc. FY2024 Annual Report (Form 10-K)",
+      "sfx": "whoosh"
+    },
+    {
+      "id": "act4-alphabet-share-split",
+      "type": "split-compare",
+      "title": "Alphabet FY2024: Ads vs. Total Revenue",
+      "leftTitle": "Google Advertising",
+      "leftValue": "$264.6B",
+      "leftDetail": "~75.6% of $350B consolidated revenue",
+      "rightTitle": "Cloud & Other",
+      "rightValue": "$85.4B",
+      "rightDetail": "Fast-growing diversifier (Cloud, Subs, etc.)",
+      "narration": "Despite constant AI headlines and growing cloud servers, three out of four dollars inside Alphabet’s three-hundred-fifty-billion-dollar business still pour directly from digital ad auctions.",
+      "durationSec": 10.6,
+      "accent": "gold",
+      "source": "Alphabet Inc. FY2024 Annual Report (Form 10-K)",
+      "sfx": "click"
+    },
+    {
+      "id": "act4-meta-stat",
+      "type": "kinetic-stat",
+      "label": "Share of Meta FY2024 Revenue From Ads (Form 10-K)",
+      "value": 97.8,
+      "prefix": "",
+      "suffix": "%",
+      "decimals": 1,
+      "caption": "Approx. $160.94B in advertising out of $164.50B total revenue across Family of Apps.",
+      "comparisonPct": 98,
+      "comparisonLabel": "Revenue dependence on selling user attention",
+      "narration": "Meta depends even more intensely on attention. Out of one hundred sixty-four point five billion in total revenue, ninety-seven point eight percent came purely from ads.",
+      "durationSec": 10.6,
+      "accent": "red",
+      "source": "Meta Platforms, Inc. FY2024 Annual Report (Form 10-K)",
+      "sfx": "sub-boom"
+    },
+    {
+      "id": "act4-meta-10k-quote",
+      "type": "newspaper-quote",
+      "publication": "META PLATFORMS · FORM 10-K",
+      "dateLabel": "RISK FACTORS DISCLOSURE",
+      "headline": "A Straightforward Warning to Shareholders",
+      "quote": "We generate substantially all of our revenue from advertising. The loss of marketers, or reduction in spending by marketers, could seriously harm our business.",
+      "highlightText": "substantially all of our revenue from advertising",
+      "narration": "Audited SEC filings strip away polite branding. Meta openly warns investors that substantially all revenue derives from advertising — making endless screen engagement truly existential.",
+      "durationSec": 10.5,
+      "accent": "red",
+      "source": "Meta Platforms, Inc. FY2024 Form 10-K (Risk Factors)",
+      "sfx": "paper"
+    },
+    {
+      "id": "act4-amazon-phone",
+      "type": "phone-mockup",
+      "appName": "AMAZON RETAIL MEDIA",
+      "badge": "FY2024: $56.2B",
+      "headline": "The Third Ad Giant",
+      "priceTag": "Sponsored Listings + Prime",
+      "subline": "Monetizes shoppers seconds before they click \"Place Your Order.\"",
+      "alertText": "Up ~19% YoY from $46.9B in 2023 — higher margin than shipping boxes.",
+      "narration": "Amazon built the booming third pillar fast: fifty-six point two billion dollars auctioning sponsored shelves inside its own online store, mere seconds before checkout clicks.",
+      "durationSec": 10.5,
+      "accent": "gold",
+      "source": "Amazon.com, Inc. FY2024 Annual Report (Form 10-K)",
+      "sfx": "click"
+    },
+    {
+      "id": "act4-triopoly-share-split",
+      "type": "split-compare",
+      "title": "GroupM’s 2024 Concentration Finding",
+      "leftTitle": "Google + Meta + Amazon",
+      "leftValue": "~41%",
+      "leftDetail": "Combined share of all global ad dollars",
+      "rightTitle": "Rest of Planet",
+      "rightValue": "~59%",
+      "rightDetail": "TV, newspapers, radio, TikTok, billboards",
+      "narration": "GroupM estimates those three American firms capture forty-one percent of every ad dollar on Earth — dwarfing thousands of global broadcasters, magazines, and local radio stations.",
+      "durationSec": 10.6,
+      "accent": "blue",
+      "source": "GroupM This Year, Next Year End-of-Year Report (December 2024)",
+      "sfx": "click"
+    },
+    {
+      "id": "act4-ai-capex-stat",
+      "type": "kinetic-stat",
+      "label": "Global Digital Ad Revenue Milestone (2024 Est.)",
+      "value": 755,
+      "prefix": "$",
+      "suffix": "B",
+      "decimals": 0,
+      "caption": "Funding massive AI data-center buildouts whose core ROI still ties back to ranking and ad conversion.",
+      "narration": "Even today’s massive AI boom stands squarely atop ad profits. Billions poured into new data centers ultimately supercharge recommendation engines and automated ad-targeting conversion rates.",
+      "durationSec": 10.5,
+      "accent": "green",
+      "source": "Illustrative total aligned with GroupM 2024 $1.04T & ~73% digital share",
+      "sfx": "whoosh"
+    },
+    {
+      "id": "act4-meta-reality-split",
+      "type": "split-compare",
+      "title": "Inside Meta’s Two Segments (FY2024)",
+      "leftTitle": "Family of Apps",
+      "leftValue": "Profit Engine",
+      "leftDetail": "Facebook, Instagram, WhatsApp, Messenger",
+      "rightTitle": "Reality Labs",
+      "rightValue": "Heavy Bet",
+      "rightDetail": "Multi-billion annual losses funding VR/AR",
+      "narration": "Cash from human attention even finances moonshots. Meta’s profitable apps underwrite heavy Reality Labs losses while searching for whichever wearable screen replaces smartphones next.",
+      "durationSec": 10.5,
+      "accent": "blue",
+      "source": "Meta Platforms, Inc. FY2024 Annual Report (Form 10-K)",
+      "sfx": "click"
+    },
+    {
+      "id": "act4-tiktok-quote",
+      "type": "newspaper-quote",
+      "publication": "GLOBAL VIDEO SHIFT",
+      "dateLabel": "SHORT-FORM ARMS RACE",
+      "headline": "Every App Became a Vertical Video Feed",
+      "quote": "Once short-form algorithmic video demonstrated unmatched dwell time, legacy social platforms reshaped their core feeds around vertical swipeable clips to defend ad share.",
+      "highlightText": "reshaped their core feeds around vertical swipeable clips",
+      "narration": "Fierce rivalry never calmed feeds — it accelerated them. When short vertical video exploded, Reels and Shorts cloned that format instantly to protect precious watch time.",
+      "durationSec": 10.5,
+      "accent": "red",
+      "source": "Digital media market coverage (2021–2024)",
+      "sfx": "paper"
+    },
+    {
+      "id": "act4-retail-media-chart",
+      "type": "animated-chart",
+      "chartType": "bar",
+      "title": "Amazon Ad Services Multi-Year Surge ($B, Form 10-K)",
+      "unitPrefix": "$",
+      "unitSuffix": "B",
+      "callout": "Retail Media Boom",
+      "data": [
+        {
+          "label": "2021",
+          "value": 31.2,
+          "highlight": false
+        },
+        {
+          "label": "2022",
+          "value": 37.7,
+          "highlight": false
+        },
+        {
+          "label": "2023",
+          "value": 46.9,
+          "highlight": false
+        },
+        {
+          "label": "2024",
+          "value": 56.2,
+          "highlight": true
+        }
+      ],
+      "narration": "Amazon ad revenue rocketed from thirty-one billion in twenty twenty-one past fifty-six billion in twenty twenty-four — inspiring major grocers, airlines, and rideshare platforms worldwide.",
+      "durationSec": 10.6,
+      "accent": "green",
+      "source": "Amazon.com, Inc. Form 10-K filings (FY2021–FY2024)",
+      "sfx": "whoosh"
+    },
+    {
+      "id": "act4-uber-phone",
+      "type": "phone-mockup",
+      "appName": "EVERYTHING IS AN AD NETWORK",
+      "badge": "AD EXPANSION",
+      "headline": "In-App Ads Everywhere",
+      "priceTag": "Checkout · Ride · Streaming",
+      "subline": "Streaming tiers, rideshare screens, and smart TV home menus now auction user moments.",
+      "alertText": "Even paid subscriptions increasingly introduce ad-supported tiers.",
+      "narration": "Ad margins proved completely impossible to resist. Paid streaming apps rolled out ad tiers. Rideshare screens showed sponsorships. Even smart TV menus turned into billboards.",
+      "durationSec": 10.5,
+      "accent": "gold",
+      "source": "Expansion of retail media, CTV, and mobility ad networks (2022–2024)",
+      "sfx": "click"
+    },
+    {
+      "id": "act4-cost-pass-split",
+      "type": "split-compare",
+      "title": "Wait — Who Ultimately Pays the $1.04 Trillion?",
+      "leftTitle": "First Bill: Brands",
+      "leftValue": "Bid Higher",
+      "leftDetail": "Pay soaring customer acquisition costs",
+      "rightTitle": "Final Bill: Shoppers",
+      "rightValue": "Higher Prices",
+      "rightDetail": "Ad inflation baked into retail goods",
+      "narration": "Just like credit card swipe fees, trillion-dollar ad bills never evaporate. Rising bidding costs migrate straight into the price of sneakers, skincare, and household goods.",
+      "durationSec": 10.5,
+      "accent": "red",
+      "source": "Economic pass-through analogy linking digital ad inflation to retail prices",
+      "sfx": "click"
+    },
+    {
+      "id": "act4-world-pushback-map",
+      "type": "world-map",
+      "title": "The Global Regulatory Backlash Begins",
+      "subtitle": "Europe, the UK, Australia, and U.S. courts challenge algorithmic opacity, youth targeting, and ad monopolies.",
+      "highlightCountries": [
+        "840",
+        "276",
+        "250",
+        "826",
+        "036",
+        "410"
+      ],
+      "marker": {
+        "lon": 4.4,
+        "lat": 50.8,
+        "label": "Brussels · EU Digital Services Act"
+      },
+      "narration": "Once free apps exposed steep financial, civic, and mental health bills, national governments pushed back hard — writing strict laws straight over Silicon Valley’s algorithmic shoulder.",
+      "durationSec": 10.5,
+      "accent": "blue",
+      "source": "EU Digital Services Act (DSA); UK Online Safety Act; U.S. antitrust filings",
+      "sfx": "whoosh"
+    },
+    {
+      "id": "act5-card",
+      "type": "chapter-card",
+      "chapterNumber": "ACT V",
+      "title": "The Hidden Costs & Regulatory Pushback",
+      "subtitle": "Newsrooms hollowed out, time spent, and governments stepping inside the feed.",
+      "narration": "Act five: hidden costs and regulatory pushback.",
+      "durationSec": 5,
+      "accent": "blue",
+      "sfx": "whoosh"
+    },
+    {
+      "id": "act5-dsa-quote",
+      "type": "newspaper-quote",
+      "publication": "EUROPEAN UNION · DSA (2023–2024)",
+      "dateLabel": "DIGITAL SERVICES ACT",
+      "headline": "Pulling Back the Algorithmic Curtain",
+      "quote": "Under the EU Digital Services Act, very large online platforms are prohibited from targeting ads to minors using personal data and must offer at least one non-personalized recommendation feed.",
+      "highlightText": "offer at least one non-personalized recommendation feed",
+      "narration": "Europe’s Digital Services Act moved hardest of all: banning personalized ads aimed at minors and requiring giant platforms to offer calm, non-personalized chronological feed options.",
+      "durationSec": 10.6,
+      "accent": "blue",
+      "source": "European Union Digital Services Act (Regulation (EU) 2022/2065)",
+      "sfx": "paper"
+    },
+    {
+      "id": "act5-newsroom-split",
+      "type": "split-compare",
+      "title": "The Collateral Damage: Local Journalism",
+      "leftTitle": "20th-Century Ads",
+      "leftValue": "Funded Press",
+      "leftDetail": "Classifieds & display paid local reporters",
+      "rightTitle": "21st-Century Ads",
+      "rightValue": "Decoupled",
+      "rightDetail": "Platform auctions captured ad dollars",
+      "narration": "Local journalism suffered devastating collateral damage along the way. Classified ads once funded hometown reporters. Automated platform auctions severed news reporting from ad dollars worldwide.",
+      "durationSec": 10.4,
+      "accent": "red",
+      "source": "Pew Research Center & Medill Local News Initiative analyses",
+      "sfx": "click"
+    },
+    {
+      "id": "act5-antitrust-stat",
+      "type": "kinetic-stat",
+      "label": "Landmark U.S. Antitrust Ruling (U.S. v. Google)",
+      "value": 2024,
+      "prefix": "Aug ",
+      "suffix": "",
+      "decimals": 0,
+      "caption": "U.S. federal court ruled in August 2024 that Google illegally maintained monopolies in general search & search text ads.",
+      "narration": "In August twenty twenty-four, a federal judge ruled Google illegally maintained general search and text-ad monopolies — sparking America’s biggest tech antitrust showdown in decades.",
+      "durationSec": 10.7,
+      "accent": "gold",
+      "source": "U.S. v. Google LLC, Memorandum Opinion (Aug. 5, 2024)",
+      "sfx": "sub-boom"
+    },
+    {
+      "id": "act5-youth-laws-map",
+      "type": "world-map",
+      "title": "Countries Restricting Youth Algorithmic Exposure",
+      "subtitle": "Australia, France, the UK, South Korea, and several U.S. states advance age-checks or feed curbs.",
+      "highlightCountries": [
+        "036",
+        "250",
+        "826",
+        "410",
+        "840"
+      ],
+      "marker": {
+        "lon": 149.1,
+        "lat": -35.3,
+        "label": "Australia · Under-16 Ban Law (2024)"
+      },
+      "narration": "Lawmakers targeted youth protection directly too. Australia passed an under-sixteen social-media ban in late twenty twenty-four, echoing fierce debates across Europe, Britain, and American states.",
+      "durationSec": 10.6,
+      "accent": "red",
+      "source": "Australian Online Safety Amendment (Social Media Minimum Age) 2024",
+      "sfx": "whoosh"
+    },
+    {
+      "id": "act5-time-cost-chart",
+      "type": "animated-chart",
+      "chartType": "bar",
+      "title": "Illustrative Annual Time Paid for \"Free\" Feeds (Hours/Year)",
+      "unitPrefix": "",
+      "unitSuffix": " hrs",
+      "callout": "9+ Weeks Awake",
+      "data": [
+        {
+          "label": "30 min/day",
+          "value": 183,
+          "highlight": false
+        },
+        {
+          "label": "1 hr/day",
+          "value": 365,
+          "highlight": false
+        },
+        {
+          "label": "2.4 hrs/day (Avg)",
+          "value": 876,
+          "highlight": true
+        },
+        {
+          "label": "4 hrs/day (Heavy)",
+          "value": 1460,
+          "highlight": true
+        }
+      ],
+      "narration": "Convert daily minutes into yearly hours. Two point four hours daily equals eight hundred seventy-six hours annually — nearly twenty-two full forty-hour workweeks traded away.",
+      "durationSec": 10.6,
+      "accent": "red",
+      "source": "Illustrative arithmetic (daily hours × 365 days)",
+      "sfx": "whoosh"
+    },
+    {
+      "id": "act5-wage-equiv-split",
+      "type": "split-compare",
+      "title": "What Is Your Own Time Worth? (Illustrative)",
+      "leftTitle": "Platform Earns From You",
+      "leftValue": "~$60–$250/yr",
+      "leftDetail": "Illustrative regional ad ARPU range",
+      "rightTitle": "876 Hours at $15/hr",
+      "rightValue": "$13,140",
+      "rightDetail": "Illustrative personal opportunity cost",
+      "narration": "Notice that lopsided personal bargain. Platforms may earn dozens to hundreds yearly off your attention — while your spent hours carry thousands in personal value.",
+      "durationSec": 10.5,
+      "accent": "gold",
+      "source": "Illustrative comparison vs. Meta North America/global ARPU benchmarks",
+      "sfx": "click"
+    },
+    {
+      "id": "act5-gdpr-phone",
+      "type": "phone-mockup",
+      "appName": "CONSENT & PAY MODEL",
+      "badge": "EU PRIVACY CLASH",
+      "headline": "Pay €9.99 or Allow Ads?",
+      "priceTag": "Pricing Privacy Explicitly",
+      "subline": "European regulators forced platforms to reveal the explicit monthly price of ad-free access.",
+      "alertText": "Proves the real subscription value of a \"free\" social feed.",
+      "narration": "When European regulators squeezed tracking, platforms launched ad-free subscriptions near ten euros monthly — finally printing the honest price tag hidden behind free social feeds.",
+      "durationSec": 10.5,
+      "accent": "green",
+      "source": "Meta EU ad-free subscription rollout (2023–2024) & regulatory debates",
+      "sfx": "click"
+    },
+    {
+      "id": "act5-nuance-quote",
+      "type": "newspaper-quote",
+      "publication": "THE OTHER SIDE OF THE LEDGER",
+      "dateLabel": "REAL CONSUMER VALUE",
+      "headline": "Why Ad-Funded Tech Endured",
+      "quote": "Ad-supported digital platforms democratized free navigation, instant video education, translation, and global communication for billions of people unable to pay monthly subscriptions.",
+      "highlightText": "democratized free navigation, instant video education",
+      "narration": "Fairness matters on this ledger too. Ad-funded platforms brought free maps, instant translation, search, and world-class video lessons to billions unable to afford monthly software fees.",
+      "durationSec": 10.5,
+      "accent": "green",
+      "source": "Balanced economic assessment of ad-supported internet goods",
+      "sfx": "paper"
+    },
+    {
+      "id": "act5-paywall-split",
+      "type": "split-compare",
+      "title": "The Internet’s Emerging Two-Tier Future",
+      "leftTitle": "Ad-Free Tier",
+      "leftValue": "Pay With Cash",
+      "leftDetail": "Quiet, private, zero behavioral bidding",
+      "rightTitle": "Free Tier",
+      "rightValue": "Pay With Eyes",
+      "rightDetail": "Algorithmic optimization + ad auctions",
+      "narration": "That stark trade-off divides the modern web cleanly. Wealthier customers buy quiet, ad-free subscriptions with cash — while everyone else pays with spare minutes and attention.",
+      "durationSec": 10.5,
+      "accent": "blue",
+      "source": "Analysis of subscription + ad-supported web stratification",
+      "sfx": "click"
+    },
+    {
+      "id": "act5-attention-tax-stat",
+      "type": "kinetic-stat",
+      "label": "U.S. Adults Checking Phones Within 10 Min of Waking (Survey Est.)",
+      "value": 80,
+      "prefix": "~",
+      "suffix": "%",
+      "decimals": 0,
+      "caption": "Multiple consumer surveys (e.g. Reviews.org / Deloitte) consistently place morning phone checks near 80%.",
+      "narration": "Digital habits form before breakfast even starts. Consumer surveys consistently find roughly four in five adults unlock their smartphones within ten minutes of waking up.",
+      "durationSec": 10.5,
+      "accent": "red",
+      "source": "Multiple U.S. consumer smartphone-habit surveys (illustrative consensus)",
+      "sfx": "whoosh"
+    },
+    {
+      "id": "act5-friction-chart",
+      "type": "animated-chart",
+      "chartType": "bar",
+      "title": "How Tiny Friction Cuts Reflexive Checking (Illustrative Drops %)",
+      "unitPrefix": "-",
+      "unitSuffix": "%",
+      "callout": "Design Beats Willpower",
+      "data": [
+        {
+          "label": "Willpower Only",
+          "value": 8,
+          "highlight": false
+        },
+        {
+          "label": "Mute Non-Human Pings",
+          "value": 24,
+          "highlight": false
+        },
+        {
+          "label": "Grayscale Display",
+          "value": 31,
+          "highlight": true
+        },
+        {
+          "label": "Remove From Home",
+          "value": 44,
+          "highlight": true
+        }
+      ],
+      "narration": "Pure willpower rarely defeats supercomputers, yet small design friction works reliably. Muting automated pings, turning on grayscale screens, and hiding icons disrupt automatic thumb reflexes fast.",
+      "durationSec": 10.6,
+      "accent": "green",
+      "source": "Illustrative behavioral friction comparisons (digital wellbeing literature)",
+      "sfx": "whoosh"
+    },
+    {
+      "id": "act5-choice-phone",
+      "type": "phone-mockup",
+      "appName": "HUMAN INTENT TOOL",
+      "badge": "FRICTION RESTORED",
+      "headline": "Pull vs. Push Attention",
+      "priceTag": "Open Deliberately",
+      "subline": "Keep tools (maps, messages, notes) on page one; push infinite feeds behind search.",
+      "alertText": "Turns subconscious reflex back into a conscious decision.",
+      "narration": "Separate genuinely helpful tools from pocket slot machines. Keep maps, calendars, and real messages upfront — push endless feeds behind search so opening takes conscious intent.",
+      "durationSec": 10.4,
+      "accent": "blue",
+      "source": "Digital wellbeing / humane-tech interface recommendations",
+      "sfx": "click"
+    },
+    {
+      "id": "act5-regulation-quote",
+      "type": "newspaper-quote",
+      "publication": "THE LONG VIEW",
+      "dateLabel": "ATTENTION SOVEREIGNTY",
+      "headline": "You Still Hold the Off Switch",
+      "quote": "Laws can curb predatory targeting for children and force auction transparency, yet defending an adult’s quiet focus ultimately begins with rebuilding personal stopping cues.",
+      "highlightText": "rebuilding personal stopping cues",
+      "narration": "Courts will argue antitrust remedies and age checks for years. Meanwhile, one lever belongs strictly to you tonight: rebuilding your own personal stopping cues for free.",
+      "durationSec": 10.5,
+      "accent": "gold",
+      "source": "Editorial synthesis of regulatory & behavioral takeaways",
+      "sfx": "paper"
+    },
+    {
+      "id": "act5-transition-split",
+      "type": "split-compare",
+      "title": "Two Kinds of Screen Time",
+      "leftTitle": "Passive Drift",
+      "leftValue": "Algorithm Leads",
+      "leftDetail": "Leaves memory blurred, clock vanished",
+      "rightTitle": "Intentional Use",
+      "rightValue": "You Decide",
+      "rightDetail": "Learn, create, connect — then close the glass",
+      "narration": "Never smash your phone in frustration. Simply take back the steering wheel — choosing learning, laughter, and real friends deliberately, then closing the screen with hours intact.",
+      "durationSec": 10.4,
+      "accent": "green",
+      "source": "The Hidden Ledger editorial framing",
+      "sfx": "click"
+    },
+    {
+      "id": "epilogue-card",
+      "type": "chapter-card",
+      "chapterNumber": "EPILOGUE",
+      "title": "Reclaiming 365 Hours a Year",
+      "subtitle": "Three structural moves that flip the attention balance sheet back in your favor.",
+      "narration": "Epilogue: reclaiming three hundred sixty-five hours yearly.",
+      "durationSec": 5,
+      "accent": "gold",
+      "sfx": "whoosh"
+    },
+    {
+      "id": "epilogue-365-stat",
+      "type": "kinetic-stat",
+      "label": "One Reclaimed Hour per Day Across One Year",
+      "value": 365,
+      "prefix": "",
+      "suffix": " hrs",
+      "decimals": 0,
+      "caption": "Equal to more than 9 full 40-hour workweeks — gifted straight back to your own life.",
+      "narration": "Win back just one hour daily and watch compounding work: three hundred sixty-five hours yearly — over nine full forty-hour workweeks returned straight back to you.",
+      "durationSec": 10.6,
+      "accent": "green",
+      "source": "Illustrative arithmetic (1 hr × 365 days = 365 hrs ÷ 40 hrs = 9.1 workweeks)",
+      "sfx": "sub-boom"
+    },
+    {
+      "id": "epilogue-three-steps-phone",
+      "type": "phone-mockup",
+      "appName": "THREE-CHANGE RESET",
+      "badge": "5-MINUTE SETUP",
+      "headline": "1. Silence Apps · 2. Grayscale · 3. Timer",
+      "priceTag": "Cost: $0.00",
+      "subline": "Keep calls/texts from humans; turn off badges; schedule hard bedtime screen lock.",
+      "alertText": "Restores the natural stopping cue infinite scroll removed.",
+      "narration": "Three simple edits take five minutes. Silence non-human notifications. Enable evening grayscale mode. And schedule a bedtime screen lock, ending the auction when day ends.",
+      "durationSec": 10.5,
+      "accent": "blue",
+      "source": "Practical friction-design checklist",
+      "sfx": "click"
+    },
+    {
+      "id": "epilogue-scale-chart",
+      "type": "animated-chart",
+      "chartType": "bar",
+      "title": "The Attention Economy in One Frame ($B, 2024)",
+      "unitPrefix": "$",
+      "unitSuffix": "B",
+      "callout": "Your Focus Built This",
+      "data": [
+        {
+          "label": "Amazon Ads",
+          "value": 56.2,
+          "highlight": false
+        },
+        {
+          "label": "Meta Ads",
+          "value": 160.9,
+          "highlight": true
+        },
+        {
+          "label": "Alphabet Ads",
+          "value": 264.6,
+          "highlight": true
+        },
+        {
+          "label": "Global Total Ads",
+          "value": 1040,
+          "highlight": true
+        }
+      ],
+      "narration": "Hold this final picture close. One trillion dollars globally, nearly half inside three American firms — all built from tiny unpriced pauses that felt totally free.",
+      "durationSec": 10.5,
+      "accent": "gold",
+      "source": "GroupM 2024 ($1.04T); Alphabet, Meta & Amazon FY2024 Form 10-K filings",
+      "sfx": "whoosh"
+    },
+    {
+      "id": "epilogue-simon-echo-split",
+      "type": "split-compare",
+      "title": "Herbert Simon’s 1971 Balance Sheet Today",
+      "leftTitle": "What Is Infinite",
+      "leftValue": "Information",
+      "leftDetail": "Videos, posts, alerts, synthetic AI text",
+      "rightTitle": "What Is Priceless",
+      "rightValue": "Your Attention",
+      "rightDetail": "Finite, irreplaceable, fiercely bid on",
+      "narration": "Over fifty years later, Herbert Simon’s prophecy still shines brightly. Information is infinite and nearly worthless alone. Undivided human attention remains finite, precious, and truly irreplaceable.",
+      "durationSec": 10.5,
+      "accent": "gold",
+      "source": "Callback to Herbert A. Simon (1971)",
+      "sfx": "click"
+    },
+    {
+      "id": "epilogue-final-quote",
+      "type": "newspaper-quote",
+      "publication": "THE HIDDEN LEDGER",
+      "dateLabel": "EPISODE 11 CONCLUSION",
+      "headline": "Price Your Attention Before You Spend It",
+      "quote": "If the product is free and the company behind it is worth trillions, remember: your spare minutes are not a distraction — they are the asset being traded.",
+      "highlightText": "they are the asset being traded",
+      "narration": "Next time an app lures your thumb at midnight, spot that invisible ticker. Your spare minutes hold real value — stop auctioning them away free.",
+      "durationSec": 10.6,
+      "accent": "red",
+      "source": "The Hidden Ledger editorial conclusion",
+      "sfx": "paper"
+    },
+    {
+      "id": "epilogue-series-map",
+      "type": "world-map",
+      "title": "The Hidden Ledger Continues",
+      "subtitle": "Tracing the quiet economics behind airlines, shipping containers, supermarkets, cards, and algorithms.",
+      "highlightCountries": [
+        "840",
+        "826",
+        "528",
+        "276",
+        "392",
+        "156"
+      ],
+      "marker": {
+        "lon": 0,
+        "lat": 20,
+        "label": "Global Hidden Economics Series"
+      },
+      "narration": "From airlines to credit cards and social feeds, everyday modern conveniences conceal second ledgers. Explore the full series to uncover invisible rules pricing everyday life.",
+      "durationSec": 10.4,
+      "accent": "blue",
+      "source": "The Hidden Ledger documentary series",
+      "sfx": "whoosh"
+    },
+    {
+      "id": "epilogue-outro-hook",
+      "type": "hook-title",
+      "kicker": "THE HIDDEN LEDGER",
+      "headline": "Guard Your Focus. Read the Fine Print.",
+      "subheadline": "Subscribe for deep documentary dives into the hidden economics powering everyday life.",
+      "narration": "Thank you for sharing something genuinely precious — your undivided attention. Subscribe to The Hidden Ledger, and we will meet inside the next hidden ledger.",
+      "durationSec": 10.3,
+      "accent": "gold",
+      "sfx": "sub-boom"
+    }
+  ]
+}

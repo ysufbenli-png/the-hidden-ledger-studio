@@ -1,0 +1,1616 @@
+{
+  "id": "ep07-longform",
+  "title": "The Invisible Psychology Controlling Everything You Buy",
+  "format": "longform",
+  "fps": 30,
+  "voice": "am_michael",
+  "showCaptions": true,
+  "seriesLabel": "THE HIDDEN LEDGER",
+  "scenes": [
+    {
+      "id": "cold-01-hook",
+      "type": "hook-title",
+      "kicker": "DOCUMENTARY · EPISODE 07",
+      "headline": "The Invisible Psychology Controlling Everything You Buy",
+      "subheadline": "Why supermarkets survive on pennies per dollar—and earn billions by engineering every step you take.",
+      "narration": "You walked into the supermarket for milk, eggs, and bread. Forty minutes later, you pushed a hundred-dollar cart to your car. That detour was never an accident.",
+      "durationSec": 10.6,
+      "accent": "gold",
+      "sfx": "sub-boom"
+    },
+    {
+      "id": "cold-02-margin-stat",
+      "type": "kinetic-stat",
+      "label": "Typical U.S. Supermarket Net Profit Margin",
+      "value": 1.6,
+      "prefix": "~",
+      "suffix": "%",
+      "decimals": 1,
+      "caption": "Traditional grocers historically net roughly one to two cents on every dollar of food sold.",
+      "comparisonPct": 2,
+      "comparisonLabel": "Profit kept per dollar at traditional grocery checkout",
+      "narration": "Traditional American supermarkets keep less than two cents of profit on every dollar of groceries sold. On paper, that razor-thin margin should barely keep the lights glowing.",
+      "durationSec": 10.7,
+      "accent": "gold",
+      "source": "FMI — The Food Industry Association Margin Benchmarks",
+      "sfx": "whoosh"
+    },
+    {
+      "id": "cold-03-trip-split",
+      "type": "split-compare",
+      "title": "Your Mental List vs. The Engineered Cart",
+      "leftTitle": "Quick Stop Plan",
+      "leftValue": "4 Items",
+      "leftDetail": "Milk, eggs, bread & coffee (~$16 estimated)",
+      "rightTitle": "Actual Checkout",
+      "rightValue": "$55+",
+      "rightDetail": "Typical single U.S. household grocery basket",
+      "narration": "To survive on pennies, stores turn architecture into persuasion. Every tile, smell, song, and shelf height quietly nudges a four-item errand into a fifty-five-dollar haul.",
+      "durationSec": 10.6,
+      "accent": "red",
+      "source": "Numerator / FMI Consumer Grocery Trip Estimates",
+      "sfx": "click"
+    },
+    {
+      "id": "cold-04-app-phone",
+      "type": "phone-mockup",
+      "appName": "FreshClub Rewards",
+      "badge": "PERSONAL OFFER",
+      "headline": "Clip $2 Off Before You Leave!",
+      "priceTag": "2-Min Timer",
+      "subline": "Buy 3 participating snacks to unlock instant digital loyalty savings",
+      "alertText": "Modern grocers monetize both your aisle path and your phone screen",
+      "narration": "And today the trap follows you into your pocket. Loyalty apps, personalized coupons, and digital endcaps track what you crave before you even unbuckle your seatbelt.",
+      "durationSec": 10.6,
+      "accent": "blue",
+      "source": "Illustrative retail media & loyalty app interface",
+      "sfx": "click"
+    },
+    {
+      "id": "cold-05-sku-chart",
+      "type": "animated-chart",
+      "chartType": "bar",
+      "title": "Average Products (SKUs) Carried Inside a U.S. Supermarket",
+      "unitPrefix": "",
+      "unitSuffix": "",
+      "callout": "Choice multiplied over 3x in fifty years — turning simple errands into endurance tests.",
+      "data": [
+        {
+          "label": "1975",
+          "value": 8948
+        },
+        {
+          "label": "1990",
+          "value": 18500
+        },
+        {
+          "label": "2005",
+          "value": 30000
+        },
+        {
+          "label": "2015",
+          "value": 38700
+        },
+        {
+          "label": "2024",
+          "value": 31500,
+          "highlight": true
+        }
+      ],
+      "narration": "Over fifty years, the average supermarket ballooned from under nine thousand items past thirty thousand. That explosion was never just about convenience—it was about capturing attention.",
+      "durationSec": 10.8,
+      "accent": "gold",
+      "source": "FMI — The Food Industry Association Historical SKU Reports",
+      "sfx": "click"
+    },
+    {
+      "id": "cold-06-thesis-quote",
+      "type": "newspaper-quote",
+      "publication": "RETAIL ECONOMICS BRIEF",
+      "dateLabel": "INDUSTRY PERSPECTIVE",
+      "headline": "Supermarkets Are Less Like Pantries Than Stage Sets",
+      "quote": "Walk past the automatic sliding doors and you enter one of the most thoroughly studied behavioral environments in modern commerce—engineered to slow your pace and expand every basket.",
+      "highlightText": "engineered to slow your pace and expand every basket",
+      "narration": "When those sliding doors whisper open, you are stepping onto a century-old psychological stage built to lower your guard, slow your footsteps, and expand your receipt.",
+      "durationSec": 10.7,
+      "accent": "red",
+      "source": "Environmental retail psychology overview — The Hidden Ledger",
+      "sfx": "paper"
+    },
+    {
+      "id": "act1-00-chapter",
+      "type": "chapter-card",
+      "chapterNumber": "ACT I",
+      "title": "The Invention of the Self-Service Machine",
+      "subtitle": "How turnstiles, rolling carts, and slow music rewrote human shopping habits.",
+      "narration": "Act one: how inventors turned grocery shopping into a walking machine.",
+      "durationSec": 4.9,
+      "accent": "gold",
+      "sfx": "whoosh"
+    },
+    {
+      "id": "act1-01-counter-era",
+      "type": "split-compare",
+      "title": "Grocery Shopping Before vs. After 1916",
+      "leftTitle": "Clerk-Service Store",
+      "leftValue": "You Ask",
+      "leftDetail": "Hand a list across the counter; clerk retrieves items",
+      "rightTitle": "Self-Service Market",
+      "rightValue": "You Roam",
+      "rightDetail": "Turnstile maze lets hands touch every product directly",
+      "narration": "Before nineteen sixteen, shoppers rarely touched merchandise. You handed a handwritten list to a clerk behind a wooden counter, who fetched exactly what you asked for—nothing extra.",
+      "durationSec": 10.9,
+      "accent": "blue",
+      "source": "Smithsonian / Piggly Wiggly Historical Archive",
+      "sfx": "click"
+    },
+    {
+      "id": "act1-02-piggly-quote",
+      "type": "newspaper-quote",
+      "publication": "MEMPHIS COMMERCIAL ARCHIVE",
+      "dateLabel": "SEPTEMBER 1916",
+      "headline": "Clarence Saunders Opens First True Self-Service Store",
+      "quote": "When Piggly Wiggly opened on Jefferson Avenue in Memphis, shoppers passed through a turnstile, carried wooden baskets down a single winding path, and selected every item themselves.",
+      "highlightText": "shoppers passed through a turnstile, carried wooden baskets",
+      "narration": "In September nineteen sixteen, Clarence Saunders broke that tradition in Memphis. His first Piggly Wiggly forced customers through a turnstile into a one-way maze lined with open shelves.",
+      "durationSec": 11.2,
+      "accent": "gold",
+      "source": "Smithsonian Magazine / Tennessee Historical Society (Piggly Wiggly, 1916)",
+      "sfx": "paper"
+    },
+    {
+      "id": "act1-03-spread-map",
+      "type": "world-map",
+      "title": "Global Spread of Self-Service Supermarkets",
+      "subtitle": "From Memphis (1916) and New York (1930) across Europe, Australia, and postwar Japan",
+      "highlightCountries": [
+        "840",
+        "826",
+        "250",
+        "276",
+        "036",
+        "392"
+      ],
+      "marker": {
+        "lon": -90.05,
+        "lat": 35.15,
+        "label": "MEMPHIS, 1916"
+      },
+      "narration": "What started in Tennessee conquered the globe. Self-service slashed labor costs dramatically—and unleashed something retailers had barely glimpsed before: mass impulse buying fueled by direct touch.",
+      "durationSec": 10.8,
+      "accent": "blue",
+      "source": "Global retail history — self-service adoption timeline",
+      "sfx": "whoosh"
+    },
+    {
+      "id": "act1-04-endowment-stat",
+      "type": "kinetic-stat",
+      "label": "Year Michael Cullen Launched King Kullen",
+      "value": 1930,
+      "prefix": "",
+      "suffix": "",
+      "decimals": 0,
+      "caption": "Often called America’s first modern supermarket: giant warehouse space, cheap parking, and self-service volume.",
+      "narration": "In nineteen thirty, Michael Cullen scaled the idea into King Kullen in New York: a cavernous warehouse stocked floor to ceiling with low-margin staples pulling thousands daily.",
+      "durationSec": 10.7,
+      "accent": "gold",
+      "source": "Smithsonian / King Kullen Grocery Co. Historical Records",
+      "sfx": "sub-boom"
+    },
+    {
+      "id": "act1-05-goldman-cart",
+      "type": "newspaper-quote",
+      "publication": "OKLAHOMA RETAIL ARCHIVE",
+      "dateLabel": "JUNE 1937",
+      "headline": "Folding Chair on Wheels Solves the Heavy-Basket Limit",
+      "quote": "Grocer Sylvan Goldman noticed customers stopped buying the moment handheld wire baskets grew heavy—so in nineteen thirty-seven he bolted baskets onto folding wheeled frames.",
+      "highlightText": "bolted baskets onto folding wheeled frames",
+      "narration": "Still, one biological limit stalled sales: human arms got tired. In nineteen thirty-seven, Oklahoma grocer Sylvan Goldman mounted two wire baskets on rolling folding-chair frames.",
+      "durationSec": 10.8,
+      "accent": "blue",
+      "source": "Oklahoma Historical Society / Britannica (Sylvan Goldman)",
+      "sfx": "paper"
+    },
+    {
+      "id": "act1-06-decoy-shoppers",
+      "type": "split-compare",
+      "title": "How Goldman Overcame Cart Embarrassment",
+      "leftTitle": "Shopper Fear (1937)",
+      "leftValue": "Stigma",
+      "leftDetail": "Men saw carts as weak; women saw them as baby carriages",
+      "rightTitle": "Goldman’s Fix",
+      "rightValue": "Decoys",
+      "rightDetail": "Hired actors pushed carts casually to normalize adoption",
+      "narration": "At first, shoppers refused to push them. Men called them unmanly; women hated the baby-carriage look. Goldman hired fake shoppers to cruise the aisles until everyone copied them.",
+      "durationSec": 10.9,
+      "accent": "gold",
+      "source": "Oklahoma Historical Society — Humpty Dumpty Cart Launch",
+      "sfx": "click"
+    },
+    {
+      "id": "act1-07-cart-inflation",
+      "type": "animated-chart",
+      "chartType": "bar",
+      "title": "Illustrative Shopping Cart Capacity Growth (Liters)",
+      "unitPrefix": "",
+      "unitSuffix": " L",
+      "callout": "Empty space inside an oversized cart subtly triggers shoppers to keep filling it.",
+      "data": [
+        {
+          "label": "1937 Wire",
+          "value": 24
+        },
+        {
+          "label": "1960s Std",
+          "value": 70
+        },
+        {
+          "label": "1990s Full",
+          "value": 120
+        },
+        {
+          "label": "Modern XL",
+          "value": 185,
+          "highlight": true
+        }
+      ],
+      "narration": "Once embarrassment vanished, carts quietly inflated decade after decade. Today’s rolling giants dwarf nineteen-thirty-seven baskets—making a modest weekly shop look half empty and unfinished.",
+      "durationSec": 10.6,
+      "accent": "red",
+      "source": "Illustrative historical cart volume comparison (Martin Lindstrom / retail audits)",
+      "sfx": "click"
+    },
+    {
+      "id": "act1-08-decompression",
+      "type": "kinetic-stat",
+      "label": "The Entrance \"Decompression Zone\" Depth",
+      "value": 15,
+      "prefix": "~",
+      "suffix": " ft",
+      "decimals": 0,
+      "caption": "In the first 10–15 feet inside automatic doors, brains shift from street speed to browsing speed.",
+      "comparisonPct": 30,
+      "comparisonLabel": "Approximate walking speed drop after entering",
+      "narration": "Walk through the entrance and notice the open carpet. Retail designers call the first fifteen feet the decompression zone—where your eyes adjust and walking speed naturally drops.",
+      "durationSec": 10.7,
+      "accent": "blue",
+      "source": "Paco Underhill — Why We Buy: The Science of Shopping",
+      "sfx": "whoosh"
+    },
+    {
+      "id": "act1-09-gruen-quote",
+      "type": "newspaper-quote",
+      "publication": "ARCHITECTURE & RETAIL REVIEW",
+      "dateLabel": "MID-CENTURY DESIGN",
+      "headline": "The Gruen Transfer Turns Purpose Into Wandering",
+      "quote": "Named for architect Victor Gruen, the Gruen Transfer describes the disorienting shift when a purposeful shopper enters an inviting maze, loses track of time, and begins buying impulsively.",
+      "highlightText": "loses track of time, and begins buying impulsively",
+      "narration": "Architect Victor Gruen helped pioneer enclosed malls in nineteen fifty-six, unintentionally naming the Gruen Transfer: the moment purposeful errand-runners relax, lose focus, and start browsing endlessly.",
+      "durationSec": 11.1,
+      "accent": "gold",
+      "source": "Retail Environmental Psychology Literature / Victor Gruen (1956)",
+      "sfx": "paper"
+    },
+    {
+      "id": "act1-10-right-drift",
+      "type": "split-compare",
+      "title": "Why Stores Push You Counter-Clockwise",
+      "leftTitle": "Right-Hand Drift",
+      "leftValue": "Produce First",
+      "leftDetail": "Colorful greens & flowers prime a \"fresh & healthy\" mood",
+      "rightTitle": "Health Halo Effect",
+      "rightValue": "More Treats",
+      "rightDetail": "Putting apples in first lowers guilt over chips later",
+      "narration": "In countries driving on the right, shoppers instinctively veer right. Grocers place glowing produce and flowers there first—creating a healthy glow that softens guilt about junk food later.",
+      "durationSec": 10.8,
+      "accent": "green",
+      "source": "Paco Underhill / Retail Store Layout Studies",
+      "sfx": "click"
+    },
+    {
+      "id": "act1-11-sensory-bakery",
+      "type": "kinetic-stat",
+      "label": "Sales Lift Reported in Classic Slow-Music Study",
+      "value": 38,
+      "prefix": "+",
+      "suffix": "%",
+      "decimals": 0,
+      "caption": "In Ronald Milliman’s 1982 field study, slower background tempo slowed shoppers and boosted gross sales ~38%.",
+      "comparisonPct": 38,
+      "comparisonLabel": "Observed daily sales increase vs. fast-tempo music days",
+      "narration": "Even the soundtrack matters. In a classic nineteen eighty-two field study, playing slower background music subtly slowed walking pace—and boosted daily supermarket receipts nearly thirty-eight percent.",
+      "durationSec": 11,
+      "accent": "red",
+      "source": "Ronald E. Milliman (1982) — Journal of Marketing",
+      "sfx": "sub-boom"
+    },
+    {
+      "id": "act1-12-mist-lighting",
+      "type": "phone-mockup",
+      "appName": "Store Environment Audit",
+      "badge": "SENSORY STACK",
+      "headline": "Warm Bakery + Misted Greens",
+      "priceTag": "No Clocks",
+      "subline": "Fresh bread aromas spark salivation; fine water mist makes leafy greens gleam under warm LEDs",
+      "alertText": "Windows and wall clocks are routinely omitted to blur elapsed time",
+      "narration": "Add bakery vents pumping warm yeast aromas near the front, glowing produce misters, and zero wall clocks. Every sensory dial gently tells your brain: stay a little longer.",
+      "durationSec": 10.8,
+      "accent": "gold",
+      "source": "Retail atmospherics literature & store design audits",
+      "sfx": "click"
+    },
+    {
+      "id": "act1-13-floor-tiles",
+      "type": "animated-chart",
+      "chartType": "bar",
+      "title": "Illustrative Time Spent Per Zone on a 40-Minute Shop",
+      "unitPrefix": "",
+      "unitSuffix": " min",
+      "callout": "Smaller floor tiles make wheels click faster — subconsciously encouraging shoppers to slow down.",
+      "data": [
+        {
+          "label": "Produce",
+          "value": 8
+        },
+        {
+          "label": "Center Aisles",
+          "value": 16,
+          "highlight": true
+        },
+        {
+          "label": "Meat / Dairy",
+          "value": 7
+        },
+        {
+          "label": "Bakery / Deli",
+          "value": 4
+        },
+        {
+          "label": "Checkout",
+          "value": 5,
+          "highlight": true
+        }
+      ],
+      "narration": "Even the floor gets engineered. High-margin zones like cosmetics or wine often swap wide slabs for smaller tiles, causing cart wheels to click louder so drivers instinctively decelerate.",
+      "durationSec": 10.9,
+      "accent": "blue",
+      "source": "Illustrative store-zone dwell-time breakdown",
+      "sfx": "click"
+    },
+    {
+      "id": "act1-14-transition-split",
+      "type": "split-compare",
+      "title": "What You Think Grocers Sell vs. The Real Asset",
+      "leftTitle": "Visible Product",
+      "leftValue": "Groceries",
+      "leftDetail": "Apples, pasta, milk, detergent (~1–2% net margin)",
+      "rightTitle": "Hidden Product",
+      "rightValue": "Attention",
+      "rightDetail": "Prime shelf height, endcaps & foot-traffic exposure",
+      "narration": "Yet architecture is only Act one. Once the store successfully keeps you wandering, it sells the most valuable asset inside the building to giant food brands: your line of sight.",
+      "durationSec": 10.7,
+      "accent": "gold",
+      "source": "FMI & FTC Retail Grocery Economics Summary",
+      "sfx": "whoosh"
+    },
+    {
+      "id": "act2-00-chapter",
+      "type": "chapter-card",
+      "chapterNumber": "ACT II",
+      "title": "Every Inch of Shelf Has a Price",
+      "subtitle": "Inside the hidden real-estate auctions happening right in front of your eyes.",
+      "narration": "Act two: the silent real-estate market hiding behind every aisle shelf.",
+      "durationSec": 4.8,
+      "accent": "red",
+      "sfx": "whoosh"
+    },
+    {
+      "id": "act2-01-slotting-quote",
+      "type": "newspaper-quote",
+      "publication": "FEDERAL TRADE COMMISSION",
+      "dateLabel": "INDUSTRY REPORT",
+      "headline": "Slotting Allowances Turn Shelves Into Paid Real Estate",
+      "quote": "Food manufacturers frequently pay upfront slotting fees and promotional allowances to secure retail shelf placement—costs that can reach tens of thousands of dollars per store or millions nationally.",
+      "highlightText": "upfront slotting fees and promotional allowances",
+      "narration": "Supermarkets do not pick products strictly by taste or quality. As the FTC documented, food brands pay steep slotting fees—effectively renting space just to appear inside your sightline.",
+      "durationSec": 11.1,
+      "accent": "red",
+      "source": "FTC Report on Slotting Allowances in the Retail Grocery Industry",
+      "sfx": "paper"
+    },
+    {
+      "id": "act2-02-eye-level-chart",
+      "type": "animated-chart",
+      "chartType": "bar",
+      "title": "Illustrative Relative Sales Index by Shelf Height",
+      "unitPrefix": "",
+      "unitSuffix": "x",
+      "callout": "Brands routinely pay a steep premium for the \"bull’s-eye\" zone (roughly 4 to 5 feet high).",
+      "data": [
+        {
+          "label": "Floor",
+          "value": 0.55
+        },
+        {
+          "label": "Kids Eye",
+          "value": 1.25,
+          "highlight": true
+        },
+        {
+          "label": "Reach",
+          "value": 0.9
+        },
+        {
+          "label": "Adult Eye",
+          "value": 1.65,
+          "highlight": true
+        },
+        {
+          "label": "Top Shelf",
+          "value": 0.6
+        }
+      ],
+      "narration": "Inside retail, height equals revenue. Adult eye level commands the highest sales velocity, sugary cartoon cereals sit neatly at children’s eye height, and cheaper staples drop to the ankles.",
+      "durationSec": 11,
+      "accent": "gold",
+      "source": "Illustrative shelf-height performance index informed by retail merchandising literature",
+      "sfx": "click"
+    },
+    {
+      "id": "act2-03-back-wall",
+      "type": "kinetic-stat",
+      "label": "Perimeter Anchors Exiled to Back Walls",
+      "value": 4,
+      "prefix": "",
+      "suffix": " Staples",
+      "decimals": 0,
+      "caption": "Milk, eggs, meat, and bread almost always sit at opposite corners—forcing a full store crossing.",
+      "comparisonPct": 80,
+      "comparisonLabel": "Average share of aisles shoppers pass hunting staples",
+      "narration": "Notice where milk, eggs, meat, and bread live: pushed cleanly against the farthest back walls. That guarantees even a five-minute errand marches past dozens of high-margin temptation aisles.",
+      "durationSec": 10.7,
+      "accent": "blue",
+      "source": "Retail store-layout & foot-traffic engineering benchmarks",
+      "sfx": "whoosh"
+    },
+    {
+      "id": "act2-04-endcap-split",
+      "type": "split-compare",
+      "title": "The Endcap Optical Illusion",
+      "leftTitle": "What Shoppers Assume",
+      "leftValue": "On Sale!",
+      "leftDetail": "Big stacked display implies special clearance bargain",
+      "rightTitle": "Actual Retail Truth",
+      "rightValue": "Full Price",
+      "rightDetail": "Brands often rent endcaps purely for massive visibility",
+      "narration": "Now look at the endcaps—those stacked displays framing every aisle corner. Shoppers reflexively assume they hold steep discounts, even when products are selling at full regular price.",
+      "durationSec": 10.6,
+      "accent": "red",
+      "source": "Food Marketing Institute / Retail Display Research",
+      "sfx": "click"
+    },
+    {
+      "id": "act2-05-endcap-lift",
+      "type": "kinetic-stat",
+      "label": "Typical Endcap Visibility Lift Range",
+      "value": 50,
+      "prefix": "+20–",
+      "suffix": "%",
+      "decimals": 0,
+      "caption": "Trade studies routinely cite 20% to 50%+ unit lift when products move onto front-facing endcaps.",
+      "comparisonPct": 35,
+      "comparisonLabel": "Midpoint benchmark sales lift vs. mid-aisle shelf",
+      "narration": "That illusion works wonders. Moving an ordinary jar of sauce or bag of chips onto a busy endcap routinely spikes weekly sales by twenty to fifty percent overnight.",
+      "durationSec": 10.7,
+      "accent": "gold",
+      "source": "Retail trade merchandising studies (illustrative midpoint)",
+      "sfx": "whoosh"
+    },
+    {
+      "id": "act2-06-loss-leader",
+      "type": "split-compare",
+      "title": "Loss Leaders vs. High-Margin Center Aisles",
+      "leftTitle": "Rotisserie Chicken / Milk",
+      "leftValue": "Loss Leader",
+      "leftDetail": "Priced aggressively (e.g., $4.99) to drag you inside",
+      "rightTitle": "Spices / Snacks / Soda",
+      "rightValue": "35–50%+",
+      "rightDetail": "Gross margin zone where stores quietly make money back",
+      "narration": "Stores gladly lose money on famous loss leaders like five-dollar rotisserie chickens. The goal is pulling your feet past forty-percent gross-margin spices, sauces, and boxed snacks beside it.",
+      "durationSec": 10.9,
+      "accent": "green",
+      "source": "Costco / Grocery Retail Margin Economics Benchmarks",
+      "sfx": "click"
+    },
+    {
+      "id": "act2-07-cross-merch",
+      "type": "newspaper-quote",
+      "publication": "MERCHANDISING PLAYBOOK",
+      "dateLabel": "CROSS-SELLING LOGIC",
+      "headline": "Pairing Everyday Needs Creates Effortless Basket Creep",
+      "quote": "Smart cross-merchandising places salsa clipped beside tortilla chips, whipped cream next to berries, and salad dressings directly above bagged lettuce—eliminating friction before the brain debates cost.",
+      "highlightText": "eliminating friction before the brain debates cost",
+      "narration": "You have also seen cross-merchandising everywhere: clip strips of salsa beside chips, expensive cheese next to crackers, and barbecue utensils hanging straight across the summer meat counter.",
+      "durationSec": 10.8,
+      "accent": "blue",
+      "source": "Retail merchandising & basket-building trade guidelines",
+      "sfx": "paper"
+    },
+    {
+      "id": "act2-08-private-label",
+      "type": "kinetic-stat",
+      "label": "U.S. Private-Label Grocery Sales Share (2024)",
+      "value": 20,
+      "prefix": "~",
+      "suffix": "%+",
+      "decimals": 0,
+      "caption": "Store brands captured record U.S. dollar share (~20%+) and often earn far higher retailer margin than national brands.",
+      "comparisonPct": 21,
+      "comparisonLabel": "Approximate share of U.S. retail grocery dollars (PLMA)",
+      "narration": "One weapon shifted power straight from national brands back to grocers: private labels. Store brands from Kirkland to Trader Joe’s skip slotting middlemen while generating richer profit margins.",
+      "durationSec": 11,
+      "accent": "green",
+      "source": "Private Label Manufacturers Association (PLMA) / Circana (2024)",
+      "sfx": "whoosh"
+    },
+    {
+      "id": "act2-09-packaging-halo",
+      "type": "split-compare",
+      "title": "Visual Cues That Manufacture \"Health\" & \"Craft\"",
+      "leftTitle": "Conventional Box",
+      "leftValue": "Glossy Red",
+      "leftDetail": "Signals bold flavor, discount energy, instant hunger",
+      "rightTitle": "\"Artisan\" Copycat",
+      "rightValue": "Matte Green",
+      "rightDetail": "Leaves, kraft paper & serif fonts imply wholesome purity",
+      "narration": "Packaging whispers silently too. Matte kraft paper, leaf silhouettes, and muted fonts trigger a health halo—even when the sugar and sodium labels inside match brightly colored rivals.",
+      "durationSec": 10.8,
+      "accent": "green",
+      "source": "Food packaging psychology & health-halo research",
+      "sfx": "click"
+    },
+    {
+      "id": "act2-10-shrinkflation-chart",
+      "type": "animated-chart",
+      "chartType": "line",
+      "title": "Illustrative Shrinkflation: Same Box Height, Lighter Net Weight",
+      "unitPrefix": "",
+      "unitSuffix": " oz",
+      "callout": "Shoppers catch price hikes quickly — but rarely notice losing 1–2 ounces inside identical packaging.",
+      "data": [
+        {
+          "label": "2016",
+          "value": 18
+        },
+        {
+          "label": "2018",
+          "value": 16.5
+        },
+        {
+          "label": "2020",
+          "value": 15.2
+        },
+        {
+          "label": "2022",
+          "value": 14
+        },
+        {
+          "label": "2024",
+          "value": 13.1,
+          "highlight": true
+        }
+      ],
+      "narration": "When inflation hits, brands often shrink contents instead of raising sticker prices. Trimming a cereal box or chip bag by two ounces slips quietly past busy eyes at checkout.",
+      "durationSec": 10.8,
+      "accent": "red",
+      "source": "Illustrative shrinkflation example (informed by U.S. BLS downsizing tracking)",
+      "sfx": "click"
+    },
+    {
+      "id": "act2-11-bls-shrink",
+      "type": "newspaper-quote",
+      "publication": "BUREAU OF LABOR STATISTICS",
+      "dateLabel": "CONSUMER PRICE INDEX",
+      "headline": "Downsizing Quietly Masks Real Per-Ounce Inflation",
+      "quote": "Federal economists specifically track product downsizing so the Consumer Price Index captures hidden price increases when manufacturers keep sticker prices flat while reducing container weights.",
+      "highlightText": "captures hidden price increases when manufacturers keep sticker prices flat",
+      "narration": "That phenomenon is so common the Bureau of Labor Statistics tracks it explicitly. Keeping the sticker flat while hollowing the bottom of a jar raises real per-ounce inflation.",
+      "durationSec": 11,
+      "accent": "red",
+      "source": "U.S. Bureau of Labor Statistics — Measuring Shrinkflation in CPI (2023)",
+      "sfx": "paper"
+    },
+    {
+      "id": "act2-12-decoy-phone",
+      "type": "phone-mockup",
+      "appName": "Shelf Comparison",
+      "badge": "DECOY EFFECT",
+      "headline": "Small $3.99 · Med $6.49 · Large $6.99",
+      "priceTag": "+$0.50 Jump",
+      "subline": "The awkwardly close medium size makes the largest tub feel like an unbeatable bargain",
+      "alertText": "Classic asymmetric dominance nudges buyers up one price tier",
+      "narration": "Then comes decoy pricing. Place a pricey medium tub just fifty cents below the large, and your brain suddenly celebrates grabbing the biggest container you never planned to eat.",
+      "durationSec": 10.7,
+      "accent": "gold",
+      "source": "Huber, Payne & Puto (1982) — Decoy Effect behavioral economics",
+      "sfx": "click"
+    },
+    {
+      "id": "act2-13-unit-price-trap",
+      "type": "split-compare",
+      "title": "When the \"Family Value Pack\" Costs More",
+      "leftTitle": "Standard Box (14 oz)",
+      "leftValue": "$0.36 / oz",
+      "leftDetail": "$4.99 sticker — often cheaper per ounce on unit tag",
+      "rightTitle": "Value Pack (24 oz)",
+      "rightValue": "$0.42 / oz",
+      "rightDetail": "$9.99 sticker — exploits assumption that bigger is cheaper",
+      "narration": "Even bigger boxes can backfire. Manufacturers count on shoppers trusting the phrase family value pack without squinting at the tiny gray price-per-ounce label printed along the shelf edge.",
+      "durationSec": 10.8,
+      "accent": "red",
+      "source": "Illustrative unit-pricing anomaly example",
+      "sfx": "click"
+    },
+    {
+      "id": "act2-14-no-small-brands",
+      "type": "kinetic-stat",
+      "label": "Est. Cost to Launch One National SKU (Slotting)",
+      "value": 1,
+      "prefix": "$",
+      "suffix": "M+",
+      "decimals": 0,
+      "caption": "Across major chains nationally, upfront slotting and promo commitments can top seven figures for a new brand.",
+      "comparisonPct": 85,
+      "comparisonLabel": "Advantage held by conglomerate food giants over startups",
+      "narration": "Slotting fees also shape what food exists. A small local baker cannot easily wire seven figures across national chains, tilting prime visibility toward the same sprawling food conglomerates.",
+      "durationSec": 10.8,
+      "accent": "gold",
+      "source": "FTC Slotting Report / CPG Industry Launch Cost Estimates",
+      "sfx": "sub-boom"
+    },
+    {
+      "id": "act2-15-freezer-aisle",
+      "type": "newspaper-quote",
+      "publication": "NEW ENGLAND FOOD ARCHIVE",
+      "dateLabel": "MARCH 1930",
+      "headline": "Clarence Birdseye Introduces Retail Flash-Frozen Groceries",
+      "quote": "When Clarence Birdseye stocked the first commercial retail display cases of flash-frozen peas and fish in Springfield, Massachusetts, supermarkets permanently unlocked year-round packaged center-store aisles.",
+      "highlightText": "permanently unlocked year-round packaged center-store aisles",
+      "narration": "Even seasonality bowed to design. When Clarence Birdseye debuted flash-frozen groceries in nineteen thirty, he created high-margin freezer corridors stocked with convenient dinners year-round.",
+      "durationSec": 10,
+      "accent": "blue",
+      "source": "Library of Congress / Clarence Birdseye Retail Debut (1930)",
+      "sfx": "paper"
+    },
+    {
+      "id": "act3-00-chapter",
+      "type": "chapter-card",
+      "chapterNumber": "ACT III",
+      "title": "Numbers That Hack Your Brain",
+      "subtitle": "Why $4.99 beats $5.00, how tap-to-pay numbs pain, and why hard discounters flipped the rules.",
+      "narration": "Act three: the pricing tricks that quietly rewire what feels like a deal.",
+      "durationSec": 4.9,
+      "accent": "blue",
+      "sfx": "whoosh"
+    },
+    {
+      "id": "act3-01-charm-pricing",
+      "type": "split-compare",
+      "title": "The Left-Digit Effect (Charm Pricing)",
+      "leftTitle": "Rounded Sticker",
+      "leftValue": "$5.00",
+      "leftDetail": "Instant mental bucket: \"five dollars\"",
+      "rightTitle": "Charm Sticker",
+      "rightValue": "$4.99",
+      "rightDetail": "Same penny less — brain anchors on the leading \"4\"",
+      "narration": "Why does nearly every price tag end in ninety-nine cents? Psychologists call it the left-digit effect: busy brains read left to right, mentally filing four ninety-nine under four.",
+      "durationSec": 10.8,
+      "accent": "blue",
+      "source": "Thomas & Morwitz (2005) — Journal of Consumer Research",
+      "sfx": "click"
+    },
+    {
+      "id": "act3-02-bundle-illusion",
+      "type": "newspaper-quote",
+      "publication": "BEHAVIORAL PRICING REVIEW",
+      "dateLabel": "MULTI-BUY FRAMING",
+      "headline": "‘10 for $10’ Tags Multiply Units Sold Without Extra Discounts",
+      "quote": "When grocers display multi-buy signage such as ten items for ten dollars—even if single units still scan at one dollar each—the suggested quantity acts as a subtle anchor.",
+      "highlightText": "the suggested quantity acts as a subtle anchor",
+      "narration": "Watch yellow signs screaming ten for ten dollars. Often one item costs a single dollar—yet the sign anchors shoppers upward so buying two feels strangely stingy.",
+      "durationSec": 10.9,
+      "accent": "gold",
+      "source": "Anchoring effects in grocery promotions / consumer pricing literature",
+      "sfx": "paper"
+    },
+    {
+      "id": "act3-03-anchoring-stat",
+      "type": "kinetic-stat",
+      "label": "Est. Share of Unplanned Purchases in Grocery Carts",
+      "value": 60,
+      "prefix": "40–",
+      "suffix": "%",
+      "decimals": 0,
+      "caption": "Shopper surveys consistently find roughly 40% to 60% of supermarket purchases were not on the original list.",
+      "comparisonPct": 50,
+      "comparisonLabel": "Approximate unplanned share driven by in-store cues",
+      "narration": "Across decades of consumer surveys, roughly half of items inside an average American cart were never written on a shopping list before walking through those sliding doors.",
+      "durationSec": 10.5,
+      "accent": "red",
+      "source": "POPAI / In-store shopper decision studies (industry range)",
+      "sfx": "whoosh"
+    },
+    {
+      "id": "act3-04-pain-of-paying",
+      "type": "animated-chart",
+      "chartType": "bar",
+      "title": "Illustrative Psychological \"Pain of Paying\" by Method",
+      "unitPrefix": "",
+      "unitSuffix": " / 10",
+      "callout": "Prelec & Loewenstein showed frictionless payment detaches spending from immediate loss.",
+      "data": [
+        {
+          "label": "Cash Bills",
+          "value": 8.5,
+          "highlight": true
+        },
+        {
+          "label": "Debit Card",
+          "value": 5.5
+        },
+        {
+          "label": "Credit Card",
+          "value": 3.8
+        },
+        {
+          "label": "Tap / Phone",
+          "value": 2.2,
+          "highlight": true
+        }
+      ],
+      "narration": "Then checkout removes the brakes. Economists call it the pain of paying: handing over crumpled cash stings immediately, while tapping a smartwatch makes two hundred dollars feel almost abstract.",
+      "durationSec": 10.9,
+      "accent": "red",
+      "source": "Drazen Prelec & George Loewenstein (1998) — Marketing Science (illustrative scale)",
+      "sfx": "click"
+    },
+    {
+      "id": "act3-05-bnpl-grocery",
+      "type": "phone-mockup",
+      "appName": "PayIn4 Checkout",
+      "badge": "ZERO FRICTION",
+      "headline": "Split Your $168 Grocery Bill",
+      "priceTag": "$42 Today",
+      "subline": "Four biweekly installments — turning weekly food into invisible micro-debt",
+      "alertText": "Payment smoothing hides rising food budgets behind smaller numbers",
+      "narration": "Buy-now-pay-later plans push that detachment even further. Splitting weekly groceries into four smaller payments makes an inflated receipt look tame—right until overlapping installments stack up next month.",
+      "durationSec": 10.9,
+      "accent": "red",
+      "source": "CFPB Buy Now, Pay Later Consumer Reports (2022–2024)",
+      "sfx": "click"
+    },
+    {
+      "id": "act3-06-jam-study",
+      "type": "newspaper-quote",
+      "publication": "COLUMBIA & STANFORD STUDY",
+      "dateLabel": "2000 EXPERIMENT",
+      "headline": "When Too Many Choices Freeze Human Decisions",
+      "quote": "In a famous gourmet market tasting booth, displaying twenty-four jam varieties attracted far more browsers, yet displaying only six varieties produced dramatically higher actual purchases.",
+      "highlightText": "displaying only six varieties produced dramatically higher actual purchases",
+      "narration": "At minute thirty, decision fatigue sets in. Remember the classic jam experiment: twenty-four flavors drew crowds, yet six flavors converted far more shoppers because overwhelmed minds quit comparing.",
+      "durationSec": 11.1,
+      "accent": "blue",
+      "source": "Iyengar & Lepper (2000) — Journal of Personality and Social Psychology",
+      "sfx": "paper"
+    },
+    {
+      "id": "act3-07-gauntlet-split",
+      "type": "split-compare",
+      "title": "Why Candy Sits at the Very End",
+      "leftTitle": "Minute 1 (Entrance)",
+      "leftValue": "Alert",
+      "leftDetail": "Fresh willpower; sticks to veggies & list items",
+      "rightTitle": "Minute 38 (Checkout)",
+      "rightValue": "Depleted",
+      "rightDetail": "After 200+ micro-choices, soda & candy grab easily",
+      "narration": "That explains the checkout gauntlet. After dozens of price comparisons and kids asking for snacks, exhausted willpower greets chilled sodas, magazines, and chocolate bars right beside the belt.",
+      "durationSec": 10.8,
+      "accent": "gold",
+      "source": "Decision fatigue & checkout impulse merchandising research",
+      "sfx": "click"
+    },
+    {
+      "id": "act3-08-aldis-world-map",
+      "type": "world-map",
+      "title": "Global Format Wars: Traditional vs. Hard Discounters",
+      "subtitle": "German chains Aldi and Lidl challenged legacy giants in the U.S., UK, France, and Australia",
+      "highlightCountries": [
+        "276",
+        "840",
+        "826",
+        "250",
+        "036",
+        "392"
+      ],
+      "marker": {
+        "lon": 7.01,
+        "lat": 51.45,
+        "label": "ESSEN · ALDI HQ"
+      },
+      "narration": "Not every grocer plays the same game. German hard discounters Aldi and Lidl invaded America, Britain, and Australia by stripping away traditional supermarket theatrics almost completely.",
+      "durationSec": 10.6,
+      "accent": "green",
+      "source": "Global grocery market share & hard-discounter expansion tracking",
+      "sfx": "whoosh"
+    },
+    {
+      "id": "act3-09-aldi-split",
+      "type": "split-compare",
+      "title": "Traditional Supermarket vs. Hard Discounter Model",
+      "leftTitle": "Legacy Supermarket",
+      "leftValue": "30,000+ SKUs",
+      "leftDetail": "Expensive decor, slotting fees, dozens of ketchup brands",
+      "rightTitle": "Aldi Format",
+      "rightValue": "~1,400 SKUs",
+      "rightDetail": "90% private label, quarter-locked carts, box displays",
+      "narration": "Instead of thirty thousand SKUs, Aldi stocks roughly fourteen hundred essentials—mostly private label, stacked right in shipping boxes, with quarter-locked carts cutting parking-lot labor dramatically.",
+      "durationSec": 10.8,
+      "accent": "green",
+      "source": "Aldi U.S. Corporate Overview / Retail Format Comparisons",
+      "sfx": "click"
+    },
+    {
+      "id": "act3-10-quarter-cart",
+      "type": "kinetic-stat",
+      "label": "Deposit That Solves Cart Corral Labor",
+      "value": 0.25,
+      "prefix": "$",
+      "suffix": "",
+      "decimals": 2,
+      "caption": "A refundable 25-cent deposit nudges shoppers to return carts themselves—cutting theft, damage, and wage costs.",
+      "comparisonPct": 95,
+      "comparisonLabel": "Behavioral compliance rate powered by tiny friction",
+      "narration": "Notice the genius of a twenty-five-cent deposit: virtually nobody loses a quarter, yet that tiny nudge eliminates cart-retrieval payroll, cuts parking-lot dents, and passes savings straight downward.",
+      "durationSec": 10.8,
+      "accent": "green",
+      "source": "Behavioral friction / Aldi cart-return model",
+      "sfx": "whoosh"
+    },
+    {
+      "id": "act3-11-scarcity-labels",
+      "type": "phone-mockup",
+      "appName": "Promo Sign Audit",
+      "badge": "URGENCY CUE",
+      "headline": "LIMIT 4 PER CUSTOMER",
+      "priceTag": "$3.49 Each",
+      "subline": "Purchase caps frame ordinary cans as scarce — lifting average quantity bought",
+      "alertText": "Field studies show limits can raise sales even without deeper discounts",
+      "narration": "Even artificial scarcity moves pallets. Putting a limit-four-per-customer sign beside ordinary soup cans subtly whispers that stock is vanishing—prompting shoppers to grab extra cans reflexively.",
+      "durationSec": 10.8,
+      "accent": "gold",
+      "source": "Anchoring & scarcity promotion literature (classic retail field findings)",
+      "sfx": "click"
+    },
+    {
+      "id": "act3-12-self-checkout",
+      "type": "animated-chart",
+      "chartType": "bar",
+      "title": "Illustrative Tradeoffs Inside Self-Checkout Lanes (%)",
+      "unitPrefix": "",
+      "unitSuffix": "%",
+      "callout": "Labor savings clash directly against higher shrink, scanning mistakes, and shopper frustration.",
+      "data": [
+        {
+          "label": "Labor Saved",
+          "value": 24
+        },
+        {
+          "label": "Faster Small",
+          "value": 62
+        },
+        {
+          "label": "Shrink Risk",
+          "value": 48,
+          "highlight": true
+        },
+        {
+          "label": "Re-Checking",
+          "value": 35,
+          "highlight": true
+        }
+      ],
+      "narration": "Self-checkout promised lower labor bills and zippy exits. Instead, retailers hit higher shrink and frustrated shoppers—turning receipt-checking cameras into the newest friction point beside the door.",
+      "durationSec": 10.8,
+      "accent": "blue",
+      "source": "Illustrative summary informed by NRF Retail Security Survey & retail pivots",
+      "sfx": "click"
+    },
+    {
+      "id": "act3-13-legacy-counter",
+      "type": "newspaper-quote",
+      "publication": "RETAIL STRATEGY REPORT",
+      "dateLabel": "2024–2025 SHIFT",
+      "headline": "Legacy Chains Fight Discounters With Data, Not Lower Prices",
+      "quote": "Rather than matching hard discounters item for item on stripped-down shelf prices, major supermarket chains increasingly rely on loyalty ecosystems and digital advertising profits.",
+      "highlightText": "loyalty ecosystems and digital advertising profits",
+      "narration": "Traditional chains realized they could not always beat minimalist discounters on bare food prices alone. So they pivoted toward a wildly more lucrative weapon: your household data.",
+      "durationSec": 10.6,
+      "accent": "red",
+      "source": "Grocery industry earnings commentary & retail media analysis",
+      "sfx": "paper"
+    },
+    {
+      "id": "act3-14-bridge-margin",
+      "type": "kinetic-stat",
+      "label": "Retail Media Profit Margin vs. Food",
+      "value": 70,
+      "prefix": "~",
+      "suffix": "%+",
+      "decimals": 0,
+      "caption": "Selling digital ads and sponsored search slots yields software-like margins—dwarfing ~1.6% grocery net profit.",
+      "comparisonPct": 3,
+      "comparisonLabel": "Traditional grocery net margin relative to ad margin",
+      "narration": "Selling cabbage nets pennies. Selling targeted digital ads to people buying cabbage can net margins topping seventy percent—transforming humble grocers into full-blown advertising empires.",
+      "durationSec": 10.7,
+      "accent": "gold",
+      "source": "GroupM / Public Retail Media Margin Disclosures (industry estimates)",
+      "sfx": "sub-boom"
+    },
+    {
+      "id": "act3-15-club-membership",
+      "type": "split-compare",
+      "title": "Another Escape Hatch: Warehouse Club Economics",
+      "leftTitle": "Traditional Grocer",
+      "leftValue": "No Fee",
+      "leftDetail": "Relies on shelf slotting, impulse displays & markup mix",
+      "rightTitle": "Costco Model",
+      "rightValue": "Membership",
+      "rightDetail": "Annual fees drive bulk of profit; markups capped ~14%",
+      "narration": "Warehouse clubs proved another model works. By charging upfront annual memberships, Costco caps typical item markups around fourteen percent—replacing hidden impulse games with transparent volume.",
+      "durationSec": 10,
+      "accent": "green",
+      "source": "Costco Wholesale Corp. Annual Reports (Form 10-K)",
+      "sfx": "click"
+    },
+    {
+      "id": "act4-00-chapter",
+      "type": "chapter-card",
+      "chapterNumber": "ACT IV",
+      "title": "The Algorithmic Aisle & Retail Media",
+      "subtitle": "How loyalty cards, e-ink tags, and ad networks turned supermarkets into tech giants.",
+      "narration": "Act four: how your grocery store quietly became a data company.",
+      "durationSec": 4.8,
+      "accent": "blue",
+      "sfx": "whoosh"
+    },
+    {
+      "id": "act4-01-loyalty-trade",
+      "type": "split-compare",
+      "title": "The Real Transaction Behind Loyalty Cards",
+      "leftTitle": "What You Get",
+      "leftValue": "$1 Off",
+      "leftDetail": "Digital coupons & slightly lower \"member\" sticker tags",
+      "rightTitle": "What You Trade",
+      "rightValue": "Full Graph",
+      "rightDetail": "Timestamped SKU history tied to name, card & zip code",
+      "narration": "When you type your phone number for member pricing, you are not unlocking generosity. You are linking every diaper, snack, and painkiller straight to your permanent household profile.",
+      "durationSec": 10.9,
+      "accent": "red",
+      "source": "Consumer Reports / Retail Loyalty Data-Sharing Reviews",
+      "sfx": "click"
+    },
+    {
+      "id": "act4-02-target-story",
+      "type": "newspaper-quote",
+      "publication": "NEW YORK TIMES MAGAZINE",
+      "dateLabel": "FEBRUARY 2012",
+      "headline": "Retail Algorithms Predicted Life Events Before Families Knew",
+      "quote": "By analyzing shifts toward unscented lotions, specific vitamins, and subtle basket changes, Target’s analytics team famously assigned shoppers a pregnancy-prediction score to trigger early coupons.",
+      "highlightText": "assigned shoppers a pregnancy-prediction score",
+      "narration": "Remember the famous twenty-twelve New York Times report? Target’s statisticians spotted subtle shifts toward unscented lotion and supplements—accurately guessing pregnancies before surprised parents even knew.",
+      "durationSec": 11.1,
+      "accent": "red",
+      "source": "Charles Duhigg — How Companies Learn Your Secrets (NYT Magazine, 2012)",
+      "sfx": "paper"
+    },
+    {
+      "id": "act4-03-rmn-chart",
+      "type": "animated-chart",
+      "chartType": "line",
+      "title": "Global Retail Media Ad Spend Surge (Billions USD)",
+      "unitPrefix": "$",
+      "unitSuffix": "B",
+      "callout": "Retail media is now one of the fastest-growing segments in global advertising.",
+      "data": [
+        {
+          "label": "2019",
+          "value": 52
+        },
+        {
+          "label": "2021",
+          "value": 88
+        },
+        {
+          "label": "2023",
+          "value": 125
+        },
+        {
+          "label": "2025 est",
+          "value": 165,
+          "highlight": true
+        },
+        {
+          "label": "2026 est",
+          "value": 185,
+          "highlight": true
+        }
+      ],
+      "narration": "Today that data machine is booming. Global retail media advertising climbed past one hundred twenty-five billion dollars—turning Walmart, Amazon, Kroger, and Instacart into media juggernauts.",
+      "durationSec": 10.9,
+      "accent": "gold",
+      "source": "GroupM This Year, Next Year Global Advertising Forecasts",
+      "sfx": "click"
+    },
+    {
+      "id": "act4-04-closed-loop",
+      "type": "kinetic-stat",
+      "label": "Why Brands Love Retail Media Data",
+      "value": 100,
+      "prefix": "",
+      "suffix": "% Link",
+      "decimals": 0,
+      "caption": "Closed-loop attribution connects a specific sponsored search tap straight to the scanned barcode receipt.",
+      "comparisonPct": 100,
+      "comparisonLabel": "Direct ad-impression to checkout-receipt visibility",
+      "narration": "Unlike a highway billboard, retail media closes the loop. A cereal maker knows with precision whether clicking one app banner actually scanned into your cart twenty minutes later.",
+      "durationSec": 10.6,
+      "accent": "blue",
+      "source": "IAB / Retail Media Closed-Loop Attribution Documentation",
+      "sfx": "whoosh"
+    },
+    {
+      "id": "act4-05-digital-slotting",
+      "type": "phone-mockup",
+      "appName": "Grocery Pickup App",
+      "badge": "SPONSORED #1",
+      "headline": "Search: \"Olive Oil\"",
+      "priceTag": "$12.99 Paid",
+      "subline": "Top 3 results are paid ad auctions — private-label value bottle sits on scroll 2",
+      "alertText": "Sponsored search slots are the digital heir to eye-level slotting fees",
+      "narration": "Ordering curbside? Search olive oil and watch the first screen. Those top sponsored slots are digital eye-level slotting fees—auctioned off to whoever bids the highest per click.",
+      "durationSec": 10.8,
+      "accent": "gold",
+      "source": "Illustrative grocery app sponsored-search interface",
+      "sfx": "click"
+    },
+    {
+      "id": "act4-06-esl-map",
+      "type": "world-map",
+      "title": "Electronic Shelf Label (ESL) Adoption Worldwide",
+      "subtitle": "Wireless e-ink tags spread widely across France, Norway, Germany, South Korea, Japan & the U.S.",
+      "highlightCountries": [
+        "250",
+        "578",
+        "276",
+        "410",
+        "392",
+        "840",
+        "826"
+      ],
+      "marker": {
+        "lon": 10.75,
+        "lat": 59.91,
+        "label": "EUROPE · EARLY ADOPTERS"
+      },
+      "narration": "Physical aisles are going wireless too. Millions of paper tags are giving way to e-ink electronic shelf labels across Europe, Asia, and major American grocery rollouts.",
+      "durationSec": 10.5,
+      "accent": "blue",
+      "source": "Industry ESL deployment reports (VusionGroup / Walmart / Carrefour)",
+      "sfx": "whoosh"
+    },
+    {
+      "id": "act4-07-dynamic-split",
+      "type": "split-compare",
+      "title": "Electronic Shelf Labels: Promise vs. Anxiety",
+      "leftTitle": "Legitimate Benefit",
+      "leftValue": "Less Waste",
+      "leftDetail": "Auto-discounts expiring bread & meat before landfilling",
+      "rightTitle": "Consumer Fear",
+      "rightValue": "Surge Pricing",
+      "rightDetail": "Instant price bumps during heatwaves, storms or rush hour",
+      "narration": "Electronic tags have an honest upside: automatically marking down expiring meat slashes food waste. Yet shoppers worry the exact same switch enables surge pricing during rush hour.",
+      "durationSec": 10.7,
+      "accent": "gold",
+      "source": "U.S. Congressional & EU Retail Digital Pricing Hearings (2024)",
+      "sfx": "click"
+    },
+    {
+      "id": "act4-08-ftc-surveillance",
+      "type": "newspaper-quote",
+      "publication": "FEDERAL TRADE COMMISSION",
+      "dateLabel": "2024–2025 INQUIRY",
+      "headline": "FTC Investigates Algorithm-Driven Surveillance Pricing",
+      "quote": "Regulators launched formal inquiries into how intermediaries combine location, browsing habits, and purchase histories to potentially show different shoppers wildly different prices for identical goods.",
+      "highlightText": "different shoppers wildly different prices for identical goods",
+      "narration": "Federal regulators are paying close attention. The FTC launched inquiries into surveillance pricing—investigating software capable of tailoring different prices to two shoppers standing in one aisle.",
+      "durationSec": 10.9,
+      "accent": "red",
+      "source": "FTC Section 6(b) Surveillance Pricing Study (2024–2025)",
+      "sfx": "paper"
+    },
+    {
+      "id": "act4-09-smart-carts",
+      "type": "kinetic-stat",
+      "label": "Avg. Online Impulse Reminder Lift (Checkouts)",
+      "value": 15,
+      "prefix": "+10–",
+      "suffix": "%",
+      "decimals": 0,
+      "caption": "Illustrative ecommerce benchmark: \"Did you forget?\" modals before final confirm consistently recapture extra items.",
+      "comparisonPct": 15,
+      "comparisonLabel": "Incremental items added via final screen prompts",
+      "narration": "Digital carts never even need candy racks. Just before hitting place order, clever pop-ups ask did you forget your usual snacks—capturing extra high-margin impulse clicks effortlessly.",
+      "durationSec": 10.6,
+      "accent": "blue",
+      "source": "Illustrative online grocery upsell benchmark",
+      "sfx": "whoosh"
+    },
+    {
+      "id": "act4-10-digital-coupon-gap",
+      "type": "phone-mockup",
+      "appName": "Two-Tier Pricing Alert",
+      "badge": "APP REQUIRED",
+      "headline": "Paper Tag: $6.99 · App: $3.99",
+      "priceTag": "$3 Penalty",
+      "subline": "Older or unbanked shoppers without smartphones often pay the steep non-digital sticker",
+      "alertText": "Consumer groups highlight digital-only coupon equity concerns",
+      "narration": "Digital-only coupons also quietly create two-tier pricing. Shoppers with fast smartphones and spare time clip deep discounts, while older or rushed neighbors pay full inflated shelf rates.",
+      "durationSec": 10.9,
+      "accent": "red",
+      "source": "Consumer Reports Digital Coupon Access Analysis (2023)",
+      "sfx": "click"
+    },
+    {
+      "id": "act4-11-data-revenue-split",
+      "type": "split-compare",
+      "title": "Two Engines Inside One Modern Grocer",
+      "leftTitle": "Engine 1: Food Sales",
+      "leftValue": "Traffic",
+      "leftDetail": "Brings millions through doors weekly at ~1–2% net",
+      "rightTitle": "Engine 2: Ad Tech",
+      "rightValue": "Margin",
+      "rightDetail": "Monetizes identity, screens & search intent at high profit",
+      "narration": "Think of the modern supermarket like a giant search engine stocked with bananas. Food provides unstoppable weekly foot traffic, while advertising networks harvest the truly explosive margins.",
+      "durationSec": 10.8,
+      "accent": "gold",
+      "source": "Retail media business-model synthesis",
+      "sfx": "sub-boom"
+    },
+    {
+      "id": "act4-12-eu-digital-rules",
+      "type": "newspaper-quote",
+      "publication": "EUROPEAN PRIVACY FRAMEWORK",
+      "dateLabel": "OMNIBUS DIRECTIVE",
+      "headline": "Lawmakers Require Disclosure of Personalized Pricing",
+      "quote": "Under European consumer rules, retailers must clearly notify shoppers whenever an advertised price has been dynamically personalized using automated processing of their behavioral data.",
+      "highlightText": "clearly notify shoppers whenever an advertised price has been dynamically personalized",
+      "narration": "Europe stepped ahead on transparency. Under updated consumer directives, retailers must explicitly disclose whenever an algorithm personalizes your price tag using behavioral tracking profiles.",
+      "durationSec": 10.8,
+      "accent": "green",
+      "source": "EU Consumer Rights / Omnibus Directive (2019/2161)",
+      "sfx": "paper"
+    },
+    {
+      "id": "act4-13-dash-cart-chart",
+      "type": "animated-chart",
+      "chartType": "bar",
+      "title": "Illustrative Revenue Mix Shift: Legacy vs. Connected Grocer",
+      "unitPrefix": "",
+      "unitSuffix": "% profit",
+      "callout": "High-margin media and data services can generate an outsized share of operating profit.",
+      "data": [
+        {
+          "label": "1995 Food",
+          "value": 94
+        },
+        {
+          "label": "1995 Fees",
+          "value": 6
+        },
+        {
+          "label": "2025 Food",
+          "value": 62,
+          "highlight": true
+        },
+        {
+          "label": "2025 Media+",
+          "value": 38,
+          "highlight": true
+        }
+      ],
+      "narration": "That transformation reshapes executive incentives permanently. The more minutes you browse, tap, and connect accounts, the richer the digital layer sitting atop your pantry becomes.",
+      "durationSec": 10.5,
+      "accent": "blue",
+      "source": "Illustrative operating-profit mix comparison",
+      "sfx": "click"
+    },
+    {
+      "id": "act4-14-online-share",
+      "type": "kinetic-stat",
+      "label": "U.S. Online Share of Total Grocery Spending",
+      "value": 12,
+      "prefix": "~",
+      "suffix": "%+",
+      "decimals": 0,
+      "caption": "Up sharply from roughly 3% pre-2020 — turning search algorithms into the new supermarket front door.",
+      "comparisonPct": 12,
+      "comparisonLabel": "Approximate share of U.S. grocery dollars placed digitally",
+      "narration": "Roughly one in every eight American grocery dollars now flows through a phone screen. Search algorithms, saved reorder carts, and personalized banners are replacing physical aisles.",
+      "durationSec": 9.8,
+      "accent": "blue",
+      "source": "Brick Meets Click / Mercatus U.S. eGrocery Sales Tracking",
+      "sfx": "whoosh"
+    },
+    {
+      "id": "act5-00-chapter",
+      "type": "chapter-card",
+      "chapterNumber": "ACT V",
+      "title": "Consolidation, Waste & Who Really Pays",
+      "subtitle": "Zooming out from individual psychology to the mega-chains shaping entire food systems.",
+      "narration": "Act five: how mega-chains reshaped farms, neighborhoods, and global food waste.",
+      "durationSec": 4.9,
+      "accent": "red",
+      "sfx": "whoosh"
+    },
+    {
+      "id": "act5-01-concentration-stat",
+      "type": "kinetic-stat",
+      "label": "U.S. Grocery Share Held by Top 4 Firms (Est.)",
+      "value": 34,
+      "prefix": "~",
+      "suffix": "%",
+      "decimals": 0,
+      "caption": "USDA ERS tracks steady consolidation: the top four U.S. food retailers roughly doubled share since 1990 (~17%).",
+      "comparisonPct": 34,
+      "comparisonLabel": "National grocery revenue concentrated among Walmart, Kroger, Costco & Albertsons",
+      "narration": "Step back from the shelf tags and look at who owns the buildings. Just four giant retailers now capture roughly one-third of all American grocery spending—nearly double nineteen ninety.",
+      "durationSec": 11.1,
+      "accent": "red",
+      "source": "USDA Economic Research Service (ERS) — Retail Food Concentration Data",
+      "sfx": "sub-boom"
+    },
+    {
+      "id": "act5-02-merger-quote",
+      "type": "newspaper-quote",
+      "publication": "U.S. FEDERAL COURT RULING",
+      "dateLabel": "DECEMBER 2024",
+      "headline": "Federal Judge Blocks $24.6B Kroger–Albertsons Mega-Merger",
+      "quote": "In December twenty twenty-four, a federal judge halted the proposed twenty-four point six billion dollar Kroger and Albertsons merger, agreeing regulators proved the tie-up risked higher grocery prices.",
+      "highlightText": "halted the proposed twenty-four point six billion dollar Kroger and Albertsons merger",
+      "narration": "That concentration triggered a landmark showdown. In December twenty twenty-four, a federal judge blocked the twenty-four-point-six-billion-dollar Kroger-Albertsons merger, citing threats to everyday household prices.",
+      "durationSec": 11.1,
+      "accent": "green",
+      "source": "FTC v. Kroger Co. & Albertsons Companies (Dec 2024 Ruling)",
+      "sfx": "paper"
+    },
+    {
+      "id": "act5-03-monopsony-split",
+      "type": "split-compare",
+      "title": "How Mega-Chains Squeeze Both Sides",
+      "leftTitle": "Small Farmers & Suppliers",
+      "leftValue": "Price Pressure",
+      "leftDetail": "Few buyers means tough terms, slotting & chargebacks",
+      "rightTitle": "Consumers in Towns",
+      "rightValue": "Fewer Options",
+      "rightDetail": "Local independents struggle to match wholesale scale",
+      "narration": "Economists call it buyer power. When a handful of national chains dictate shelf access, independent farmers accept razor-thin terms while smaller neighborhood markets get steadily pushed out.",
+      "durationSec": 10.9,
+      "accent": "red",
+      "source": "USDA / FTC Food Supply Chain Competition Analyses",
+      "sfx": "click"
+    },
+    {
+      "id": "act5-04-food-waste-stat",
+      "type": "kinetic-stat",
+      "label": "Estimated U.S. Food Supply That Goes Uneaten",
+      "value": 40,
+      "prefix": "30–",
+      "suffix": "%",
+      "decimals": 0,
+      "caption": "USDA estimates 30%–40% of America’s total food supply is wasted across farms, stores, restaurants, and homes.",
+      "comparisonPct": 35,
+      "comparisonLabel": "Midpoint share of food produced yet never consumed",
+      "narration": "Abundance hides a staggering cost. Between thirty and forty percent of the entire American food supply goes uneaten—partly because psychology demands overflowing displays that look impossibly full.",
+      "durationSec": 10.9,
+      "accent": "red",
+      "source": "USDA Economic Research Service / FDA Food Loss & Waste Estimates",
+      "sfx": "whoosh"
+    },
+    {
+      "id": "act5-05-abundance-chart",
+      "type": "animated-chart",
+      "chartType": "bar",
+      "title": "Illustrative Share of Cosmetic Rejections vs. Edible Produce",
+      "unitPrefix": "",
+      "unitSuffix": "%",
+      "callout": "Shoppers instinctively avoid lone or quirky vegetables — so stores overstock and cull heavily.",
+      "data": [
+        {
+          "label": "Retail Perfect",
+          "value": 68,
+          "highlight": true
+        },
+        {
+          "label": "Shape / Size",
+          "value": 18
+        },
+        {
+          "label": "Blemish Cut",
+          "value": 9
+        },
+        {
+          "label": "End-of-Day",
+          "value": 5
+        }
+      ],
+      "narration": "Half-empty fruit bins signal stale leftovers, triggering shoppers to keep walking. So stores over-order glossy perfection daily, culling bruised apples and crooked carrots that taste completely identical.",
+      "durationSec": 10.8,
+      "accent": "gold",
+      "source": "Illustrative cosmetic produce cull summary informed by ReFED & FAO reports",
+      "sfx": "click"
+    },
+    {
+      "id": "act5-06-food-deserts-map",
+      "type": "world-map",
+      "title": "The Paradox of Global Food Access & Inequality",
+      "subtitle": "Full-service grocers cluster in wealthy zip codes while underserved regions face higher per-ounce costs",
+      "highlightCountries": [
+        "840",
+        "826",
+        "076",
+        "356",
+        "484",
+        "124"
+      ],
+      "marker": {
+        "lon": -95.71,
+        "lat": 37.09,
+        "label": "FOOD ACCESS DIVIDE"
+      },
+      "narration": "Ironically, the same forces feeding sprawling megastores leave gaps behind. When a regional grocer shuts down, rural towns and low-income neighborhoods turn into fragile food deserts.",
+      "durationSec": 10.7,
+      "accent": "red",
+      "source": "USDA Food Access Research Atlas / Global Food Security Overview",
+      "sfx": "whoosh"
+    },
+    {
+      "id": "act5-07-dollar-stores",
+      "type": "split-compare",
+      "title": "The Dollar-Store Tradeoff in Underserved Towns",
+      "leftTitle": "Small Ticket Price",
+      "leftValue": "$1.25–$5",
+      "leftDetail": "Accessible cash outlay inside compact mini-packs",
+      "rightTitle": "Hidden Unit Cost",
+      "rightValue": "Higher / oz",
+      "rightDetail": "Often fewer fresh greens & pricier per-ounce staples",
+      "narration": "Dollar stores often rush into those abandoned corners. Small packages look affordable on a tight payday, yet frequently charge more per ounce with far fewer fresh vegetables.",
+      "durationSec": 10.6,
+      "accent": "gold",
+      "source": "Institute for Local Self-Reliance (ILSR) Dollar Store Analyses",
+      "sfx": "click"
+    },
+    {
+      "id": "act5-08-eu-utp-quote",
+      "type": "newspaper-quote",
+      "publication": "EUROPEAN COMMISSION",
+      "dateLabel": "UTP DIRECTIVE (2019)",
+      "headline": "Europe Bans Unfair Late Payments & Retaliation on Farms",
+      "quote": "The EU Unfair Trading Practices Directive prohibits large buyers from canceling perishable food orders last minute, delaying payments unfairly, or forcing unilateral contract changes on smaller suppliers.",
+      "highlightText": "prohibits large buyers from canceling perishable food orders last minute",
+      "narration": "Lawmakers abroad moved to rebalance farm leverage. Europe banned late payments on perishables and outlawed sudden order cancellations that once left small growers absorbing ruined harvests alone.",
+      "durationSec": 11,
+      "accent": "green",
+      "source": "EU Directive 2019/633 on Unfair Trading Practices in Agri-Food",
+      "sfx": "paper"
+    },
+    {
+      "id": "act5-09-efficiency-nuance",
+      "type": "kinetic-stat",
+      "label": "U.S. Share of Disposable Income Spent on Food (1960 vs. 2000s)",
+      "value": 11,
+      "prefix": "~",
+      "suffix": "%",
+      "decimals": 0,
+      "caption": "Historically down sharply from ~17%+ in 1960 — reflecting real cold-chain, logistics, and scale gains.",
+      "comparisonPct": 11,
+      "comparisonLabel": "Approximate food share of U.S. disposable income (USDA ERS)",
+      "narration": "Still, credit belongs where credit is due. Modern supermarket logistics, refrigeration, and scale cut spoilage and drove food’s share of household income down dramatically across decades.",
+      "durationSec": 10.9,
+      "accent": "blue",
+      "source": "USDA ERS Food Expenditure Series (historical U.S. shares)",
+      "sfx": "whoosh"
+    },
+    {
+      "id": "act5-10-two-truths",
+      "type": "split-compare",
+      "title": "Holding Both Truths on One Ledger",
+      "leftTitle": "Logistics Miracle",
+      "leftValue": "Year-Round",
+      "leftDetail": "Fresh fruit in winter, food safety & efficient cold chains",
+      "rightTitle": "Behavioral Tollbooth",
+      "rightValue": "Impulse Tax",
+      "rightDetail": "Engineering unplanned buys to subsidize razor-thin food",
+      "narration": "The supermarket is neither pure villain nor charity. It is a stunning logistics miracle strapped to a finely tuned behavioral tollbooth—rewarding every extra minute spent drifting.",
+      "durationSec": 10.5,
+      "accent": "gold",
+      "source": "Economic synthesis — The Hidden Ledger",
+      "sfx": "click"
+    },
+    {
+      "id": "act5-11-unit-law-phone",
+      "type": "phone-mockup",
+      "appName": "Smart Shopper Law",
+      "badge": "UNIT MANDATE",
+      "headline": "Always Check Price Per Ounce",
+      "priceTag": "$0.29 / oz",
+      "subline": "Comparing weight strips away charm pricing, shrinkflation, and oversized fake-value boxes",
+      "alertText": "Standardized unit-price labeling is required across many U.S. states & the EU",
+      "narration": "One defense cuts cleanly through half the aisle tricks in seconds: ignore big yellow banners and compare standardized price-per-ounce tags printed quietly along the bottom rail.",
+      "durationSec": 10.6,
+      "accent": "green",
+      "source": "EU Price Indication Directive / U.S. State Unit-Pricing Rules",
+      "sfx": "click"
+    },
+    {
+      "id": "act5-12-eye-level-hack",
+      "type": "animated-chart",
+      "chartType": "bar",
+      "title": "Illustrative Price Gap: Eye-Level Brand vs. Bottom-Shelf Rival",
+      "unitPrefix": "$",
+      "unitSuffix": "",
+      "callout": "Looking up or down 18 inches regularly unlocks 20%–35% identical-quality savings.",
+      "data": [
+        {
+          "label": "Eye Level",
+          "value": 5.49,
+          "highlight": true
+        },
+        {
+          "label": "Top Shelf",
+          "value": 4.99
+        },
+        {
+          "label": "Bottom Tier",
+          "value": 3.79,
+          "highlight": true
+        }
+      ],
+      "narration": "Another effortless move is simply bending your knees. Looking eighteen inches below adult eye level routinely uncovers comparable store-brand staples priced twenty to thirty-five percent lower.",
+      "durationSec": 10.7,
+      "accent": "green",
+      "source": "Illustrative shelf-height price comparison",
+      "sfx": "click"
+    },
+    {
+      "id": "act5-13-hunger-quote",
+      "type": "newspaper-quote",
+      "publication": "CORNELL & BEHAVIORAL LABS",
+      "dateLabel": "HUNGER & SHOPPING",
+      "headline": "Shopping Hungry Shifts Baskets Toward High-Calorie Impulse Buys",
+      "quote": "Controlled studies consistently demonstrate that even short-term hunger steers grocery shoppers disproportionately toward higher-calorie snacks and impulsive comfort foods rather than planned staples.",
+      "highlightText": "higher-calorie snacks and impulsive comfort foods",
+      "narration": "And never underestimate biology. Walking past warm bakery vents on an empty stomach measurably hijacks willpower, pushing carts straight toward calorie-dense treats you never wanted.",
+      "durationSec": 10.7,
+      "accent": "blue",
+      "source": "Behavioral nutrition studies on hunger-driven grocery selection (e.g., Tal & Wansink 2013)",
+      "sfx": "paper"
+    },
+    {
+      "id": "act5-14-farm-share",
+      "type": "kinetic-stat",
+      "label": "Farm Share of Every U.S. Grocery Dollar",
+      "value": 15,
+      "prefix": "~",
+      "suffix": "¢",
+      "decimals": 0,
+      "caption": "USDA ERS tracks roughly 14–16 cents going to farm production; the rest pays processing, transport, packaging, and retail.",
+      "comparisonPct": 15,
+      "comparisonLabel": "Cents reaching the farmer out of every $1 spent on food",
+      "narration": "And remember the farm share. Out of every dollar you spend on food, roughly fifteen cents reaches agricultural production—while eighty-five pays processing, packaging, and marketing.",
+      "durationSec": 10.1,
+      "accent": "gold",
+      "source": "USDA Economic Research Service (ERS) — Food Dollar Series",
+      "sfx": "whoosh"
+    },
+    {
+      "id": "epi-01-savings-chart",
+      "type": "animated-chart",
+      "chartType": "bar",
+      "title": "Illustrative Annual Household Savings From Counter-Habits",
+      "unitPrefix": "$",
+      "unitSuffix": "/yr",
+      "callout": "Trimming just $20–$30 of unplanned cues per weekly trip compounds quickly.",
+      "data": [
+        {
+          "label": "Strict List",
+          "value": 520
+        },
+        {
+          "label": "Unit Prices",
+          "value": 360
+        },
+        {
+          "label": "Store Brands",
+          "value": 480,
+          "highlight": true
+        },
+        {
+          "label": "Total Saved",
+          "value": 1360,
+          "highlight": true
+        }
+      ],
+      "narration": "Trimming just twenty-five dollars of invisible psychology from each weekly run quietly returns over thirteen hundred dollars every single year—without eating less food or worse meals.",
+      "durationSec": 10.7,
+      "accent": "green",
+      "source": "Illustrative annual household grocery savings model",
+      "sfx": "click"
+    },
+    {
+      "id": "epi-02-protocol-phone",
+      "type": "phone-mockup",
+      "appName": "Anti-Trap Protocol",
+      "badge": "5 RULES",
+      "headline": "Beat the Supermarket Layout",
+      "priceTag": "Save 15–20%",
+      "subline": "1. Eat first  2. Written list  3. Use hand basket  4. Shop low/high shelves  5. Check unit price",
+      "alertText": "Every store rule collapses the moment you shop intentionally",
+      "narration": "Keep five habits handy next Sunday: eat first, carry a strict list, shrink your basket, inspect top and bottom shelves, and judge everything by unit price.",
+      "durationSec": 10.7,
+      "accent": "gold",
+      "source": "The Hidden Ledger consumer shopping checklist",
+      "sfx": "click"
+    },
+    {
+      "id": "epi-03-thesis-quote",
+      "type": "newspaper-quote",
+      "publication": "THE HIDDEN LEDGER",
+      "dateLabel": "EPISODE 07 THESIS",
+      "headline": "The Best Discount Never Touches the Barcode Scanner",
+      "quote": "Remember this the next time an endcap promises fifty percent off: the cheapest item in the entire supermarket is always the one you never put in your cart.",
+      "highlightText": "the one you never put in your cart",
+      "narration": "Remember that rule whenever bright yellow tags scream bargain: the cheapest item inside any supermarket is never on the bottom shelf—it is what you leave behind.",
+      "durationSec": 10.6,
+      "accent": "gold",
+      "source": "Original thesis statement — The Hidden Ledger",
+      "sfx": "paper"
+    },
+    {
+      "id": "epi-04-final-split",
+      "type": "split-compare",
+      "title": "Two Ways to Walk the Same Aisle",
+      "leftTitle": "Autopilot Shopper",
+      "leftValue": "Designed",
+      "leftDetail": "Follows scents, endcaps, eye-level ads & digital nudges",
+      "rightTitle": "Deliberate Shopper",
+      "rightValue": "In Charge",
+      "rightDetail": "Uses the store for logistics while ignoring the theater",
+      "narration": "The aisles are not going to change tomorrow. Once you recognize the blueprints underneath your wheels, though, you stop walking their script—and start writing your own.",
+      "durationSec": 10.5,
+      "accent": "green",
+      "source": "The Hidden Ledger behavioral summary",
+      "sfx": "click"
+    },
+    {
+      "id": "epi-05-outro-bridge",
+      "type": "hook-title",
+      "kicker": "NEXT ON THE HIDDEN LEDGER · EPISODE 08",
+      "headline": "Why Airlines Became Banks That Fly Planes",
+      "subheadline": "Subscribe to uncover how frequent-flyer miles quietly out-earned actual plane tickets.",
+      "narration": "Supermarkets disguised ad tech as groceries. Next, meet an even stranger disguise: airlines whose frequent-flyer loyalty programs grew more valuable than their jets. Watch Episode eight.",
+      "durationSec": 10.8,
+      "accent": "blue",
+      "sfx": "sub-boom"
+    }
+  ]
+}

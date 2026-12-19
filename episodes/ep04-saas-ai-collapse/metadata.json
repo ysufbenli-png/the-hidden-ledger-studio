@@ -1,0 +1,23 @@
+{
+  "episode": "ep04-saas-ai-collapse",
+  "primaryTitle": "The Quiet Collapse of $100/Month Software",
+  "abTitleVariants": [
+    "How AI Agents Broke the SaaS Money Printer",
+    "The End of Per-Seat Software Subscriptions"
+  ],
+  "description": "For twenty years, Silicon Valley built eighty-percent-margin empires charging corporate America one monthly login at a time. Now AI agents, rising compute costs, and ruthless renewal audits are breaking that formula in real time.\n\nIn this full-length Episode 04 documentary from The Hidden Ledger, we trace the 25-year arc of enterprise SaaS—from Salesforce’s 1999 \"No Software\" rebellion and Wall Street’s obsession with Net Dollar Retention, to Klarna’s headline-grabbing AI pivot (and its candid 2025 course correction), Nvidia’s hardware margin squeeze, Salesforce Agentforce’s pricing whiplash, the FTC’s suit against Adobe, and which platforms actually survive the shift from paying per seat to paying for outcomes.\n\nChapters:\n00:00 Cold Open: The $4,830 Employee Tax\n01:04 Act I: The Cathedral of Seat Rent\n03:36 Act II: When Renewal Fatigue Met the Agent\n06:21 Act III: The Gross Margin Trap\n09:05 Act IV: The Repricing Civil War\n11:48 Act V: Systems of Record vs. Ghost Seats\n14:10 Epilogue: Scarcity Was Always Negotiable\n\nSources:\n- Zylo SaaS Management Index (2025 Benchmarks)\n- Klarna Public Statements, Bloomberg & CFO Dive Reporting (2024–2025)\n- Salesforce Agentforce Public Pricing Announcements (2024–2025)\n- Microsoft 365 Copilot & Intercom Fin Public Pricing Disclosures\n- FTC Complaint Against Adobe Inc. (June 2024)\n- Nvidia FY2025 Public SEC Financial Disclosures\n- Vertice, SaaStr & Public Enterprise Cloud Index Benchmarks\n\n#saas #ai #software #economics #business #startups #technology #documentary #thehiddenledger",
+  "tags": [
+    "saas collapse",
+    "per seat pricing",
+    "ai agents",
+    "enterprise software",
+    "salesforce agentforce",
+    "klarna ai",
+    "subscription fatigue",
+    "tech economics",
+    "business documentary",
+    "the hidden ledger"
+  ],
+  "thumbnailHeadline": "SEAT TAX DEAD",
+  "thumbnailVisual": "Deep #0B0F19 background showing a giant crisp white office chair/login badge stamped with a diagonal bright red #EF4444 price slash over '$100/MO', illuminated by a subtle gold #F59E0B rim glow. Zero clutter, bold 3-word contrast, clear bottom-right timestamp area."
+}

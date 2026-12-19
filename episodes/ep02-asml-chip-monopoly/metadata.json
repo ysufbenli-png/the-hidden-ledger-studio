@@ -1,0 +1,23 @@
+{
+  "episode": "ep02-asml-chip-monopoly",
+  "primaryTitle": "How One Tiny Dutch Company Controls the Entire Microchip Industry",
+  "abTitleVariants": [
+    "The $380M Machine That Runs the Entire Global Economy",
+    "Why Nobody on Earth Can Copy This Dutch Company"
+  ],
+  "description": "Every cutting-edge smartphone, fighter jet, and AI data center relies on a single machine built in Veldhoven, a quiet town in the Netherlands.\n\nIn this feature-length Episode 02 of The Hidden Ledger, we break down ASML's 100% monopoly on Extreme Ultraviolet (EUV) lithography — from its 1984 origins in a leaky Dutch shed and the 2003 water-immersion gamble that dethroned Nikon, to vaporizing 50,000 molten tin droplets per second, the 2012 customer co-investment masterstroke, silicon geopolitics, and the $380M+ High-NA EUV era.\n\nChapters:\n00:00 The One Company Behind Every Modern Chip\n01:12 ACT I: From Leaky Shed to Lucky Underdog\n03:43 ACT II: The Machine Inside the Machine\n06:24 ACT III: The Impossible Moat\n09:07 ACT IV: Silicon Geopolitics\n11:49 ACT V: High-NA EUV and the Next Monopoly\n14:43 Every Empire Has a Bottleneck.\n\nSources:\n- ASML Full-Year Financial Releases & Annual Reports (2019–2025)\n- ASML 2012 Customer Co-Investment Program & SEC Filings\n- ASML / Cymer Acquisition Announcement (October 2012)\n- ASML / Carl Zeiss SMT Strategic Agreement (2016) & Optics Fact Sheets\n- ASML EUV Light Source & TWINSCAN Technical Specifications\n- JPMorgan Lithography Market Share Estimates\n- Government of the Netherlands & US BIS Export Control Notices\n- CSIS, SIA & BCG Semiconductor Supply Chain Reports\n- IEEE / SPIE Immersion Lithography Historical Archives\n\n#semiconductors #asml #microchips #economics #geopolitics #technology #documentary #thehiddenledger",
+  "tags": [
+    "asml monopoly",
+    "microchip industry",
+    "euv lithography",
+    "high na euv",
+    "semiconductor supply chain",
+    "tsmc chips",
+    "tech geopolitics",
+    "business documentary",
+    "ai hardware",
+    "the hidden ledger"
+  ],
+  "thumbnailHeadline": "100% MONOPOLY",
+  "thumbnailVisual": "Deep navy #0B0F19 backdrop with a glowing gold #F59E0B silhouette of a single silicon wafer and EUV laser beam converging on a tiny highlighted map outline of the Netherlands. Crisp high-contrast typography in upper-left, bottom-right clear for timestamp."
+}

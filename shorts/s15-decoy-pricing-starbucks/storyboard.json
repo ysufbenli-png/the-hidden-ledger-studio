@@ -1,0 +1,130 @@
+{
+  "id": "s15-decoy-pricing-starbucks",
+  "title": "Why the Medium Size Exists Only to Trick You",
+  "format": "short",
+  "fps": 30,
+  "voice": "am_michael",
+  "showCaptions": true,
+  "seriesLabel": "THE HIDDEN LEDGER",
+  "scenes": [
+    {
+      "id": "hook",
+      "type": "hook-title",
+      "kicker": "DECOY EFFECT",
+      "headline": "Why the Medium Size Exists",
+      "subheadline": "Nobody expects you to pick the middle.",
+      "narration": "That medium cup on the menu isn't there because you want it. It's there to make the large feel like a steal.",
+      "durationSec": 4.7,
+      "accent": "gold",
+      "sfx": "sub-boom"
+    },
+    {
+      "id": "split-coffee",
+      "type": "split-compare",
+      "title": "Classic Coffee Menu Trap",
+      "leftTitle": "Medium (16 oz)",
+      "leftValue": "$5.25",
+      "leftDetail": "The decoy price anchor",
+      "rightTitle": "Large (20 oz)",
+      "rightValue": "$5.75",
+      "rightDetail": "25% more for 50 cents",
+      "narration": "Look at a cafe board: small is four fifty, medium five twenty-five, and large just fifty cents more. Suddenly large wins.",
+      "durationSec": 5.3,
+      "accent": "gold",
+      "source": "Illustrative",
+      "sfx": "whoosh"
+    },
+    {
+      "id": "phone-order",
+      "type": "phone-mockup",
+      "appName": "COFFEE ORDER",
+      "badge": "RECOMMENDED",
+      "headline": "Upgrade to Large?",
+      "priceTag": "+$0.50",
+      "subline": "Selected: Grande (16 oz) — Venti (20 oz) is only $0.50 more.",
+      "alertText": "Relative value overrides absolute price.",
+      "narration": "Mobile apps automate this nudge right before checkout. Your brain stops asking if you need twenty ounces and only counts fifty cents.",
+      "durationSec": 5.2,
+      "accent": "red",
+      "source": "Illustrative",
+      "sfx": "click"
+    },
+    {
+      "id": "quote-ariely",
+      "type": "newspaper-quote",
+      "publication": "PREDICTABLY IRRATIONAL",
+      "dateLabel": "MIT EXPERIMENT",
+      "headline": "The Asymmetric Dominance Effect",
+      "quote": "When a useless decoy subscription was added at the same price as the bundle, buyers picking the expensive bundle jumped from 32 percent to 84 percent.",
+      "highlightText": "jumped from 32 percent to 84 percent",
+      "narration": "Economist Dan Ariely proved it with The Economist. Adding a useless decoy pushed buyers picking the pricier bundle from thirty-two to eighty-four percent.",
+      "durationSec": 5.4,
+      "accent": "gold",
+      "source": "Dan Ariely, Predictably Irrational (2008)",
+      "sfx": "paper"
+    },
+    {
+      "id": "chart-economist",
+      "type": "animated-chart",
+      "chartType": "bar",
+      "title": "Buyers Picking the $125 Bundle",
+      "unitPrefix": "",
+      "unitSuffix": "%",
+      "callout": "+52 Points",
+      "data": [
+        { "label": "No Decoy", "value": 32, "highlight": false },
+        { "label": "With Decoy", "value": 84, "highlight": true }
+      ],
+      "narration": "Same product. Same price. Just one extra option nearly tripled high-ticket sales overnight.",
+      "durationSec": 4.6,
+      "accent": "green",
+      "source": "Dan Ariely, MIT Economist Experiment",
+      "sfx": "whoosh"
+    },
+    {
+      "id": "stat-lift",
+      "type": "kinetic-stat",
+      "label": "Extra Margin Per Upsell",
+      "value": 50,
+      "prefix": "",
+      "suffix": "¢",
+      "decimals": 0,
+      "caption": "Pennies of extra liquid convert into high-margin revenue at massive scale.",
+      "comparisonPct": 84,
+      "comparisonLabel": "High-tier pick rate in decoy test",
+      "narration": "Extra water and ice cost almost nothing. Multiply fifty cents across millions of daily orders and the decoy prints pure margin.",
+      "durationSec": 5.1,
+      "accent": "gold",
+      "source": "Illustrative margin concept / Ariely (2008)",
+      "sfx": "whoosh"
+    },
+    {
+      "id": "map-retail",
+      "type": "world-map",
+      "title": "Every Menu on Earth",
+      "subtitle": "Used by cafes, cinemas, SaaS tiers, and telecoms",
+      "highlightCountries": ["840", "826", "392", "124", "250"],
+      "marker": {
+        "lon": -122.33,
+        "lat": 47.61,
+        "label": "SEATTLE, WA"
+      },
+      "narration": "From coffee chains in Seattle to movie popcorn in Tokyo and software pricing tables everywhere, the middle tier sets the trap.",
+      "durationSec": 5.0,
+      "accent": "blue",
+      "source": "Global Retail Pricing Practices",
+      "sfx": "whoosh"
+    },
+    {
+      "id": "closing",
+      "type": "hook-title",
+      "kicker": "THE HIDDEN LEDGER",
+      "headline": "The Middle Tier Is Bait.",
+      "subheadline": "Follow The Hidden Ledger for hidden economics daily.",
+      "narration": "Before grabbing the best deal, hide the middle option. Follow The Hidden Ledger for hidden economics daily.",
+      "durationSec": 4.7,
+      "accent": "gold",
+      "sfx": "sub-boom"
+    }
+  ]
+}

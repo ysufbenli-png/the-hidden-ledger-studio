@@ -1,0 +1,1592 @@
+{
+  "id": "ep02-longform",
+  "title": "How One Tiny Dutch Company Controls the Entire Microchip Industry",
+  "format": "longform",
+  "fps": 30,
+  "voice": "am_michael",
+  "showCaptions": true,
+  "seriesLabel": "THE HIDDEN LEDGER",
+  "scenes": [
+    {
+      "id": "cold-open-title",
+      "type": "hook-title",
+      "kicker": "DOCUMENTARY · EPISODE 02",
+      "headline": "The One Company Behind Every Modern Chip",
+      "subheadline": "How a quiet Dutch town became the ultimate chokepoint of global civilization.",
+      "narration": "Every cutting-edge smartphone, fighter jet, and artificial intelligence data center relies on one single machine assembled inside a quiet Dutch town called Veldhoven.",
+      "durationSec": 10.2,
+      "accent": "blue",
+      "sfx": "sub-boom"
+    },
+    {
+      "id": "cold-open-stat",
+      "type": "kinetic-stat",
+      "label": "Global Share of EUV Lithography",
+      "value": 100,
+      "prefix": "",
+      "suffix": "%",
+      "decimals": 0,
+      "caption": "Not a single rival company manufactures commercial Extreme Ultraviolet chip scanners.",
+      "comparisonPct": 100,
+      "comparisonLabel": "Absolute monopoly held by ASML",
+      "narration": "Not fifty percent. Not ninety percent. Literally one hundred percent of the world’s commercial extreme ultraviolet chipmaking machines come from one company: ASML.",
+      "durationSec": 10.1,
+      "accent": "gold",
+      "source": "ASML Annual Report / Semiconductor Industry Analysts",
+      "sfx": "whoosh"
+    },
+    {
+      "id": "cold-open-split",
+      "type": "split-compare",
+      "title": "The Cost of Printing Atoms",
+      "leftTitle": "Standard EUV",
+      "leftValue": "$180M+",
+      "leftDetail": "NXE-series scanner for 5nm to 2nm nodes",
+      "rightTitle": "High-NA EUV",
+      "rightValue": "$380M+",
+      "rightDetail": "Next-gen EXE scanner heavier than a jet",
+      "narration": "Its newest flagship scanner costs roughly three hundred eighty million dollars—more than a brand-new widebody commercial airliner, before installation even begins inside a factory.",
+      "durationSec": 10.4,
+      "accent": "blue",
+      "source": "Industry Lithography Pricing Estimates (Illustrative Midpoints)",
+      "sfx": "click"
+    },
+    {
+      "id": "cold-open-map",
+      "type": "world-map",
+      "title": "A Chokepoint Hiding in Plain Sight",
+      "subtitle": "Population ~47,000 — yet every trillion-dollar tech giant queues here",
+      "highlightCountries": [
+        "528"
+      ],
+      "marker": {
+        "lon": 5.4,
+        "lat": 51.42,
+        "label": "VELDHOVEN, NL"
+      },
+      "narration": "Veldhoven has fewer than fifty thousand residents. Yet Apple, Nvidia, Microsoft, and Samsung all depend on what rolls off its spotless cleanroom floors.",
+      "durationSec": 9.9,
+      "accent": "gold",
+      "source": "Statistics Netherlands / ASML Corporate Headquarters Profile",
+      "sfx": "whoosh"
+    },
+    {
+      "id": "cold-open-phone",
+      "type": "phone-mockup",
+      "appName": "GLOBAL TECH STACK",
+      "badge": "SINGLE POINT OF FAILURE",
+      "headline": "Every AI Prompt Hits One Queue",
+      "priceTag": "€32.7B Rev",
+      "subline": "Trillions in market cap rest on fewer than sixty new EUV scanners built each year.",
+      "alertText": "If Veldhoven stops shipping, Moore’s Law stops moving tomorrow.",
+      "narration": "When you ask an AI model a question or unlock your phone, you are touching silicon carved by machines almost nobody on earth can copy.",
+      "durationSec": 10.3,
+      "accent": "red",
+      "source": "ASML Full-Year Financial Release (2025)",
+      "sfx": "click"
+    },
+    {
+      "id": "cold-open-quote",
+      "type": "newspaper-quote",
+      "publication": "SEMICONDUCTOR BRIEFING",
+      "dateLabel": "INDUSTRIAL CHOKEPOINT",
+      "headline": "The Hardest Monopoly Ever Built",
+      "quote": "ASML does not win because of clever marketing or software lock-in; it wins because replicating its supply chain requires mastering extreme physics across three continents.",
+      "highlightText": "mastering extreme physics across three continents",
+      "narration": "Most monopolies rely on patents, network effects, or aggressive pricing. ASML’s moat is far stranger: it relies on physics nobody else has survived long enough to solve.",
+      "durationSec": 10.6,
+      "accent": "blue",
+      "source": "Editorial Synthesis — Semiconductor Supply Chain Analysis",
+      "sfx": "paper"
+    },
+    {
+      "id": "cold-open-revenue",
+      "type": "animated-chart",
+      "chartType": "line",
+      "title": "ASML Annual Net Sales Climb (2019–2025)",
+      "unitPrefix": "€",
+      "unitSuffix": "B",
+      "callout": "€32.7B in 2025",
+      "data": [
+        {
+          "label": "2019",
+          "value": 11.8
+        },
+        {
+          "label": "2020",
+          "value": 14
+        },
+        {
+          "label": "2021",
+          "value": 18.6
+        },
+        {
+          "label": "2022",
+          "value": 21.2
+        },
+        {
+          "label": "2023",
+          "value": 27.6
+        },
+        {
+          "label": "2024",
+          "value": 28.3
+        },
+        {
+          "label": "2025",
+          "value": 32.7,
+          "highlight": true
+        }
+      ],
+      "narration": "In six years, annual sales nearly tripled to thirty-two point seven billion euros. This is how a struggling Dutch spinout conquered the modern global economy.",
+      "durationSec": 10.7,
+      "accent": "gold",
+      "source": "ASML Full-Year Financial Releases (2019–2025)",
+      "sfx": "whoosh"
+    },
+    {
+      "id": "act1-card",
+      "type": "chapter-card",
+      "chapterNumber": "ACT I",
+      "title": "From Leaky Shed to Lucky Underdog",
+      "subtitle": "How a desperate 1984 joint venture outmaneuvered Japan’s optical giants.",
+      "narration": "Act one: from a leaky Dutch shed to overturning Japanese dominance.",
+      "durationSec": 5,
+      "accent": "blue",
+      "sfx": "whoosh"
+    },
+    {
+      "id": "act1-origin-stat",
+      "type": "kinetic-stat",
+      "label": "Original ASML Staff in 1984",
+      "value": 31,
+      "prefix": "",
+      "suffix": " People",
+      "decimals": 0,
+      "caption": "Founded as ASM Lithography beside Philips in Eindhoven with a tiny castoff team.",
+      "comparisonPct": 12,
+      "comparisonLabel": "Fraction of a percent of today’s 44,000+ workforce",
+      "narration": "In April nineteen eighty-four, Philips teamed up with ASM International to offload an unprofitable lithography project, giving thirty-one employees one last shot at survival.",
+      "durationSec": 10.5,
+      "accent": "blue",
+      "source": "ASML Corporate History Archive",
+      "sfx": "whoosh"
+    },
+    {
+      "id": "act1-shed-quote",
+      "type": "newspaper-quote",
+      "publication": "EINDHOVEN ARCHIVE",
+      "dateLabel": "1984 · FOUNDING",
+      "headline": "Buckets Under the Ceiling",
+      "quote": "Early engineers worked inside a damp, leaky wooden shed beside Philips buildings, joking that rainwater posed almost as big a threat as Silicon Valley rivals.",
+      "highlightText": "damp, leaky wooden shed beside Philips buildings",
+      "narration": "Their first office was literally a damp, leaky shed next to Philips headquarters. When heavy rain fell, engineers rearranged buckets to protect expensive optical prototypes.",
+      "durationSec": 10.2,
+      "accent": "gold",
+      "source": "ASML Historical Retrospectives",
+      "sfx": "paper"
+    },
+    {
+      "id": "act1-1980s-split",
+      "type": "split-compare",
+      "title": "The 1980s Lithography Hierarchy",
+      "leftTitle": "Incumbent Kings",
+      "leftValue": "Nikon / Canon",
+      "leftDetail": "Vertically integrated Japanese lens giants",
+      "rightTitle": "Tiny Challenger",
+      "rightValue": "ASML",
+      "rightDetail": "No internal glass factory, chronic cash burn",
+      "narration": "Back then, Nikon and Canon owned chipmaking optics like royalty. They ground their own glass, built their own mechanics, and treated European startups as rounding errors.",
+      "durationSec": 10.5,
+      "accent": "red",
+      "source": "Historical Semiconductor Equipment Market Profiles",
+      "sfx": "click"
+    },
+    {
+      "id": "act1-japan-map",
+      "type": "world-map",
+      "title": "When Japan Ruled Silicon Optics",
+      "subtitle": "Camera optics prowess powered Nikon and Canon across global chip fabs",
+      "highlightCountries": [
+        "392",
+        "528"
+      ],
+      "marker": {
+        "lon": 139.7,
+        "lat": 35.68,
+        "label": "TOKYO OPTICS"
+      },
+      "narration": "Because camera makers already mastered precision lenses, Japan controlled the booming nineteen-eighties lithography industry. By nineteen ninety, American icons like GCA had nearly collapsed.",
+      "durationSec": 10.4,
+      "accent": "red",
+      "source": "Industry History — Lithography Equipment Shifts (1980–1995)",
+      "sfx": "whoosh"
+    },
+    {
+      "id": "act1-modular-phone",
+      "type": "phone-mockup",
+      "appName": "ASML STRATEGY LOG",
+      "badge": "ACCIDENTAL GENIUS",
+      "headline": "Turn Poverty Into Architecture",
+      "priceTag": "Open Design",
+      "subline": "Too broke to build everything inside, ASML outsourced subsystems to specialists.",
+      "alertText": "Core rule: Design the system; buy the absolute best module on Earth.",
+      "narration": "Lacking money to build every lens and motor in-house, ASML stumbled into a brilliant weakness-turned-weapon: modular design powered by the world’s sharpest outside specialists.",
+      "durationSec": 10.3,
+      "accent": "green",
+      "source": "ASML Strategic Architecture Case Studies",
+      "sfx": "click"
+    },
+    {
+      "id": "act1-share-1990-chart",
+      "type": "animated-chart",
+      "chartType": "bar",
+      "title": "ASML’s Dramatic Share Reversal (Illustrative Benchmarks)",
+      "unitPrefix": "",
+      "unitSuffix": "%",
+      "callout": "Underdog to King",
+      "data": [
+        {
+          "label": "1988 Est.",
+          "value": 8
+        },
+        {
+          "label": "1995 IPO",
+          "value": 18
+        },
+        {
+          "label": "2004 Shift",
+          "value": 54
+        },
+        {
+          "label": "2014 Era",
+          "value": 82
+        },
+        {
+          "label": "2025 Era",
+          "value": 94,
+          "highlight": true
+        }
+      ],
+      "narration": "Instead of copying Japanese vertical integration, ASML recruited Carl Zeiss in Germany for optics and focused relentlessly on software, integration, and blistering wafer speed.",
+      "durationSec": 10.6,
+      "accent": "gold",
+      "source": "Historical Analyst Estimates / JPMorgan (Illustrative Trajectory)",
+      "sfx": "whoosh"
+    },
+    {
+      "id": "act1-1995-stat",
+      "type": "kinetic-stat",
+      "label": "Year ASML Went Public",
+      "value": 1995,
+      "prefix": "",
+      "suffix": "",
+      "decimals": 0,
+      "caption": "Dual listing in Amsterdam and New York gave ASML war-chest capital to scale.",
+      "comparisonPct": 68,
+      "comparisonLabel": "Capital unlocked global acquisitions and R&D",
+      "narration": "When ASML listed publicly in nineteen ninety-five, Philips finally stepped back, freeing the Dutch engineers to raise global capital and aggressively hunt rival market share.",
+      "durationSec": 10.2,
+      "accent": "blue",
+      "source": "Euronext / Nasdaq Historical Listing Records",
+      "sfx": "sub-boom"
+    },
+    {
+      "id": "act1-twinscan-split",
+      "type": "split-compare",
+      "title": "The 2001 TWINSCAN Breakthrough",
+      "leftTitle": "Single-Stage Tools",
+      "leftValue": "Measure → Print",
+      "leftDetail": "Laser idle while mapping wafer flaws",
+      "rightTitle": "TWINSCAN Dual-Stage",
+      "rightValue": "Parallel Flow",
+      "rightDetail": "Maps wafer #2 while printing wafer #1",
+      "narration": "Then came TWINSCAN in two thousand one: two wafer stages running simultaneously. While one silicon disc printed, the next got measured—doubling factory productivity overnight.",
+      "durationSec": 10.5,
+      "accent": "green",
+      "source": "ASML Product Engineering History — TWINSCAN Platform",
+      "sfx": "click"
+    },
+    {
+      "id": "act1-wall-quote",
+      "type": "newspaper-quote",
+      "publication": "LITHOGRAPHY ROADMAP · 2002",
+      "dateLabel": "THE 157NM DEAD END",
+      "headline": "Physics Blocks the Industry Plan",
+      "quote": "Moving from 193-nanometer lasers to 157-nanometer dry light forced manufacturers into fragile calcium fluoride lenses that shattered budgets and delayed chip factories.",
+      "highlightText": "fragile calcium fluoride lenses that shattered budgets",
+      "narration": "By two thousand two, chipmaking hit a brick wall. The planned shift to one-hundred-fifty-seven nanometer lasers required exotic calcium fluoride lenses that distorted precious light.",
+      "durationSec": 10.4,
+      "accent": "red",
+      "source": "IEEE / Semiconductor Roadmap Archives (2002–2003)",
+      "sfx": "paper"
+    },
+    {
+      "id": "act1-burnlin-map",
+      "type": "world-map",
+      "title": "A Radical Idea From Hsinchu",
+      "subtitle": "TSMC’s Dr. Burn J. Lin pitched pouring ultrapure water under the lens",
+      "highlightCountries": [
+        "158",
+        "528"
+      ],
+      "marker": {
+        "lon": 120.97,
+        "lat": 24.8,
+        "label": "TSMC · HSINCHU"
+      },
+      "narration": "Then TSMC researcher Burn Lin pitched something outrageous: keep existing one-ninety-three nanometer lasers, and slide a thin film of ultrapure water right beneath the lens.",
+      "durationSec": 10.6,
+      "accent": "blue",
+      "source": "TSMC / SPIE Historical Immersion Lithography Records",
+      "sfx": "whoosh"
+    },
+    {
+      "id": "act1-water-stat",
+      "type": "kinetic-stat",
+      "label": "Effective Wavelength in Water",
+      "value": 134,
+      "prefix": "",
+      "suffix": " nm",
+      "decimals": 0,
+      "caption": "Water’s 1.44 refractive index shrank 193nm light cleanly without exotic dry lenses.",
+      "comparisonPct": 70,
+      "comparisonLabel": "Saved billions in fab re-tooling costs",
+      "narration": "Water bends light tightly, shrinking one-ninety-three nanometers to an effective one-hundred-thirty-four nanometers. It sounded reckless—putting water on spinning silicon—yet physics worked beautifully.",
+      "durationSec": 10.2,
+      "accent": "blue",
+      "source": "ASML Immersion Lithography Optical Specifications",
+      "sfx": "whoosh"
+    },
+    {
+      "id": "act1-2003-phone",
+      "type": "phone-mockup",
+      "appName": "DECEMBER 2003 · ORDER BOOK",
+      "badge": "KINGMAKER MOMENT",
+      "headline": "XT:1250i Immersion Ordered",
+      "priceTag": "TSMC Anchor",
+      "subline": "May 2003: Intel abandons 157nm. Dec 2003: TSMC books ASML’s first immersion tool.",
+      "alertText": "Nikon stayed loyal to 157nm dry prototypes—and surrendered the lead forever.",
+      "narration": "In December two thousand three, TSMC ordered ASML’s first commercial immersion machine. Nikon clung to dry prototypes just one year too long—and lost the industry crown forever.",
+      "durationSec": 10.8,
+      "accent": "gold",
+      "source": "EE Times / Semicon Japan 2003 Archives",
+      "sfx": "click"
+    },
+    {
+      "id": "act1-momentum-split",
+      "type": "split-compare",
+      "title": "Why the 2004 Pivot Sealed History",
+      "leftTitle": "Nikon’s Bet",
+      "leftValue": "157nm Dry",
+      "leftDetail": "Sunk billions in a dead-end lens roadmap",
+      "rightTitle": "ASML’s Bet",
+      "rightValue": "193i Water",
+      "rightDetail": "Fast modular upgrade onto TWINSCAN frame",
+      "narration": "ASML bolted water-immersion hoods straight onto its existing TWINSCAN body. Because of that single agile pivot, ASML entered the EUV race with dominant cash flow.",
+      "durationSec": 10.4,
+      "accent": "gold",
+      "source": "Industry Historical Analysis — 193i Transition",
+      "sfx": "whoosh"
+    },
+    {
+      "id": "act1-setup-quote",
+      "type": "newspaper-quote",
+      "publication": "INDUSTRY TRANSITION REPORT",
+      "dateLabel": "NEXT FRONTIER",
+      "headline": "Now Comes the Impossible Wavelength",
+      "quote": "Immersion extended optical lithography far beyond expectations, yet scaling below seven nanometers still required an unprecedented leap down to 13.5-nanometer extreme ultraviolet light.",
+      "highlightText": "13.5-nanometer extreme ultraviolet light",
+      "narration": "Immersion bought the chip world a golden decade. Yet shrinking transistors past seven nanometers demanded shrinking light itself down to thirteen point five nanometers: extreme ultraviolet.",
+      "durationSec": 10.5,
+      "accent": "blue",
+      "source": "ASML Technology Overview / ITRS Roadmap",
+      "sfx": "paper"
+    },
+    {
+      "id": "act2-card",
+      "type": "chapter-card",
+      "chapterNumber": "ACT II",
+      "title": "The Machine Inside the Machine",
+      "subtitle": "Vaporizing molten tin 50,000 times a second inside an artificial vacuum.",
+      "narration": "Act two: inside the most complex machine humanity has ever mass-produced.",
+      "durationSec": 5,
+      "accent": "blue",
+      "sfx": "whoosh"
+    },
+    {
+      "id": "act2-wavelength-chart",
+      "type": "animated-chart",
+      "chartType": "bar",
+      "title": "Shrinking Wavelengths Over Time (Nanometers)",
+      "unitPrefix": "",
+      "unitSuffix": " nm",
+      "callout": "14x Shorter Light",
+      "data": [
+        {
+          "label": "Deep UV (Dry)",
+          "value": 193
+        },
+        {
+          "label": "193i Water",
+          "value": 134
+        },
+        {
+          "label": "EUV Light",
+          "value": 13.5,
+          "highlight": true
+        }
+      ],
+      "narration": "Thirteen point five nanometer light barely qualifies as light—it sits right beside soft X-rays. It is fourteen times shorter than standard deep ultraviolet lasers.",
+      "durationSec": 10.4,
+      "accent": "blue",
+      "source": "ASML Lithography Wavelength Specifications",
+      "sfx": "whoosh"
+    },
+    {
+      "id": "act2-vacuum-split",
+      "type": "split-compare",
+      "title": "The Rule-Breaking Physics of EUV",
+      "leftTitle": "Normal Lasers",
+      "leftValue": "Glass Lenses",
+      "leftDetail": "Pass cleanly through air and quartz optics",
+      "rightTitle": "EUV Beams",
+      "rightValue": "Total Vacuum",
+      "rightDetail": "Absorbed instantly by glass, dust, even air",
+      "narration": "Here is the nightmare: glass absorbs EUV instantly. Even ordinary room air swallows it dead. So the entire optical chamber must operate inside near-total outer-space vacuum.",
+      "durationSec": 10.4,
+      "accent": "red",
+      "source": "ASML EUV Optical Engineering Briefs",
+      "sfx": "click"
+    },
+    {
+      "id": "act2-droplet-stat",
+      "type": "kinetic-stat",
+      "label": "Molten Tin Droplets Hit Per Second",
+      "value": 50000,
+      "prefix": "",
+      "suffix": "/s",
+      "decimals": 0,
+      "caption": "Each 25-micron tin droplet falls at ~70 meters per second through vacuum.",
+      "comparisonPct": 95,
+      "comparisonLabel": "Next-gen upgrades pushing toward 100,000 droplets/sec",
+      "narration": "To generate EUV light, ASML drops fifty thousand microscopic beads of molten tin every single second, each roughly one-third the width of a human hair.",
+      "durationSec": 10.3,
+      "accent": "red",
+      "source": "ASML EUV Light Source Technical Specifications",
+      "sfx": "sub-boom"
+    },
+    {
+      "id": "act2-double-pulse-quote",
+      "type": "newspaper-quote",
+      "publication": "LASER PHYSICS DIGEST",
+      "dateLabel": "TIN PLASMA SOURCE",
+      "headline": "Two Laser Hits on a Falling Bead",
+      "quote": "A first low-energy laser pulse flattens the falling tin droplet into a pancake target, and a brutal second pulse vaporizes it into blazing plasma.",
+      "highlightText": "flattens the falling tin droplet into a pancake target",
+      "narration": "A high-power carbon dioxide laser strikes every falling droplet twice in mid-air: first flattening it into a tiny pancake, then blasting it into glowing plasma.",
+      "durationSec": 10.4,
+      "accent": "gold",
+      "source": "Cymer / ASML Laser-Produced Plasma Documentation",
+      "sfx": "paper"
+    },
+    {
+      "id": "act2-plasma-stat",
+      "type": "kinetic-stat",
+      "label": "Peak Tin Plasma Temperature",
+      "value": 220000,
+      "prefix": "~",
+      "suffix": " K",
+      "decimals": 0,
+      "caption": "Roughly 40 times hotter than the visible surface of the Sun (~5,800 K).",
+      "comparisonPct": 98,
+      "comparisonLabel": "Creates usable 13.5nm radiation burst",
+      "narration": "For a fleeting billionth of a second, that plasma flares near two hundred twenty thousand kelvin—roughly forty times hotter than the blazing surface of our sun.",
+      "durationSec": 10.5,
+      "accent": "red",
+      "source": "ASML EUV Light Source Physics Overview",
+      "sfx": "sub-boom"
+    },
+    {
+      "id": "act2-zeiss-map",
+      "type": "world-map",
+      "title": "The Optics Town That Makes It Possible",
+      "subtitle": "Oberkochen, Germany — home of Carl Zeiss SMT, sole EUV mirror supplier",
+      "highlightCountries": [
+        "276",
+        "528"
+      ],
+      "marker": {
+        "lon": 10.1,
+        "lat": 48.78,
+        "label": "ZEISS · OBERKOCHEN"
+      },
+      "narration": "Because lenses absorb EUV, the beam must bounce off ultra-pure mirrors crafted by one sole-source partner in Oberkochen, Germany: Carl Zeiss SMT.",
+      "durationSec": 9.8,
+      "accent": "blue",
+      "source": "Carl Zeiss SMT Corporate Fact Sheets",
+      "sfx": "whoosh"
+    },
+    {
+      "id": "act2-mirror-quote",
+      "type": "newspaper-quote",
+      "publication": "CARL ZEISS SMT BRIEF",
+      "dateLabel": "ATOMIC SMOOTHNESS",
+      "headline": "The Flattest Surfaces Ever Fabricated",
+      "quote": "If a Zeiss EUV mirror were scaled up to the size of Germany, the single tallest bump anywhere on its surface would measure under a tenth of a millimeter.",
+      "highlightText": "under a tenth of a millimeter",
+      "narration": "If a single Zeiss mirror stretched across all of Germany, its tallest surface bump would barely measure one-tenth of a millimeter—thinner than a playing card.",
+      "durationSec": 10.3,
+      "accent": "gold",
+      "source": "Carl Zeiss SMT / ASML Public Fact Sheets",
+      "sfx": "paper"
+    },
+    {
+      "id": "act2-bragg-split",
+      "type": "split-compare",
+      "title": "The Cruel Math of Mirror Reflection",
+      "leftTitle": "Per Mirror Bounce",
+      "leftValue": "~70%",
+      "leftDetail": "40+ alternating molybdenum & silicon layers",
+      "rightTitle": "After 10+ Bounces",
+      "rightValue": "<2%",
+      "rightDetail": "Over 98% of generated light is lost as heat",
+      "narration": "Even these miracles only reflect about seventy percent of EUV light. After ten bounces through the column, less than two percent actually reaches your silicon wafer.",
+      "durationSec": 10.7,
+      "accent": "red",
+      "source": "EUV Bragg Reflector Optical Physics Budgets",
+      "sfx": "click"
+    },
+    {
+      "id": "act2-parts-stat",
+      "type": "kinetic-stat",
+      "label": "Precision Components Inside One Scanner",
+      "value": 100000,
+      "prefix": "",
+      "suffix": "+",
+      "decimals": 0,
+      "caption": "Linked together by roughly 2 kilometers of internal cabling and cooling pipes.",
+      "comparisonPct": 92,
+      "comparisonLabel": "Sourced from ~5,000 global specialist suppliers",
+      "narration": "Each completed scanner packs over one hundred thousand custom-machined parts and miles of wiring—drawn from roughly five thousand specialized suppliers scattered around the globe.",
+      "durationSec": 10.3,
+      "accent": "gold",
+      "source": "ASML Supply Chain & Machine Architecture Briefings",
+      "sfx": "whoosh"
+    },
+    {
+      "id": "act2-logistics-phone",
+      "type": "phone-mockup",
+      "appName": "ASML FREIGHT MANIFEST",
+      "badge": "EXTREME LOGISTICS",
+      "headline": "180 Metric Tons Per Unit",
+      "priceTag": "3–4 × 747s",
+      "subline": "Disassembled into 40 freight containers, climate-controlled crates, and 20 trucks.",
+      "alertText": "Reassembly and optical calibration at the buyer’s fab takes weeks.",
+      "narration": "To ship just one EUV machine, engineers tear it apart into forty crates, load three Boeing seven-forty-seven cargo jets, and reassemble everything inside the customer’s cleanroom.",
+      "durationSec": 10.8,
+      "accent": "blue",
+      "source": "ASML Global Logistics Profiles",
+      "sfx": "click"
+    },
+    {
+      "id": "act2-alignment-split",
+      "type": "split-compare",
+      "title": "Accelerating Like a Fighter Jet",
+      "leftTitle": "Wafer Stage Force",
+      "leftValue": "7G+",
+      "leftDetail": "Stops and reverses dozens of times per second",
+      "rightTitle": "Overlay Accuracy",
+      "rightValue": "<1 nm",
+      "rightDetail": "Aligns stacked layers within a few silicon atoms",
+      "narration": "Inside the scanner, wafer stages whip back and forth at fighter-jet acceleration—yet stack eighty consecutive circuit layers within less than one single nanometer of perfection.",
+      "durationSec": 10.6,
+      "accent": "green",
+      "source": "ASML TWINSCAN NXE Stage Performance Specs",
+      "sfx": "click"
+    },
+    {
+      "id": "act2-throughput-chart",
+      "type": "animated-chart",
+      "chartType": "bar",
+      "title": "EUV Throughput Escalation (Wafers Per Hour)",
+      "unitPrefix": "",
+      "unitSuffix": " wph",
+      "callout": "NXE:3800E Peak",
+      "data": [
+        {
+          "label": "2013 Prototype",
+          "value": 18
+        },
+        {
+          "label": "NXE:3400B",
+          "value": 125
+        },
+        {
+          "label": "NXE:3600D",
+          "value": 160
+        },
+        {
+          "label": "NXE:3800E",
+          "value": 220,
+          "highlight": true
+        }
+      ],
+      "narration": "Early EUV prototypes barely printed eighteen wafers an hour, making factories hemorrhage cash. Today’s flagship models push two hundred twenty wafers every hour around the clock.",
+      "durationSec": 10.5,
+      "accent": "green",
+      "source": "ASML TWINSCAN NXE Platform Specifications",
+      "sfx": "whoosh"
+    },
+    {
+      "id": "act2-installed-base-stat",
+      "type": "kinetic-stat",
+      "label": "2025 Installed Base & Service Revenue",
+      "value": 8.2,
+      "prefix": "€",
+      "suffix": "B",
+      "decimals": 1,
+      "caption": "Up from €6.5B in 2024 — recurring upgrades, spare optics, and field support.",
+      "comparisonPct": 25,
+      "comparisonLabel": "Share of ASML’s €32.7B total 2025 net sales",
+      "narration": "And the sale is only the beginning. In twenty twenty-five, maintenance, software, and field upgrades alone generated eight point two billion euros in recurring revenue.",
+      "durationSec": 10.6,
+      "accent": "gold",
+      "source": "ASML 2025 Annual Report",
+      "sfx": "sub-boom"
+    },
+    {
+      "id": "act2-uptime-quote",
+      "type": "newspaper-quote",
+      "publication": "FAB OPERATIONS JOURNAL",
+      "dateLabel": "DOWNTIME MATH",
+      "headline": "Every Silent Hour Costs Millions",
+      "quote": "A stalled lithography bay halts an entire multi-billion-dollar semiconductor fabrication plant, giving ASML engineers extraordinary leverage through mission-critical service contracts.",
+      "highlightText": "extraordinary leverage through mission-critical service contracts",
+      "narration": "When one EUV tool goes dark, a twenty-billion-dollar chip factory grinds to a halt. That guarantees ASML’s field engineers stay permanently wired into every customer floor.",
+      "durationSec": 10.4,
+      "accent": "blue",
+      "source": "Semiconductor Fab Economics Commentary",
+      "sfx": "paper"
+    },
+    {
+      "id": "act2-bridge-split",
+      "type": "split-compare",
+      "title": "Why Engineering Alone Wasn’t Enough",
+      "leftTitle": "2011 Reality",
+      "leftValue": "Near Failure",
+      "leftDetail": "EUV delays threatened to bank-break R&D",
+      "rightTitle": "2012 Masterstroke",
+      "rightValue": "Co-Ownership",
+      "rightDetail": "Turned fierce chip rivals into shareholders",
+      "narration": "Still, engineering brilliance nearly bankrupted EUV in twenty eleven. What rescued the program was one of the smartest corporate chess moves in modern financial history.",
+      "durationSec": 10.1,
+      "accent": "gold",
+      "source": "ASML Corporate Financial History",
+      "sfx": "whoosh"
+    },
+    {
+      "id": "act3-card",
+      "type": "chapter-card",
+      "chapterNumber": "ACT III",
+      "title": "The Impossible Moat",
+      "subtitle": "How ASML convinced its fiercest customers to fund its monopoly.",
+      "narration": "Act three: how rivals bought shares in their own permanent chokepoint.",
+      "durationSec": 5,
+      "accent": "gold",
+      "sfx": "whoosh"
+    },
+    {
+      "id": "act3-2012-stat",
+      "type": "kinetic-stat",
+      "label": "2012 Equity Stake Sold to Customers",
+      "value": 23,
+      "prefix": "",
+      "suffix": "%",
+      "decimals": 0,
+      "caption": "Raised €3.85B in equity plus ~€1.38B in direct R&D commitments (~€5.2B+ total).",
+      "comparisonPct": 23,
+      "comparisonLabel": "Intel 15% · TSMC 5% · Samsung 3%",
+      "narration": "In twenty twelve, ASML invited Intel, TSMC, and Samsung to buy twenty-three percent of the company—raising three point eight five billion euros plus extra research cash.",
+      "durationSec": 10.6,
+      "accent": "gold",
+      "source": "ASML 2012 Customer Co-Investment Program Filings",
+      "sfx": "sub-boom"
+    },
+    {
+      "id": "act3-co-chart",
+      "type": "animated-chart",
+      "chartType": "bar",
+      "title": "2012 Customer Equity Stakes Taken in ASML",
+      "unitPrefix": "",
+      "unitSuffix": "%",
+      "callout": "Locked-In Loyalty",
+      "data": [
+        {
+          "label": "Intel",
+          "value": 15,
+          "highlight": true
+        },
+        {
+          "label": "TSMC",
+          "value": 5
+        },
+        {
+          "label": "Samsung",
+          "value": 3
+        }
+      ],
+      "narration": "Intel took fifteen percent and pledged eight hundred twenty-nine million euros for R&D. TSMC took five percent, and Samsung three—suddenly nobody wanted a competing supplier.",
+      "durationSec": 10.7,
+      "accent": "gold",
+      "source": "SEC / ASML 2012 Co-Investment Disclosures",
+      "sfx": "whoosh"
+    },
+    {
+      "id": "act3-cymer-map",
+      "type": "world-map",
+      "title": "Buying the Heart of the Laser",
+      "subtitle": "October 2012: ASML acquires San Diego’s Cymer for €1.95 billion ($2.6B)",
+      "highlightCountries": [
+        "840",
+        "528"
+      ],
+      "marker": {
+        "lon": -117.16,
+        "lat": 32.72,
+        "label": "CYMER · SAN DIEGO"
+      },
+      "narration": "Months later, ASML spent one point nine five billion euros acquiring Cymer in San Diego—locking down the laser-produced plasma light source holding up the whole roadmap.",
+      "durationSec": 10.3,
+      "accent": "blue",
+      "source": "ASML / Cymer Acquisition Press Release (Oct 2012)",
+      "sfx": "whoosh"
+    },
+    {
+      "id": "act3-zeiss-stat",
+      "type": "kinetic-stat",
+      "label": "ASML Minority Stake in Carl Zeiss SMT",
+      "value": 24.9,
+      "prefix": "",
+      "suffix": "%",
+      "decimals": 1,
+      "caption": "Purchased in 2016 for €1B cash, plus €220M R&D and €540M capex commitments.",
+      "comparisonPct": 25,
+      "comparisonLabel": "Secured exclusive High-NA mirror development",
+      "narration": "Then in twenty sixteen, ASML bought twenty-four point nine percent of Carl Zeiss SMT for one billion euros—binding Germany’s mirror monopoly permanently to Dutch assembly floors.",
+      "durationSec": 10.6,
+      "accent": "blue",
+      "source": "ASML / Carl Zeiss AG 2016 Strategic Agreement",
+      "sfx": "whoosh"
+    },
+    {
+      "id": "act3-ecosystem-map",
+      "type": "world-map",
+      "title": "The Four-Continent Fortress",
+      "subtitle": "Optics, lasers, resists, and research span Europe, North America, and Asia",
+      "highlightCountries": [
+        "528",
+        "276",
+        "840",
+        "392",
+        "056"
+      ],
+      "marker": {
+        "lon": 4.7,
+        "lat": 50.88,
+        "label": "IMEC · BELGIUM"
+      },
+      "narration": "No nation builds EUV alone. Germany crafts mirrors, America supplies lasers and precision stages, Japan dominates photoresists and silicon chemistry, and Belgium anchors joint research.",
+      "durationSec": 10.8,
+      "accent": "green",
+      "source": "CSIS / Semiconductor Industry Association Ecosystem Reports",
+      "sfx": "whoosh"
+    },
+    {
+      "id": "act3-share-split",
+      "type": "split-compare",
+      "title": "Global Lithography Revenue Pool",
+      "leftTitle": "ASML Total Share",
+      "leftValue": "~94%",
+      "leftDetail": "100% EUV + dominant DUV immersion base",
+      "rightTitle": "Nikon & Canon",
+      "rightValue": "~6%",
+      "rightDetail": "Legacy dry tools & packaging niches only",
+      "narration": "By turning critical suppliers into partners and customers into investors, ASML captured roughly ninety-four percent of global lithography revenue—leaving Nikon and Canon just single digits.",
+      "durationSec": 10.4,
+      "accent": "gold",
+      "source": "JPMorgan Lithography Market Share Estimates",
+      "sfx": "click"
+    },
+    {
+      "id": "act3-margin-stat",
+      "type": "kinetic-stat",
+      "label": "ASML 2025 Gross Margin",
+      "value": 52.8,
+      "prefix": "",
+      "suffix": "%",
+      "decimals": 1,
+      "caption": "Up from 51.3% in 2024 on €32.7B net sales — hardware margins rivaling software.",
+      "comparisonPct": 53,
+      "comparisonLabel": "Over €17.2B gross profit in a single year",
+      "narration": "Heavy industrial machinery rarely prints software-style margins. Yet in twenty twenty-five, ASML posted a fifty-two point eight percent gross margin—pure pricing power forged in glass.",
+      "durationSec": 10.4,
+      "accent": "green",
+      "source": "ASML 2025 Full-Year Financial Release",
+      "sfx": "sub-boom"
+    },
+    {
+      "id": "act3-tacit-quote",
+      "type": "newspaper-quote",
+      "publication": "INDUSTRIAL STRATEGY REVIEW",
+      "dateLabel": "TACIT KNOWLEDGE",
+      "headline": "Blueprints Don’t Build EUV",
+      "quote": "Even if a rival stole every CAD diagram tomorrow, operating extreme ultraviolet scanners relies on decades of undocumented calibration rituals passed between veteran engineers.",
+      "highlightText": "decades of undocumented calibration rituals",
+      "narration": "Spying barely helps. Even with complete blueprints, reproducing EUV requires thirty years of messy trial-and-error knowledge trapped inside forty-four thousand employees and five thousand suppliers.",
+      "durationSec": 10.5,
+      "accent": "red",
+      "source": "Academic Semiconductor Supply Chain Studies",
+      "sfx": "paper"
+    },
+    {
+      "id": "act3-workforce-chart",
+      "type": "animated-chart",
+      "chartType": "bar",
+      "title": "ASML Global Workforce by Region (2024 FTEs)",
+      "unitPrefix": "",
+      "unitSuffix": "K",
+      "callout": "44,027 Total",
+      "data": [
+        {
+          "label": "EMEA",
+          "value": 25.8,
+          "highlight": true
+        },
+        {
+          "label": "Asia",
+          "value": 9.7
+        },
+        {
+          "label": "United States",
+          "value": 8.5
+        }
+      ],
+      "narration": "Nearly twenty-six thousand staff anchor European engineering, almost ten thousand support Asian chip fabs directly, and over eight thousand run American laser and optics hubs.",
+      "durationSec": 10.4,
+      "accent": "blue",
+      "source": "ASML 2024 Annual Report (FTE Breakdown)",
+      "sfx": "whoosh"
+    },
+    {
+      "id": "act3-lockin-phone",
+      "type": "phone-mockup",
+      "appName": "ANTI-RIVAL CHECKLIST",
+      "badge": "ZERO SECOND SOURCE",
+      "headline": "Why Can’t a Billionaire Copy It?",
+      "priceTag": "$100B+ Cost",
+      "subline": "To build a rival EUV tool, you must also clone Zeiss, Cymer, and Japan’s chemical web.",
+      "alertText": "No venture fund waits 15 years for zero guarantee of beating a moving target.",
+      "narration": "Could a trillion-dollar government fund build a copy from scratch? Sure—if it simultaneously recreates Zeiss mirrors, Cymer lasers, and Japanese chemicals while ASML keeps improving.",
+      "durationSec": 10.7,
+      "accent": "red",
+      "source": "CSIS / BCG Resiliency Analysis (Illustrative Estimate)",
+      "sfx": "click"
+    },
+    {
+      "id": "act3-rd-split",
+      "type": "split-compare",
+      "title": "How ASML Keeps Running Away",
+      "leftTitle": "Annual R&D Spend",
+      "leftValue": "€4B+ / Yr",
+      "leftDetail": "Reinvests ~13–15% of revenue into physics",
+      "rightTitle": "Unique IP Advantage",
+      "rightValue": "All Buyers Pay",
+      "rightDetail": "Every chip winner funds the next generation",
+      "narration": "Every time AI demand spikes, Apple, Nvidia, and AMD indirectly fund ASML’s four-billion-euro annual research engine—widening the gap against anyone brave enough to try.",
+      "durationSec": 10.3,
+      "accent": "gold",
+      "source": "ASML Annual Reports (R&D Trajectory)",
+      "sfx": "click"
+    },
+    {
+      "id": "act3-canon-quote",
+      "type": "newspaper-quote",
+      "publication": "TECHNOLOGY DISPATCH",
+      "dateLabel": "NANOIMPRINT ALTERNATIVE",
+      "headline": "Can Stamping Replace Light?",
+      "quote": "Canon’s nanoimprint systems physically stamp circuits like a microscopic printing press, promising lower cost yet facing stubborn defect hurdles in leading-edge logic fabs.",
+      "highlightText": "physically stamp circuits like a microscopic printing press",
+      "narration": "Canon tried skipping EUV entirely with nanoimprint—literally stamping circuits onto silicon like microscopic rubber stamps. Clever idea, yet dust and defect limits keep EUV unrivaled.",
+      "durationSec": 10.5,
+      "accent": "blue",
+      "source": "Semiconductor Engineering — Nanoimprint vs EUV Analysis",
+      "sfx": "paper"
+    },
+    {
+      "id": "act3-systems-stat",
+      "type": "kinetic-stat",
+      "label": "Total Lithography Systems Sold (2025)",
+      "value": 535,
+      "prefix": "",
+      "suffix": " Units",
+      "decimals": 0,
+      "caption": "Combines flagship EUV scanners with hundreds of workhorse DUV immersion machines.",
+      "comparisonPct": 86,
+      "comparisonLabel": "Backlog stretched across multiple calendar years",
+      "narration": "Notice how scarce these giants remain. Out of five hundred thirty-five total machines recognized in twenty twenty-five, only a few dozen were cutting-edge EUV systems.",
+      "durationSec": 10.3,
+      "accent": "gold",
+      "source": "ASML 2025 Annual Report",
+      "sfx": "whoosh"
+    },
+    {
+      "id": "act3-geopolitics-bridge",
+      "type": "phone-mockup",
+      "appName": "NATIONAL SECURITY ALERT",
+      "badge": "POWER SHIFT",
+      "headline": "When Engineering Meets Diplomacy",
+      "priceTag": "Export Controlled",
+      "subline": "A private Dutch company suddenly holds the lever over global military and AI parity.",
+      "alertText": "Washington, Beijing, and The Hague all want a say in where shipments land.",
+      "narration": "Once a single company controls the ceiling of computing speed, it stops being just a business. Governments quickly step in—and the shipping map becomes a battlefield.",
+      "durationSec": 10.5,
+      "accent": "red",
+      "sfx": "sub-boom"
+    },
+    {
+      "id": "act3-euro-crown-stat",
+      "type": "kinetic-stat",
+      "label": "ASML Global Lithography Supplier Network",
+      "value": 5000,
+      "prefix": "~",
+      "suffix": " Firms",
+      "decimals": 0,
+      "caption": "ASML orchestrates roughly 5,000 specialist Tier-1 and Tier-2 suppliers worldwide.",
+      "comparisonPct": 91,
+      "comparisonLabel": "Turns Europe’s largest tech giant into a global conductor",
+      "narration": "Unlike software monopolies built in Silicon Valley garages, ASML acts as an industrial orchestra conductor—coordinating roughly five thousand precision suppliers across three continents every single week.",
+      "durationSec": 10.8,
+      "accent": "gold",
+      "source": "ASML Annual Report — Supply Chain Overview",
+      "sfx": "whoosh"
+    },
+    {
+      "id": "act4-card",
+      "type": "chapter-card",
+      "chapterNumber": "ACT IV",
+      "title": "Silicon Geopolitics",
+      "subtitle": "How export walls turned a Dutch factory floor into a superpower chessboard.",
+      "narration": "Act four: when microchips became the oil of twenty-first-century geopolitics.",
+      "durationSec": 5,
+      "accent": "red",
+      "sfx": "whoosh"
+    },
+    {
+      "id": "act4-fabs-map",
+      "type": "world-map",
+      "title": "Where the Leading-Edge Scanners Land",
+      "subtitle": "Taiwan, South Korea, and the US anchor EUV; China faces export blocks",
+      "highlightCountries": [
+        "158",
+        "410",
+        "840",
+        "156"
+      ],
+      "marker": {
+        "lon": 120.21,
+        "lat": 23,
+        "label": "TAINAN FABS · TW"
+      },
+      "narration": "Follow the cargo jets leaving Veldhoven. Most EUV systems land in Taiwan and South Korea, growing fleets head to America, and the newest machines never enter China.",
+      "durationSec": 10.7,
+      "accent": "red",
+      "source": "Dutch Export Licensing / Semiconductor Industry Data",
+      "sfx": "whoosh"
+    },
+    {
+      "id": "act4-taiwan-stat",
+      "type": "kinetic-stat",
+      "label": "Taiwan Share of Leading-Edge Logic",
+      "value": 90,
+      "prefix": "~",
+      "suffix": "%+",
+      "decimals": 0,
+      "caption": "Industry estimates show TSMC dominates sub-7nm foundry chip production globally.",
+      "comparisonPct": 90,
+      "comparisonLabel": "Called Taiwan’s informal “Silicon Shield”",
+      "narration": "Over ninety percent of the world’s most advanced logic chips roll out of Taiwan. Economists call it the silicon shield—a lifeline making conflict catastrophically expensive.",
+      "durationSec": 10.3,
+      "accent": "gold",
+      "source": "BCG / Semiconductor Industry Association Estimates",
+      "sfx": "sub-boom"
+    },
+    {
+      "id": "act4-2019-quote",
+      "type": "newspaper-quote",
+      "publication": "DUTCH EXPORT CONTROL NOTICE",
+      "dateLabel": "2019 · BLOCKADE",
+      "headline": "No EUV Licenses for Mainland China",
+      "quote": "Export restrictions on extreme ultraviolet systems explicitly reflect the direct link between frontier chip manufacturing precision and modern national security.",
+      "highlightText": "direct link between frontier chip manufacturing precision",
+      "narration": "Since twenty nineteen, the Dutch government has withheld EUV export licenses to China under intense diplomatic pressure from Washington—freezing China’s access to cutting-edge lithography.",
+      "durationSec": 10.3,
+      "accent": "red",
+      "source": "Government of the Netherlands Licensing Statements",
+      "sfx": "paper"
+    },
+    {
+      "id": "act4-split-rules",
+      "type": "split-compare",
+      "title": "Escalating Export Controls",
+      "leftTitle": "2019 Wall",
+      "leftValue": "EUV Blocked",
+      "leftDetail": "Stops sub-5nm mass-production scanners",
+      "rightTitle": "2023–2024 Wall",
+      "rightValue": "DUV Curbed",
+      "rightDetail": "Restricts top immersion tools & servicing",
+      "narration": "Controls did not stop at EUV. Between twenty twenty-three and twenty twenty-four, the Hague expanded licensing curbs onto ASML’s most advanced deep ultraviolet immersion machines.",
+      "durationSec": 10.4,
+      "accent": "red",
+      "source": "Dutch Ministry of Foreign Affairs / US BIS Rules",
+      "sfx": "click"
+    },
+    {
+      "id": "act4-china-stockpile-chart",
+      "type": "animated-chart",
+      "chartType": "bar",
+      "title": "China’s Share of ASML System Sales (Illustrative Shift)",
+      "unitPrefix": "",
+      "unitSuffix": "%",
+      "callout": "2024 Surge Peak",
+      "data": [
+        {
+          "label": "2022",
+          "value": 14
+        },
+        {
+          "label": "2023",
+          "value": 29
+        },
+        {
+          "label": "2024 Peak",
+          "value": 36,
+          "highlight": true
+        },
+        {
+          "label": "Normalized*",
+          "value": 20
+        }
+      ],
+      "narration": "Fearing tighter bans, Chinese chipmakers embarked on a historic buying binge—driving roughly thirty-six percent of ASML’s sales in twenty twenty-four before orders cooled toward normal.",
+      "durationSec": 10.5,
+      "accent": "gold",
+      "source": "ASML Regional Sales Disclosures (*Illustrative Normalization)",
+      "sfx": "whoosh"
+    },
+    {
+      "id": "act4-chipsact-map",
+      "type": "world-map",
+      "title": "The Multi-Billion-Dollar Reshoring Rush",
+      "subtitle": "Subsidies pull new fabs to Arizona, Dresden, and Kumamoto — all needing ASML",
+      "highlightCountries": [
+        "840",
+        "276",
+        "392",
+        "372"
+      ],
+      "marker": {
+        "lon": -112.07,
+        "lat": 33.45,
+        "label": "PHOENIX, AZ FABS"
+      },
+      "narration": "America passed the CHIPS Act, Europe passed its own, and Japan poured subsidies into Kumamoto. Yet every newly built fab still sends its purchase order back to Veldhoven.",
+      "durationSec": 10.6,
+      "accent": "blue",
+      "source": "US CHIPS & Science Act / EU Chips Act Summaries",
+      "sfx": "whoosh"
+    },
+    {
+      "id": "act4-huawei-phone",
+      "type": "phone-mockup",
+      "appName": "BEIJING TECH PUSH",
+      "badge": "WORKAROUND ECONOMICS",
+      "headline": "Multi-Patterning Older Tools",
+      "priceTag": "Higher Cost",
+      "subline": "Running silicon through DUV immersion multiple times mimics finer lines—with lower yields.",
+      "alertText": "Produces working 7nm chips, yet drains power, wafers, and factory profit.",
+      "narration": "Chinese engineers responded creatively, running older immersion machines repeatedly to squeeze out seven-nanometer chips. It works—but destroys yield, inflates costs, and slows AI scaling.",
+      "durationSec": 10.5,
+      "accent": "red",
+      "source": "Semiconductor Yield & Multi-Patterning Analyst Reports",
+      "sfx": "click"
+    },
+    {
+      "id": "act4-killswitch-quote",
+      "type": "newspaper-quote",
+      "publication": "EUROPEAN SECURITY REPORTING",
+      "dateLabel": "REMOTE CONTROLS",
+      "headline": "Can You Disable a Scanner Remotely?",
+      "quote": "ASML’s machines depend on continuous software calibration, remote diagnostics, and replacement optics—meaning cutting off maintenance quickly cripples peak factory output.",
+      "highlightText": "cutting off maintenance quickly cripples peak factory output",
+      "narration": "Reports even surfaced about remote software shutoffs in case of crisis. Even without secret buttons, starving an EUV machine of spare optics and calibration freezes it fast.",
+      "durationSec": 10.4,
+      "accent": "red",
+      "source": "Bloomberg / Reuters Reporting on EUV Maintenance Controls",
+      "sfx": "paper"
+    },
+    {
+      "id": "act4-domestic-split",
+      "type": "split-compare",
+      "title": "China’s Domestic EUV Race",
+      "leftTitle": "Massive Capital",
+      "leftValue": "$40B+ Funds",
+      "leftDetail": "State semiconductor investment vehicles",
+      "rightTitle": "Core Physics Gap",
+      "rightValue": "Light + Mirrors",
+      "rightDetail": "CO2 laser plasma & Zeiss-grade Bragg optics",
+      "narration": "Beijing backs domestic toolmakers like SMEE with tens of billions in state capital. Yet building reliable tin-plasma lasers and atomic-smooth mirrors remains brutally hard.",
+      "durationSec": 10.3,
+      "accent": "blue",
+      "source": "China Big Fund Disclosures / CSIS Analysis",
+      "sfx": "click"
+    },
+    {
+      "id": "act4-dutch-stat",
+      "type": "kinetic-stat",
+      "label": "ASML Share of Dutch R&D Ecosystem",
+      "value": 1,
+      "prefix": "#",
+      "suffix": " Pillar",
+      "decimals": 0,
+      "caption": "The Netherlands’ single most strategically valuable industrial export asset.",
+      "comparisonPct": 88,
+      "comparisonLabel": "Shapes housing, transit, and foreign policy in Brabant",
+      "narration": "Back home, ASML grew so colossal it reshaped Dutch politics—forcing the Hague to balance American security demands, European industrial autonomy, and vital Asian export revenues.",
+      "durationSec": 10.6,
+      "accent": "gold",
+      "source": "Dutch Economic & Industrial Policy Commentary",
+      "sfx": "whoosh"
+    },
+    {
+      "id": "act4-fragile-phone",
+      "type": "phone-mockup",
+      "appName": "SUPPLY CHAIN STRESS TEST",
+      "badge": "SINGLE POINTS OF FAILURE",
+      "headline": "Earthquakes, Straits & Borders",
+      "priceTag": "Zero Spare",
+      "subline": "One disruption in Veldhoven, Oberkochen, or Hsinchu ripples across every GDP.",
+      "alertText": "Global digital infrastructure rests on three fragile geographic pins.",
+      "narration": "Think about how exposed modern wealth really is. A Dutch assembly hall, a German optics valley, and one island near an active fault line hold everything together.",
+      "durationSec": 10.6,
+      "accent": "red",
+      "source": "SIA / BCG Global Semiconductor Risk Report",
+      "sfx": "click"
+    },
+    {
+      "id": "act4-tariff-quote",
+      "type": "newspaper-quote",
+      "publication": "TRADE POLICY MONITOR",
+      "dateLabel": "2025 TENSIONS",
+      "headline": "The Price of Weaponizing Supply Chains",
+      "quote": "Export restrictions protect temporary technological leads while simultaneously handing rivals intense financial motivation to construct completely independent domestic ecosystems.",
+      "highlightText": "intense financial motivation to construct completely independent",
+      "narration": "Every export barrier carries a sharp paradox: it buys years of lead time today, while guaranteeing rival superpowers spend unlimited money to bypass you tomorrow.",
+      "durationSec": 10.2,
+      "accent": "gold",
+      "source": "Editorial Synthesis — Semiconductor Geopolitics",
+      "sfx": "paper"
+    },
+    {
+      "id": "act4-spending-chart",
+      "type": "animated-chart",
+      "chartType": "bar",
+      "title": "Typical Leading-Edge Fab Cost Escalation (Illustrative)",
+      "unitPrefix": "$",
+      "unitSuffix": "B",
+      "callout": "3x Cost Jump",
+      "data": [
+        {
+          "label": "28nm Era",
+          "value": 7
+        },
+        {
+          "label": "7nm Era",
+          "value": 12
+        },
+        {
+          "label": "3nm Era",
+          "value": 20
+        },
+        {
+          "label": "2nm High-NA",
+          "value": 28,
+          "highlight": true
+        }
+      ],
+      "narration": "Even friendly nations feel the sticker shock. A single cutting-edge chip factory now approaches twenty-eight billion dollars—nearly triple the price of a decade ago.",
+      "durationSec": 10.5,
+      "accent": "blue",
+      "source": "Industry Fab Construction Benchmarks (Illustrative Midpoints)",
+      "sfx": "whoosh"
+    },
+    {
+      "id": "act4-monopoly-shift",
+      "type": "split-compare",
+      "title": "Who Can Still Afford the Ticket?",
+      "leftTitle": "2002 Leading Edge",
+      "leftValue": "20+ Firms",
+      "leftDetail": "Sony, NEC, IBM, Motorola, TI, AMD & more",
+      "rightTitle": "2025 Leading Edge",
+      "rightValue": "Just 3",
+      "rightDetail": "TSMC, Samsung Foundry, and Intel Foundry",
+      "narration": "Twenty years ago, over twenty companies competed at the frontier. Because scanner prices exploded alongside physics, only three players remain rich enough to stay in the game.",
+      "durationSec": 10.6,
+      "accent": "gold",
+      "source": "IC Insights / Semiconductor Industry Consolidation History",
+      "sfx": "sub-boom"
+    },
+    {
+      "id": "act4-embedded-phone",
+      "type": "phone-mockup",
+      "appName": "FAB FIELD SUPPORT",
+      "badge": "PERMANENT PRESENCE",
+      "headline": "ASML Lives Inside Every Fab",
+      "priceTag": "24/7 Crews",
+      "subline": "Dedicated Dutch and local field teams work side-by-side inside customer cleanrooms.",
+      "alertText": "Export rules cover not just shipping boxes—but ongoing servicing and software.",
+      "narration": "Selling a scanner isn’t like shipping a refrigerator. ASML embeds dedicated engineers inside every major factory worldwide—turning spare parts and software patches into powerful diplomatic leverage.",
+      "durationSec": 10.9,
+      "accent": "blue",
+      "source": "ASML Installed Base Management & Export Rule Analyses",
+      "sfx": "click"
+    },
+    {
+      "id": "act5-card",
+      "type": "chapter-card",
+      "chapterNumber": "ACT V",
+      "title": "High-NA EUV and the Next Monopoly",
+      "subtitle": "Bigger mirrors, higher prices, and the shrinking limits of Moore’s Law.",
+      "narration": "Act five: High-NA EUV and the trillion-dollar race past two nanometers.",
+      "durationSec": 5,
+      "accent": "green",
+      "sfx": "whoosh"
+    },
+    {
+      "id": "act5-price-chart",
+      "type": "animated-chart",
+      "chartType": "bar",
+      "title": "Lithography Machine Cost Jump (Illustrative Midpoints)",
+      "unitPrefix": "$",
+      "unitSuffix": "M",
+      "callout": "5x Price Leap",
+      "data": [
+        {
+          "label": "DUV Immersion",
+          "value": 75
+        },
+        {
+          "label": "Standard EUV",
+          "value": 180
+        },
+        {
+          "label": "High-NA EUV",
+          "value": 380,
+          "highlight": true
+        }
+      ],
+      "narration": "ASML is already selling its next monopoly wave: High-NA EUV. Moving from zero point three three to zero point five five numerical aperture doubles the ticket price again.",
+      "durationSec": 10.7,
+      "accent": "green",
+      "source": "Industry Lithography Pricing Estimates (Illustrative Midpoints)",
+      "sfx": "whoosh"
+    },
+    {
+      "id": "act5-anamorphic-quote",
+      "type": "newspaper-quote",
+      "publication": "OPTICS ENGINEERING BRIEF",
+      "dateLabel": "HIGH-NA · EXE SERIES",
+      "headline": "Stretching Light Differently on Two Axes",
+      "quote": "To fit massive High-NA lenses without redesigning every photomask, Zeiss built anamorphic optics that shrink images four times horizontally and eight times vertically.",
+      "highlightText": "shrink images four times horizontally and eight times vertically",
+      "narration": "To cram sharper optics inside the machine, Zeiss bent the rules again—building anamorphic mirrors that shrink patterns four times sideways and eight times vertically in one pass.",
+      "durationSec": 10.8,
+      "accent": "blue",
+      "source": "ASML / Carl Zeiss SMT High-NA Technical Briefings",
+      "sfx": "paper"
+    },
+    {
+      "id": "act5-exe-stat",
+      "type": "kinetic-stat",
+      "label": "Standard EUV Units Recognized (2024)",
+      "value": 42,
+      "prefix": "",
+      "suffix": " NXE",
+      "decimals": 0,
+      "caption": "Plus ASML’s very first 2 High-NA EXE:5000 systems recognized in 2024 revenue.",
+      "comparisonPct": 76,
+      "comparisonLabel": "Followed by EXE:5200B shipments in 2025",
+      "narration": "In twenty twenty-four, ASML recognized forty-two standard EUV systems plus its first two High-NA EXE machines. By twenty twenty-five, next-generation EXE-fifty-two-hundred units were already shipping.",
+      "durationSec": 10.7,
+      "accent": "gold",
+      "source": "ASML 2024 & 2025 Annual Reports",
+      "sfx": "whoosh"
+    },
+    {
+      "id": "act5-intel-tsmc-split",
+      "type": "split-compare",
+      "title": "Two Wildly Different High-NA Bets",
+      "leftTitle": "Intel Foundry",
+      "leftValue": "First Mover",
+      "leftDetail": "Bought early EXE units to leapfrog rivals",
+      "rightTitle": "TSMC Strategy",
+      "rightValue": "Wait & Squeeze",
+      "rightDetail": "Maximizes NXE:3800E cost efficiency first",
+      "narration": "Even the titans disagree on timing. Intel rushed to install High-NA early, hoping to reclaim manufacturing glory—while TSMC squeezed extra profit from existing EUV tools first.",
+      "durationSec": 10.6,
+      "accent": "blue",
+      "source": "Intel Foundry & TSMC Executive Earnings Commentary",
+      "sfx": "click"
+    },
+    {
+      "id": "act5-hbm-phone",
+      "type": "phone-mockup",
+      "appName": "AI INFRASTRUCTURE DEMAND",
+      "badge": "NEW BUYER WAVE",
+      "headline": "Memory Joins the EUV Club",
+      "priceTag": "HBM3E / HBM4",
+      "subline": "AI GPUs starve for high-bandwidth memory, pulling DRAM giants into EUV orders.",
+      "alertText": "SK hynix, Samsung, and Micron add a second massive demand pillar beyond CPUs.",
+      "narration": "Artificial intelligence also opened a surprise second revenue stream. High-bandwidth memory chips stacked beside Nvidia GPUs now demand EUV layers—bringing DRAM giants directly into the queue.",
+      "durationSec": 10.6,
+      "accent": "green",
+      "source": "ASML / Memory Maker Capital Expenditure Disclosures",
+      "sfx": "click"
+    },
+    {
+      "id": "act5-2025-sales-split",
+      "type": "split-compare",
+      "title": "Inside ASML’s €32.7B Year (2025)",
+      "leftTitle": "New System Sales",
+      "leftValue": "€24.5B",
+      "leftDetail": "Driven by AI logic & memory upgrades",
+      "rightTitle": "Installed Base",
+      "rightValue": "€8.2B",
+      "rightDetail": "Up 26% YoY from service & field options",
+      "narration": "Look inside ASML’s twenty twenty-five ledger: twenty-four point five billion euros in new machines, plus eight point two billion in upgrades and service—up fifteen point six percent.",
+      "durationSec": 10.8,
+      "accent": "gold",
+      "source": "ASML 2025 Full-Year Financial Release",
+      "sfx": "whoosh"
+    },
+    {
+      "id": "act5-transistor-stat",
+      "type": "kinetic-stat",
+      "label": "Feature Print Width on High-NA",
+      "value": 8,
+      "prefix": "~",
+      "suffix": " nm",
+      "decimals": 0,
+      "caption": "1.7x smaller transistors and nearly 3x higher density vs standard 0.33 NA EUV.",
+      "comparisonPct": 94,
+      "comparisonLabel": "Approaching a few dozen silicon atoms wide",
+      "narration": "High-NA prints lines roughly eight nanometers wide—shrinking transistor density nearly threefold without complex double exposures. At that scale, engineers are counting individual rows of silicon atoms.",
+      "durationSec": 10.5,
+      "accent": "blue",
+      "source": "ASML High-NA EUV Roadmap Specifications",
+      "sfx": "sub-boom"
+    },
+    {
+      "id": "act5-risk-quote",
+      "type": "newspaper-quote",
+      "publication": "FINANCIAL ANALYST NOTE",
+      "dateLabel": "MONOPOLY RISKS",
+      "headline": "The Hidden Vulnerability of Being Priceless",
+      "quote": "ASML faces zero credible lithography competitors, yet its earnings swing sharply whenever just two or three giant customers pause factory capital spending for a single year.",
+      "highlightText": "just two or three giant customers pause factory capital spending",
+      "narration": "Having only three leading-edge buyers cuts both ways. ASML faces no competitor on earth—yet when Intel or Samsung pauses spending, billions in bookings can vanish temporarily.",
+      "durationSec": 10.6,
+      "accent": "red",
+      "source": "Semiconductor Equipment Equity Research Synthesis",
+      "sfx": "paper"
+    },
+    {
+      "id": "act5-hyperna-chart",
+      "type": "animated-chart",
+      "chartType": "line",
+      "title": "Evolution of Lithography Numerical Aperture",
+      "unitPrefix": "",
+      "unitSuffix": " NA",
+      "callout": "0.75 NA Next?",
+      "data": [
+        {
+          "label": "Early EUV",
+          "value": 0.25
+        },
+        {
+          "label": "Standard EUV",
+          "value": 0.33
+        },
+        {
+          "label": "High-NA EUV",
+          "value": 0.55,
+          "highlight": true
+        },
+        {
+          "label": "Hyper-NA*",
+          "value": 0.75
+        }
+      ],
+      "narration": "And Veldhoven is already drawing blueprints for twenty thirty and beyond: Hyper-NA optics at zero point seven five aperture, pushing machines well past half a billion dollars.",
+      "durationSec": 10.5,
+      "accent": "gold",
+      "source": "ASML / IMEC Long-Term Lithography Roadmap (*Concept)",
+      "sfx": "whoosh"
+    },
+    {
+      "id": "act5-power-stat",
+      "type": "kinetic-stat",
+      "label": "Electricity Draw Per High-NA Fab Tool",
+      "value": 1,
+      "prefix": "> ",
+      "suffix": " MW",
+      "decimals": 0,
+      "caption": "Continuous megawatt-scale draw powering tin lasers, vacuum pumps, and cooling.",
+      "comparisonPct": 82,
+      "comparisonLabel": "Roughly enough power for hundreds of homes",
+      "narration": "Every single EUV scanner gulps over a megawatt of nonstop electricity just to fight vacuum loss, cool mirrors, and fire lasers—turning silicon manufacturing into an energy race.",
+      "durationSec": 10.2,
+      "accent": "red",
+      "source": "ASML Sustainability / Fab Power Estimates (Illustrative)",
+      "sfx": "whoosh"
+    },
+    {
+      "id": "act5-energy-map",
+      "type": "world-map",
+      "title": "New Hubs Competing for Chip Sovereignty",
+      "subtitle": "US, Europe, Taiwan, South Korea, and Japan battle to power AI fabs",
+      "highlightCountries": [
+        "840",
+        "528",
+        "158",
+        "410",
+        "392"
+      ],
+      "marker": {
+        "lon": 127,
+        "lat": 37.5,
+        "label": "SEOUL · MEMORY HUB"
+      },
+      "narration": "Over the next decade, countries will spend hundreds of billions chasing silicon independence—yet almost every path to sovereign AI still runs straight through one Dutch postcode.",
+      "durationSec": 10.4,
+      "accent": "green",
+      "source": "Global Semiconductor Subsidy Trackers",
+      "sfx": "whoosh"
+    },
+    {
+      "id": "act5-economics-split",
+      "type": "split-compare",
+      "title": "The Ultimate Question for Moore’s Law",
+      "leftTitle": "Atomic Wall",
+      "leftValue": "Economics",
+      "leftDetail": "Tool cost threatens to outgrow chip savings",
+      "rightTitle": "Pivot Path",
+      "rightValue": "3D Stacking",
+      "rightDetail": "Chiplets, backside power & glass packaging",
+      "narration": "Notice the irony: Moore’s Law might not die from physics alone—it might slow because machines cost too much, forcing engineers toward clever three-dimensional chip stacking instead.",
+      "durationSec": 10.5,
+      "accent": "blue",
+      "source": "IEEE / Semiconductor Packaging Industry Outlook",
+      "sfx": "click"
+    },
+    {
+      "id": "act5-ledger-phone",
+      "type": "phone-mockup",
+      "appName": "THE HIDDEN LEDGER",
+      "badge": "CORE LESSON",
+      "headline": "Own the Faucet, Not the Brand",
+      "priceTag": "100% Share",
+      "subline": "Consumers worship logos on boxes. Investors watch the invisible toolmakers underneath.",
+      "alertText": "Every AI boom pays a mandatory toll to Veldhoven before a single chip ships.",
+      "narration": "Here is the real hidden ledger: everyone argues whether Apple, Nvidia, or Google wins the AI race. Meanwhile, ASML quietly charges every single contender a toll first.",
+      "durationSec": 10.7,
+      "accent": "gold",
+      "sfx": "click"
+    },
+    {
+      "id": "act5-mix-chart",
+      "type": "animated-chart",
+      "chartType": "bar",
+      "title": "ASML Revenue Engine: Systems vs. Service (€B)",
+      "unitPrefix": "€",
+      "unitSuffix": "B",
+      "callout": "Service Up 26%",
+      "data": [
+        {
+          "label": "2024 Systems",
+          "value": 21.8
+        },
+        {
+          "label": "2024 Service",
+          "value": 6.5
+        },
+        {
+          "label": "2025 Systems",
+          "value": 24.5,
+          "highlight": true
+        },
+        {
+          "label": "2025 Service",
+          "value": 8.2,
+          "highlight": true
+        }
+      ],
+      "narration": "Look at that compounding engine: system sales jumped to twenty-four point five billion euros in twenty twenty-five, while high-margin installed-base service leaped twenty-six percent higher simultaneously.",
+      "durationSec": 10.9,
+      "accent": "green",
+      "source": "ASML 2024 & 2025 Full-Year Financial Releases",
+      "sfx": "whoosh"
+    },
+    {
+      "id": "epilogue-split",
+      "type": "split-compare",
+      "title": "The Razor-Thin Global Bargain",
+      "leftTitle": "One Dutch Town",
+      "leftValue": "Veldhoven",
+      "leftDetail": "Designs & builds the sole printing press",
+      "rightTitle": "One Asian Island",
+      "rightValue": "Taiwan",
+      "rightDetail": "Turns blank sand into global intelligence",
+      "narration": "Step back and appreciate the gamble: modern prosperity rides on one quiet town designing the press, one vulnerable island stamping the silicon, and zero backup plan.",
+      "durationSec": 10.4,
+      "accent": "gold",
+      "source": "Semiconductor Industry Association / BCG Supply Chain Report",
+      "sfx": "click"
+    },
+    {
+      "id": "epilogue-quote",
+      "type": "newspaper-quote",
+      "publication": "THE HIDDEN LEDGER",
+      "dateLabel": "EPISODE 02 SUMMARY",
+      "headline": "The Most Valuable Bottleneck on Earth",
+      "quote": "True monopoly power rarely announces itself on billboards; it hides deep inside specialized supply chains where walking away means falling decades behind everyone else.",
+      "highlightText": "walking away means falling decades behind everyone else",
+      "narration": "True monopolies rarely buy billboards. They tuck themselves inside deep industrial bottlenecks where nobody can afford to replace them—and where walking away means stepping backward decades.",
+      "durationSec": 10.4,
+      "accent": "blue",
+      "source": "The Hidden Ledger Editorial",
+      "sfx": "paper"
+    },
+    {
+      "id": "outro-bridge",
+      "type": "hook-title",
+      "kicker": "NEXT ON THE HIDDEN LEDGER",
+      "headline": "Every Empire Has a Bottleneck.",
+      "subheadline": "Up next: Why every modern airport is secretly engineered to empty your wallet.",
+      "narration": "ASML hid a monopoly inside microchips. Next, discover why every modern airport traps you inside a winding luxury mall before you ever reach your boarding gate.",
+      "durationSec": 10.6,
+      "accent": "gold",
+      "sfx": "sub-boom"
+    }
+  ]
+}

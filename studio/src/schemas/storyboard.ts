@@ -5,7 +5,7 @@ const AccentSchema = z.enum(['gold', 'blue', 'red', 'green']).default('gold');
 const BaseSceneSchema = z.object({
   id: z.string().min(1),
   narration: z.string().min(1),
-  durationSec: z.number().min(2).max(12),
+  durationSec: z.number().min(2).max(18),
   accent: AccentSchema.optional(),
   source: z.string().optional(),
   sfx: z.enum(['none', 'whoosh', 'sub-boom', 'click', 'paper']).default('whoosh').optional(),

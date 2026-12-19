@@ -99,36 +99,38 @@ export const SceneWrapper: React.FC<SceneWrapperProps> = ({
           </span>
         </div>
 
-        <div
-          style={{
-            display: 'flex',
-            alignItems: 'center',
-            gap: 14,
-          }}
-        >
+        {isShort && (
           <div
             style={{
-              height: 2,
-              width: isShort ? 52 : 90,
-              background: `linear-gradient(90deg, transparent, ${COLORS.gold})`,
-            }}
-          />
-          <span
-            style={{
-              fontFamily: FONTS.mono,
-              fontSize: isShort ? 20 : 16,
-              fontWeight: 700,
-              color: COLORS.gold,
-              letterSpacing: 1.5,
-              padding: '4px 12px',
-              borderRadius: 999,
-              border: `1px solid ${COLORS.borderGold}`,
-              backgroundColor: 'rgba(11,15,25,0.65)',
+              display: 'flex',
+              alignItems: 'center',
+              gap: 14,
             }}
           >
-            {counterLabel}
-          </span>
-        </div>
+            <div
+              style={{
+                height: 2,
+                width: 52,
+                background: `linear-gradient(90deg, transparent, ${COLORS.gold})`,
+              }}
+            />
+            <span
+              style={{
+                fontFamily: FONTS.mono,
+                fontSize: 20,
+                fontWeight: 700,
+                color: COLORS.gold,
+                letterSpacing: 1.5,
+                padding: '4px 12px',
+                borderRadius: 999,
+                border: `1px solid ${COLORS.borderGold}`,
+                backgroundColor: 'rgba(11,15,25,0.65)',
+              }}
+            >
+              {counterLabel}
+            </span>
+          </div>
+        )}
       </div>
 
       {/* Main content with continuous cinema camera drift */}

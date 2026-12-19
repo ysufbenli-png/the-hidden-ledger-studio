@@ -1,0 +1,1620 @@
+{
+  "id": "ep10-longform",
+  "title": "Who Actually Pays for Your Credit Card Cashback?",
+  "format": "longform",
+  "fps": 30,
+  "voice": "am_michael",
+  "showCaptions": true,
+  "seriesLabel": "THE HIDDEN LEDGER",
+  "scenes": [
+    {
+      "id": "cold-open-title",
+      "type": "hook-title",
+      "kicker": "DOCUMENTARY · EPISODE 10",
+      "headline": "Who Actually Pays for Your Credit Card Cashback?",
+      "subheadline": "Every two-percent reward feels like free money from a generous bank — until you trace where the cash leaves the register.",
+      "narration": "Two percent cashback feels like free money from a generous bank. Yet someone else quietly funded that reward at the exact same checkout line.",
+      "durationSec": 10.5,
+      "accent": "gold",
+      "sfx": "sub-boom"
+    },
+    {
+      "id": "cold-open-stat",
+      "type": "kinetic-stat",
+      "label": "U.S. Merchant Card Fees (2024)",
+      "value": 187.2,
+      "prefix": "$",
+      "suffix": "B",
+      "decimals": 1,
+      "caption": "Total processing fees paid by U.S. merchants in 2024 to accept credit, debit, and prepaid card payments.",
+      "comparisonPct": 79,
+      "comparisonLabel": "Share generated strictly by credit cards ($148.5B)",
+      "narration": "In twenty twenty-four alone, American merchants paid one hundred eighty-seven point two billion dollars in card fees. Nearly four-fifths came strictly from credit cards.",
+      "durationSec": 10.7,
+      "accent": "gold",
+      "source": "The Nilson Report (2024 U.S. Card Processing Fees)",
+      "sfx": "whoosh"
+    },
+    {
+      "id": "cold-open-split",
+      "type": "split-compare",
+      "title": "One $100 Checkout. Two Different Ledgers.",
+      "leftTitle": "What You See",
+      "leftValue": "+$2.00",
+      "leftDetail": "Cashback deposited into your app",
+      "rightTitle": "What Store Loses",
+      "rightValue": "-$2.20",
+      "rightDetail": "Illustrative swipe toll absorbed at sale",
+      "narration": "Tap for a hundred dollars of groceries and you pocket two dollars back. Before paying staff, lights, or rent, the grocer quietly surrenders roughly two-twenty.",
+      "durationSec": 10.7,
+      "accent": "red",
+      "source": "Illustrative example based on average rewards credit interchange",
+      "sfx": "click"
+    },
+    {
+      "id": "cold-open-map",
+      "type": "world-map",
+      "title": "Two Worlds of Card Tolls",
+      "subtitle": "Uncapped U.S. interchange versus legally capped European, British, and Australian fee ceilings.",
+      "highlightCountries": [
+        "840",
+        "826",
+        "276",
+        "250",
+        "036"
+      ],
+      "marker": {
+        "lon": -98.5,
+        "lat": 39.8,
+        "label": "Uncapped U.S. Credit Fees"
+      },
+      "narration": "That hidden toll is not natural law. Europe, Britain, and Australia crushed swipe fees by statute, leaving America nearly alone with sky-high credit card rewards.",
+      "durationSec": 10.8,
+      "accent": "blue",
+      "source": "EU Regulation 2015/751; RBA; U.S. Nilson Report",
+      "sfx": "whoosh"
+    },
+    {
+      "id": "cold-open-quote",
+      "type": "newspaper-quote",
+      "publication": "THE HIDDEN LEDGER · THESIS",
+      "dateLabel": "INVESTIGATION",
+      "headline": "The Price Tag You Never Read",
+      "quote": "Every airport lounge pass, free hotel night, and glowing metal card rests on a private tax quietly embedded inside everyday retail prices.",
+      "highlightText": "a private tax quietly embedded inside everyday retail prices",
+      "narration": "Trace that swipe from a diner to Wall Street vaults, and a stark truth emerges. Your cashback is not generosity — it is a tax hidden in prices.",
+      "durationSec": 10.9,
+      "accent": "gold",
+      "source": "Editorial summary of Federal Reserve & merchant fee research",
+      "sfx": "paper"
+    },
+    {
+      "id": "act1-card",
+      "type": "chapter-card",
+      "chapterNumber": "ACT I",
+      "title": "The Ghost Toll on Every Tap",
+      "subtitle": "Inside the 1.4 seconds between beep and approved.",
+      "narration": "Act one: the ghost toll inside every tap.",
+      "durationSec": 5,
+      "accent": "gold",
+      "sfx": "whoosh"
+    },
+    {
+      "id": "act1-terminal-phone",
+      "type": "phone-mockup",
+      "appName": "MERCHANT TERMINAL",
+      "badge": "APPROVED · 1.4 SEC",
+      "headline": "Sale Total: $100.00",
+      "priceTag": "Store Nets ~$97.80",
+      "subline": "Four middlemen split the difference before funds reach the store account.",
+      "alertText": "Roughly 80% of the toll flows straight to your card-issuing bank.",
+      "narration": "When a terminal beeps approved, money never teleports straight across. In under two seconds, four separate institutions authenticate, route, insure, and quietly tax that single tap.",
+      "durationSec": 10.7,
+      "accent": "blue",
+      "source": "Illustrative four-party card transaction breakdown",
+      "sfx": "click"
+    },
+    {
+      "id": "act1-fee-layers-chart",
+      "type": "animated-chart",
+      "chartType": "bar",
+      "title": "Anatomy of an Illustrative $2.35 Credit Card Fee",
+      "unitPrefix": "$",
+      "unitSuffix": "",
+      "callout": "Issuer Takes Most",
+      "data": [
+        {
+          "label": "Issuing Bank",
+          "value": 1.9,
+          "highlight": true
+        },
+        {
+          "label": "Card Network",
+          "value": 0.15,
+          "highlight": false
+        },
+        {
+          "label": "Acquirer / Tech",
+          "value": 0.3,
+          "highlight": false
+        }
+      ],
+      "narration": "The card networks keep a sliver for running wires. Processors take another slice. The giant cut — interchange — flows straight to your card’s issuing bank.",
+      "durationSec": 10.5,
+      "accent": "gold",
+      "source": "Illustrative breakdown of a $100 rewards credit card swipe",
+      "sfx": "whoosh"
+    },
+    {
+      "id": "act1-nilson-credit-split",
+      "type": "split-compare",
+      "title": "2024 U.S. Card Processing Fees ($187.2B Total)",
+      "leftTitle": "Debit & Prepaid",
+      "leftValue": "$38.7B",
+      "leftDetail": "Lower regulated fees on big banks",
+      "rightTitle": "Credit Cards",
+      "rightValue": "$148.5B",
+      "rightDetail": "Up 9.3% vs. 2023; fuels card rewards",
+      "narration": "The Nilson Report tracks this bill every year. In twenty twenty-four, debit cost thirty-eight point seven billion dollars. Credit cards drained one hundred forty-eight point five billion.",
+      "durationSec": 10.9,
+      "accent": "red",
+      "source": "The Nilson Report (2024 U.S. Card Processing Fees)",
+      "sfx": "click"
+    },
+    {
+      "id": "act1-avg-per-100",
+      "type": "kinetic-stat",
+      "label": "Average Merchant Fee per $100 of Card Sales (2024)",
+      "value": 1.57,
+      "prefix": "$",
+      "suffix": "",
+      "decimals": 2,
+      "caption": "Blended across low-fee debit and high-fee premium credit cards in the United States.",
+      "narration": "Across every plastic card in America, merchants paid one dollar fifty-seven per hundred sold. Strip out debit, and premium credit fees climb dramatically higher.",
+      "durationSec": 10.6,
+      "accent": "gold",
+      "source": "The Nilson Report (2024 U.S. Card Processing Fees)",
+      "sfx": "whoosh"
+    },
+    {
+      "id": "act1-visa-mc-quote",
+      "type": "newspaper-quote",
+      "publication": "MERCHANTS PAYMENTS COALITION",
+      "dateLabel": "2024 NILSON DATA ANALYSIS",
+      "headline": "Two Networks Capture the Lion’s Share",
+      "quote": "Visa and Mastercard credit cards alone generated $111.2 billion in U.S. merchant processing fees during 2024, eclipsing the combined profits of many major industries.",
+      "highlightText": "$111.2 billion in U.S. merchant processing fees during 2024",
+      "narration": "Narrow strictly to Visa and Mastercard credit cards, and those two networks alone generated one hundred eleven point two billion dollars in annual American swipe fees.",
+      "durationSec": 10.8,
+      "accent": "red",
+      "source": "The Nilson Report via Merchants Payments Coalition (2024 data)",
+      "sfx": "paper"
+    },
+    {
+      "id": "act1-tier-chart",
+      "type": "animated-chart",
+      "chartType": "bar",
+      "title": "Why Metal Cards Cost Merchants More (Illustrative %)",
+      "unitPrefix": "",
+      "unitSuffix": "%",
+      "callout": "Rewards Priced Higher",
+      "data": [
+        {
+          "label": "Regulated Debit",
+          "value": 0.25,
+          "highlight": false
+        },
+        {
+          "label": "Basic Credit",
+          "value": 1.65,
+          "highlight": false
+        },
+        {
+          "label": "Rewards Credit",
+          "value": 2.3,
+          "highlight": true
+        },
+        {
+          "label": "Ultra-Premium",
+          "value": 3.1,
+          "highlight": true
+        }
+      ],
+      "narration": "Not all plastic tolls equally. Regulated debit costs fractions of a percent, while heavy ultra-premium metal travel cards quietly extract three percent or even more.",
+      "durationSec": 10.5,
+      "accent": "blue",
+      "source": "Illustrative tier comparison based on published U.S. network schedules",
+      "sfx": "whoosh"
+    },
+    {
+      "id": "act1-grocery-margin-split",
+      "type": "split-compare",
+      "title": "The Grocer’s Razor-Thin Equation",
+      "leftTitle": "Net Profit Margin",
+      "leftValue": "~1.5–2.5%",
+      "leftDetail": "Typical U.S. supermarket earnings",
+      "rightTitle": "Premium Swipe Fee",
+      "rightValue": "~2.2–3.0%",
+      "rightDetail": "Card toll can rival net profit",
+      "narration": "Picture a supermarket surviving on two percent net profit. When shoppers swipe metal rewards cards, banks literally collect more on that basket than the grocer keeps.",
+      "durationSec": 10.6,
+      "accent": "red",
+      "source": "Food Industry Association (FMI) benchmarks; illustrative card rate",
+      "sfx": "click"
+    },
+    {
+      "id": "act1-why-accept-quote",
+      "type": "newspaper-quote",
+      "publication": "NETWORK OPERATING RULES",
+      "dateLabel": "HONOR ALL CARDS DOCTRINE",
+      "headline": "All or Nothing at the Register",
+      "quote": "Under network Honor All Cards rules, a merchant that accepts a basic low-fee card on a network must also accept its costliest premium rewards cards.",
+      "highlightText": "must also accept its costliest premium rewards cards",
+      "narration": "Why can’t stores refuse pricey cards? Honor All Cards rules bind them tight. Accept one basic Visa card, and you must accept every expensive titanium card too.",
+      "durationSec": 10.7,
+      "accent": "gold",
+      "source": "Visa & Mastercard Merchant Rules (public regulatory summaries)",
+      "sfx": "paper"
+    },
+    {
+      "id": "act1-anti-steering-phone",
+      "type": "phone-mockup",
+      "appName": "CHECKOUT RULEBOOK",
+      "badge": "STEERING RESTRICTED",
+      "headline": "Can the Cashier Suggest Debit?",
+      "priceTag": "Same Shelf Price",
+      "subline": "Historical anti-steering limits discouraged merchants from discounting cheaper payment rails.",
+      "alertText": "Result: customers rarely see the fee difference at checkout.",
+      "narration": "For decades, anti-steering clauses and state surcharge laws hid fee differences completely. Shoppers rarely saw cheaper cash prices, so everyone rationally reached for shiny points.",
+      "durationSec": 10.4,
+      "accent": "blue",
+      "source": "U.S. Department of Justice & merchant litigation summaries",
+      "sfx": "click"
+    },
+    {
+      "id": "act1-household-burden-stat",
+      "type": "kinetic-stat",
+      "label": "Illustrative Annual Fee Load per U.S. Household",
+      "value": 1400,
+      "prefix": "$",
+      "suffix": "+",
+      "decimals": 0,
+      "caption": "$187.2B in 2024 card fees divided across roughly 131M U.S. households (~$1,429 gross average, illustrative).",
+      "narration": "Split one hundred eighty-seven billion dollars across roughly one hundred thirty-one million households, and hidden tolls top fourteen hundred dollars annually — baked straight into prices.",
+      "durationSec": 10.8,
+      "accent": "red",
+      "source": "Illustrative ratio: Nilson Report 2024 / U.S. Census households",
+      "sfx": "sub-boom"
+    },
+    {
+      "id": "act1-fee-growth-chart",
+      "type": "animated-chart",
+      "chartType": "line",
+      "title": "U.S. Credit & Debit Merchant Fees Trajectory ($B)",
+      "unitPrefix": "$",
+      "unitSuffix": "B",
+      "callout": "Relentless Climb",
+      "data": [
+        {
+          "label": "2019",
+          "value": 116.4,
+          "highlight": false
+        },
+        {
+          "label": "2020",
+          "value": 110.3,
+          "highlight": false
+        },
+        {
+          "label": "2021",
+          "value": 137.8,
+          "highlight": false
+        },
+        {
+          "label": "2022",
+          "value": 160.7,
+          "highlight": false
+        },
+        {
+          "label": "2023",
+          "value": 172,
+          "highlight": false
+        },
+        {
+          "label": "2024",
+          "value": 187.2,
+          "highlight": true
+        }
+      ],
+      "narration": "Inflation made this toll self-expanding. Because swipe fees run on percentages, whenever eggs and airfare double in price, bank interchange automatically jumps right alongside them.",
+      "durationSec": 10.5,
+      "accent": "gold",
+      "source": "The Nilson Report annual U.S. merchant processing fee releases (2019–2024)",
+      "sfx": "whoosh"
+    },
+    {
+      "id": "act1-small-biz-split",
+      "type": "split-compare",
+      "title": "Who Feels the Percentage Tax Hardest?",
+      "leftTitle": "Giant Big-Box Chain",
+      "leftValue": "Negotiates",
+      "leftDetail": "Leverage to demand custom fee discounts",
+      "rightTitle": "Corner Coffee Shop",
+      "rightValue": "Pays Full Rate",
+      "rightDetail": "Stuck on flat 2.6% + 10¢–30¢ pricing",
+      "narration": "Worse still, the fee structure punishes small shops. Mega-retailers negotiate custom volume discounts, while neighborhood bakeries and mechanics absorb steep flat-rate tolls on every latte sold.",
+      "durationSec": 10.5,
+      "accent": "blue",
+      "source": "Illustrative comparison of enterprise vs. small-merchant processing",
+      "sfx": "click"
+    },
+    {
+      "id": "act1-consumer-illusion-quote",
+      "type": "newspaper-quote",
+      "publication": "ECONOMIC REALITY",
+      "dateLabel": "PASS-THROUGH MECHANICS",
+      "headline": "Costs Always Travel Downstream",
+      "quote": "Businesses do not pay taxes or processing fees out of thin air. When card acceptance costs climb, those costs migrate silently into higher menu and shelf prices.",
+      "highlightText": "migrate silently into higher menu and shelf prices",
+      "narration": "Stores are not charities. Rising acceptance costs leak directly into rent, menus, and online carts. To see why banks built this machine, rewind to nineteen fifty.",
+      "durationSec": 10.7,
+      "accent": "gold",
+      "source": "Summary of retail pass-through economics literature",
+      "sfx": "paper"
+    },
+    {
+      "id": "act1-transition-map",
+      "type": "world-map",
+      "title": "From One Manhattan Diner to Global Rails",
+      "subtitle": "Tracing how a forgotten wallet sparked the most profitable toll network in modern finance.",
+      "highlightCountries": [
+        "840",
+        "124",
+        "826",
+        "276",
+        "392"
+      ],
+      "marker": {
+        "lon": -74,
+        "lat": 40.7,
+        "label": "New York · 1950"
+      },
+      "narration": "One embarrassing Manhattan dinner sparked a network beyond credit itself — turning paper IOUs into a global toll road spanning two hundred countries and territories.",
+      "durationSec": 10.4,
+      "accent": "blue",
+      "source": "Visa & Mastercard corporate histories",
+      "sfx": "whoosh"
+    },
+    {
+      "id": "act2-card",
+      "type": "chapter-card",
+      "chapterNumber": "ACT II",
+      "title": "The Fresno Drop & The Toll Road",
+      "subtitle": "How forgotten wallets and chaotic mailings built a duopoly.",
+      "narration": "Act two: the Fresno Drop and the global toll road.",
+      "durationSec": 5,
+      "accent": "blue",
+      "sfx": "whoosh"
+    },
+    {
+      "id": "act2-diners-quote",
+      "type": "newspaper-quote",
+      "publication": "NEW YORK · 1950",
+      "dateLabel": "MAJOR’S CABIN GRILL",
+      "headline": "The Forgotten Wallet That Invented Plastic",
+      "quote": "After reaching for his wallet and coming up empty at a Manhattan dinner in 1949, businessman Frank McNamara returned in 1950 with cardboard Diners Club cards.",
+      "highlightText": "cardboard Diners Club cards",
+      "narration": "In nineteen forty-nine, Frank McNamara forgot his wallet at dinner. Humiliated, he launched Diners Club in nineteen fifty using cardboard cards accepted across fourteen Manhattan restaurants.",
+      "durationSec": 10.6,
+      "accent": "gold",
+      "source": "Diners Club / Federal Reserve History historical records",
+      "sfx": "paper"
+    },
+    {
+      "id": "act2-diners-split",
+      "type": "split-compare",
+      "title": "The First Charge Card Cut (1950)",
+      "leftTitle": "Diner Fee",
+      "leftValue": "$3/yr",
+      "leftDetail": "Modest annual membership charge",
+      "rightTitle": "Restaurant Fee",
+      "rightValue": "7%",
+      "rightDetail": "Charged for bringing wealthier diners",
+      "narration": "Notice who paid right from day one. Diners Club billed members a tiny yearly fee, while charging participating restaurants seven percent of every check to welcome wealthier patrons.",
+      "durationSec": 10.4,
+      "accent": "red",
+      "source": "Historical Diners Club merchant fee accounts",
+      "sfx": "click"
+    },
+    {
+      "id": "act2-fresno-stat",
+      "type": "kinetic-stat",
+      "label": "Unsolicited BankAmericards Mailed in Fresno (1958)",
+      "value": 60000,
+      "prefix": "",
+      "suffix": " cards",
+      "decimals": 0,
+      "caption": "Bank of America’s famous \"Fresno Drop\" solved the chicken-and-egg problem overnight.",
+      "narration": "Then Bank of America used pure brute force. In September nineteen fifty-eight, it dropped sixty thousand unsolicited BankAmericards into Fresno mailboxes on one astonishing morning.",
+      "durationSec": 10.5,
+      "accent": "gold",
+      "source": "Bank of America / Dee Hock historical accounts (1958)",
+      "sfx": "sub-boom"
+    },
+    {
+      "id": "act2-fresno-quote",
+      "type": "newspaper-quote",
+      "publication": "BANKING HISTORY",
+      "dateLabel": "1958–1959",
+      "headline": "Chaos, Fraud, and a $20 Million Lesson",
+      "quote": "Delinquency rates soared to 22% as stolen cards and unvetted borrowers triggered roughly $20 million in early losses before the bank figured out credit scoring.",
+      "highlightText": "Delinquency rates soared to 22%",
+      "narration": "Chaos followed immediately. Delinquencies hit twenty-two percent, thieves raided mailboxes, and losses topped twenty million dollars. Still, the habit stuck — launching America’s revolving credit boom.",
+      "durationSec": 10.7,
+      "accent": "red",
+      "source": "Joe Nocera, A Piece of the Action; historical banking records",
+      "sfx": "paper"
+    },
+    {
+      "id": "act2-dee-hock-phone",
+      "type": "phone-mockup",
+      "appName": "NATIONAL BANKAMERICARD INC.",
+      "badge": "FOUNDED 1970",
+      "headline": "Renamed VISA in 1976",
+      "priceTag": "Open Bank Alliance",
+      "subline": "Dee Hock turned competing banks into a shared clearing cooperative.",
+      "alertText": "Same year competitors consolidated as Interbank / Master Charge.",
+      "narration": "When rival banks clashed over licensing, manager Dee Hock rebuilt the entire network as a cooperative. In nineteen seventy-six, BankAmericard became one passport-friendly word: Visa.",
+      "durationSec": 10.5,
+      "accent": "blue",
+      "source": "Visa Inc. corporate history; Dee Hock, Birth of the Chaordic Age",
+      "sfx": "click"
+    },
+    {
+      "id": "act2-interchange-invention-split",
+      "type": "split-compare",
+      "title": "The Genius of Balancing Two Sides",
+      "leftTitle": "Issuing Banks",
+      "leftValue": "Take Risk",
+      "leftDetail": "Lend money, cover fraud, market cards",
+      "rightTitle": "Interchange Fee",
+      "rightValue": "The Glue",
+      "rightDetail": "Reimburses issuers from merchant sales",
+      "narration": "Here was the real masterstroke. Instead of separate store negotiations, networks centrally set interchange paid to issuing banks — turning every swipe into an automatic bounty.",
+      "durationSec": 10.6,
+      "accent": "gold",
+      "source": "Federal Reserve Board interchange fee background papers",
+      "sfx": "click"
+    },
+    {
+      "id": "act2-ipo-chart",
+      "type": "animated-chart",
+      "chartType": "bar",
+      "title": "When the Toll Roads Went Public ($B Raised)",
+      "unitPrefix": "$",
+      "unitSuffix": "B",
+      "callout": "Visa 2008 IPO: $17.9B",
+      "data": [
+        {
+          "label": "Mastercard (2006)",
+          "value": 2.4,
+          "highlight": false
+        },
+        {
+          "label": "Visa (2008)",
+          "value": 17.9,
+          "highlight": true
+        }
+      ],
+      "narration": "Banks privately owned both payment networks for decades. Then Mastercard went public in two thousand six, followed by Visa’s seventeen-point-nine-billion-dollar listing in two thousand eight.",
+      "durationSec": 10.6,
+      "accent": "green",
+      "source": "SEC IPO filings (Mastercard 2006; Visa 2008, USD billions)",
+      "sfx": "whoosh"
+    },
+    {
+      "id": "act2-margin-stat",
+      "type": "kinetic-stat",
+      "label": "Visa FY2024 Operating Margin (Form 10-K)",
+      "value": 66,
+      "prefix": "~",
+      "suffix": "%",
+      "decimals": 0,
+      "caption": "Asset-light payment networks do not lend money or hold credit default risk on their balance sheet.",
+      "comparisonPct": 66,
+      "comparisonLabel": "Operating income as a share of net revenue",
+      "narration": "Wall Street discovered pure financial alchemy. Unlike banks, Visa and Mastercard lend zero dollars. They simply own the digital turnstiles, printing operating margins past sixty percent.",
+      "durationSec": 10.5,
+      "accent": "green",
+      "source": "Visa Inc. FY2024 Annual Report (Form 10-K)",
+      "sfx": "whoosh"
+    },
+    {
+      "id": "act2-network-vs-bank-split",
+      "type": "split-compare",
+      "title": "Toll Operator vs. Lender (Illustrative Roles)",
+      "leftTitle": "Visa / Mastercard",
+      "leftValue": "Own Rails",
+      "leftDetail": "Zero default risk; fee per transaction",
+      "rightTitle": "Chase / Citi / CapOne",
+      "rightValue": "Issue Cards",
+      "rightDetail": "Earn interchange + APR; bear defaults",
+      "narration": "Picture a toll highway. Visa and Mastercard pave asphalt and tax passing traffic. Chase, Citi, and Capital One sell the cars, earn interchange, and absorb crashes.",
+      "durationSec": 10.6,
+      "accent": "blue",
+      "source": "U.S. payments industry four-party model overview",
+      "sfx": "click"
+    },
+    {
+      "id": "act2-amex-closed-loop",
+      "type": "phone-mockup",
+      "appName": "THREE-PARTY NETWORK",
+      "badge": "CLOSED LOOP",
+      "headline": "American Express Model",
+      "priceTag": "Higher Merchant Rate",
+      "subline": "Acts as both card issuer and payment network simultaneously.",
+      "alertText": "Directly links merchant fees to affluent cardholder spending.",
+      "narration": "American Express built an even simpler shortcut. As a closed-loop network, Amex serves as issuer, network, and processor — charging steeper rates for luxury lounge perks.",
+      "durationSec": 10.5,
+      "accent": "gold",
+      "source": "American Express Form 10-K business model overview",
+      "sfx": "click"
+    },
+    {
+      "id": "act2-miles-arms-race-quote",
+      "type": "newspaper-quote",
+      "publication": "1980s–2010s REWARDS WAR",
+      "dateLabel": "POINTS ESCALATION",
+      "headline": "From Cashback to Metal Status Symbols",
+      "quote": "Beginning with Discover’s 1986 cashback bonus and escalating through airline co-brands and sapphire-blue metal cards, banks turned swipe fees into a fierce consumer arms race.",
+      "highlightText": "Discover’s 1986 cashback bonus",
+      "narration": "Discover introduced cashback in nineteen eighty-six, proving interchange could buy deep loyalty. Airlines followed swiftly. Soon issuers raced to outbid rivals with bigger bonuses and heavier metal.",
+      "durationSec": 10.7,
+      "accent": "gold",
+      "source": "Credit card industry histories (Discover 1986; Chase Sapphire 2016)",
+      "sfx": "paper"
+    },
+    {
+      "id": "act2-sapphire-chart",
+      "type": "animated-chart",
+      "chartType": "bar",
+      "title": "The Rewards Arms Race (Illustrative Earn Rates %)",
+      "unitPrefix": "",
+      "unitSuffix": "%",
+      "callout": "Multiplier Creep",
+      "data": [
+        {
+          "label": "1986 Cashback",
+          "value": 1,
+          "highlight": false
+        },
+        {
+          "label": "2010 Flat Card",
+          "value": 1.5,
+          "highlight": false
+        },
+        {
+          "label": "2014 Flat Standard",
+          "value": 2,
+          "highlight": true
+        },
+        {
+          "label": "2024 Dining/Travel",
+          "value": 4,
+          "highlight": true
+        }
+      ],
+      "narration": "One percent cashback once sounded generous. Today two percent is the baseline, while dining and travel hit four or five percent — piling fresh pressure onto merchant tolls.",
+      "durationSec": 10.6,
+      "accent": "red",
+      "source": "Illustrative historical rewards multiplier progression",
+      "sfx": "whoosh"
+    },
+    {
+      "id": "act2-global-rail-map",
+      "type": "world-map",
+      "title": "Four-Party Rails Across Continents",
+      "subtitle": "Visa and Mastercard dominate cross-border credit card routing across major consumer economies.",
+      "highlightCountries": [
+        "840",
+        "124",
+        "826",
+        "276",
+        "250",
+        "392",
+        "036",
+        "076"
+      ],
+      "marker": {
+        "lon": 139.7,
+        "lat": 35.7,
+        "label": "Global Acceptance Footprint"
+      },
+      "narration": "Cardboard from Manhattan now settles trillions from Toronto to Tokyo. Beneath that seamless tap hides a startling transfer of money most cardholders never once imagine.",
+      "durationSec": 10.4,
+      "accent": "blue",
+      "source": "Visa & Mastercard global network acceptance disclosures",
+      "sfx": "whoosh"
+    },
+    {
+      "id": "act2-bridge-stat",
+      "type": "kinetic-stat",
+      "label": "Global Visa & Mastercard Acceptance Scale",
+      "value": 200,
+      "prefix": "",
+      "suffix": "+ countries",
+      "decimals": 0,
+      "caption": "Combined networks connect billions of cards and over 100 million merchant locations worldwide.",
+      "narration": "Across two hundred countries, plastic made spending effortless. Now open the Federal Reserve’s research — and see exactly who wins and loses inside America’s rewards machine.",
+      "durationSec": 10.6,
+      "accent": "gold",
+      "source": "Visa & Mastercard FY2024 Annual Reports",
+      "sfx": "sub-boom"
+    },
+    {
+      "id": "act3-card",
+      "type": "chapter-card",
+      "chapterNumber": "ACT III",
+      "title": "The Reverse Robin Hood Effect",
+      "subtitle": "How cash shoppers quietly subsidize first-class lounges.",
+      "narration": "Act three: the reverse Robin Hood effect.",
+      "durationSec": 5,
+      "accent": "red",
+      "sfx": "whoosh"
+    },
+    {
+      "id": "act3-boston-fed-quote",
+      "type": "newspaper-quote",
+      "publication": "FEDERAL RESERVE BANK OF BOSTON",
+      "dateLabel": "SCHUH, SHY & STAVINS (2010)",
+      "headline": "Who Gains and Who Loses From Credit Cards?",
+      "quote": "Because merchants generally charge the same retail price regardless of payment method, cash-using households end up transferring significant income to credit-card-using households each year.",
+      "highlightText": "transferring significant income to credit-card-using households",
+      "narration": "In twenty ten, Boston Fed economists published an explosive study titled Who Gains and Who Loses From Credit Card Payments? Their calibration stunned economists and lawmakers alike.",
+      "durationSec": 10.8,
+      "accent": "blue",
+      "source": "Schuh, Shy & Stavins — Federal Reserve Bank of Boston Public Policy Discussion Paper 10-3",
+      "sfx": "paper"
+    },
+    {
+      "id": "act3-cash-vs-card-split",
+      "type": "split-compare",
+      "title": "Annual Cross-Subsidy per Household (Boston Fed)",
+      "leftTitle": "Cash-Using Household",
+      "leftValue": "-$149/yr",
+      "leftDetail": "Average net transfer paid out via prices",
+      "rightTitle": "Card-Using Household",
+      "rightValue": "+$1,133–$1,482",
+      "rightDetail": "Net transfer received (across paper editions)",
+      "narration": "The average cash-using household effectively paid one hundred forty-nine dollars yearly to cardholders, while card households gained between eleven hundred and nearly fifteen hundred dollars.",
+      "durationSec": 10.9,
+      "accent": "red",
+      "source": "Boston Fed Working Paper 10-3 (Schuh, Shy & Stavins, 2010 / revised drafts)",
+      "sfx": "click"
+    },
+    {
+      "id": "act3-uniform-price-phone",
+      "type": "phone-mockup",
+      "appName": "GROCERY CHECKOUT",
+      "badge": "UNIFORM PRICING",
+      "headline": "Cash vs. Premium Card",
+      "priceTag": "Both Pay $100.00",
+      "subline": "Store raises shelf price roughly $1.50–$2.00 on every item to cover blended fees.",
+      "alertText": "Cash buyer pays the markup — receives $0 in rewards.",
+      "narration": "Two shoppers buy identical hundred-dollar grocery carts. The cash buyer pays the built-in fee markup and earns zero. The rewards cardholder walks outside smiling with cashback.",
+      "durationSec": 10.6,
+      "accent": "gold",
+      "source": "Illustrative uniform-pricing example",
+      "sfx": "click"
+    },
+    {
+      "id": "act3-income-skew-chart",
+      "type": "animated-chart",
+      "chartType": "bar",
+      "title": "Illustrative Card Rewards Capture by Income Tier",
+      "unitPrefix": "",
+      "unitSuffix": "%",
+      "callout": "Heavily Skewed",
+      "data": [
+        {
+          "label": "Under $35K",
+          "value": 12,
+          "highlight": false
+        },
+        {
+          "label": "$35K–$75K",
+          "value": 24,
+          "highlight": false
+        },
+        {
+          "label": "$75K–$150K",
+          "value": 31,
+          "highlight": true
+        },
+        {
+          "label": "$150K+",
+          "value": 33,
+          "highlight": true
+        }
+      ],
+      "narration": "Transfers would cancel out if everyone held identical cards. They do not. Higher-income families swipe richer cards, spend more, and capture far bigger cashback payouts.",
+      "durationSec": 10.6,
+      "accent": "red",
+      "source": "Illustrative distribution reflecting Fed Survey of Consumer Finances / Boston Fed patterns",
+      "sfx": "whoosh"
+    },
+    {
+      "id": "act3-unbanked-stat",
+      "type": "kinetic-stat",
+      "label": "U.S. Households Unbanked (FDIC 2023 Survey)",
+      "value": 4.2,
+      "prefix": "",
+      "suffix": "%",
+      "decimals": 1,
+      "caption": "Roughly 5.6 million U.S. households lack a checking or savings account — relying disproportionately on cash.",
+      "narration": "FDIC surveys count four point two percent of American households — five point six million families — without any bank account. Every grocery trip subsidizes someone else’s rewards.",
+      "durationSec": 10.8,
+      "accent": "red",
+      "source": "FDIC National Survey of Unbanked and Underbanked Households (2023)",
+      "sfx": "sub-boom"
+    },
+    {
+      "id": "act3-robin-hood-quote",
+      "type": "newspaper-quote",
+      "publication": "MONETARY POLICY DEBATE",
+      "dateLabel": "REGRESSIVE TRANSFER",
+      "headline": "Robin Hood in Reverse",
+      "quote": "Economists call this regressive cross-subsidy Robin Hood in reverse: everyday families relying on cash and debit quietly help fund airline miles for affluent cardholders.",
+      "highlightText": "Robin Hood in reverse",
+      "narration": "That earned an unforgettable label: Robin Hood in reverse. Instead of helping poorer families, uniform retail pricing quietly funnels dollars straight up the income ladder.",
+      "durationSec": 10.5,
+      "accent": "gold",
+      "source": "Boston Fed / Brookings / policy commentary consensus terminology",
+      "sfx": "paper"
+    },
+    {
+      "id": "act3-airline-card-phone",
+      "type": "phone-mockup",
+      "appName": "CO-BRANDED LOYALTY LOOP",
+      "badge": "MULTI-BILLION DEAL",
+      "headline": "Bank Buys Airline Miles",
+      "priceTag": "Interchange Funds Points",
+      "subline": "Major U.S. airlines earn billions annually selling miles directly to card issuers.",
+      "alertText": "Every swipe at a hardware store prints frequent-flyer currency.",
+      "narration": "Airline loyalty programs tap this exact financial pipeline. Banks spend billions from swipe fees buying frequent-flyer miles, rewarding big spenders on ordinary hardware and coffee runs.",
+      "durationSec": 10.5,
+      "accent": "blue",
+      "source": "U.S. airline SEC Form 10-K co-brand loyalty disclosures",
+      "sfx": "click"
+    },
+    {
+      "id": "act3-two-households-split",
+      "type": "split-compare",
+      "title": "Two Families Spending $40,000/yr (Illustrative)",
+      "leftTitle": "Debit / Cash Family",
+      "leftValue": "$0 Rewards",
+      "leftDetail": "Still pays ~$600–$800 embedded fees",
+      "rightTitle": "2% Cashback Family",
+      "rightValue": "+$800 Back",
+      "rightDetail": "Breaks even against built-in markup",
+      "narration": "Imagine two families spending forty thousand yearly at identical stores. Cash users absorb hidden markups earning nothing. Two-percent cardholders mostly win back their own money.",
+      "durationSec": 10.6,
+      "accent": "gold",
+      "source": "Illustrative household spending comparison",
+      "sfx": "click"
+    },
+    {
+      "id": "act3-illusion-stat",
+      "type": "kinetic-stat",
+      "label": "Net Gain When Shelf Prices Rise 1.8% (Illustrative)",
+      "value": 0.2,
+      "prefix": "+",
+      "suffix": "%",
+      "decimals": 1,
+      "caption": "A 2% cashback card minus ~1.8% embedded retail markup leaves a far smaller real gain than advertised.",
+      "narration": "That exposes cashback’s sharpest illusion. When shelves rise one point eight percent to cover interchange, two percent cashback shrinks closer to zero point two percent real gain.",
+      "durationSec": 10.9,
+      "accent": "red",
+      "source": "Illustrative arithmetic demonstrating price pass-through",
+      "sfx": "whoosh"
+    },
+    {
+      "id": "act3-debit-squeeze-chart",
+      "type": "animated-chart",
+      "chartType": "bar",
+      "title": "Illustrative Payment Mix Across Household Budgets (%)",
+      "unitPrefix": "",
+      "unitSuffix": "%",
+      "callout": "Credit Dominates High Spend",
+      "data": [
+        {
+          "label": "Cash (Low Inc.)",
+          "value": 42,
+          "highlight": true
+        },
+        {
+          "label": "Debit (Low Inc.)",
+          "value": 38,
+          "highlight": false
+        },
+        {
+          "label": "Credit (Low Inc.)",
+          "value": 20,
+          "highlight": false
+        },
+        {
+          "label": "Credit (High Inc.)",
+          "value": 64,
+          "highlight": true
+        }
+      ],
+      "narration": "Payment diaries confirm this split. Lower-income households favor cash and debit to dodge debt, while wealthier households route most everyday spending straight onto credit.",
+      "durationSec": 10.5,
+      "accent": "blue",
+      "source": "Illustrative summary aligned with Federal Reserve Survey of Consumer Payment Choice",
+      "sfx": "whoosh"
+    },
+    {
+      "id": "act3-annual-fee-quote",
+      "type": "newspaper-quote",
+      "publication": "PREMIUM CARD ECONOMICS",
+      "dateLabel": "COUPON-BOOK STRATEGY",
+      "headline": "Annual Fees Buy Exclusive Perks — Not Free Money",
+      "quote": "With flagship travel cards now charging $550 to $695 per year in annual fees, issuers pair interchange revenue with pre-paid credits that many cardholders fail to redeem.",
+      "highlightText": "pre-paid credits that many cardholders fail to redeem",
+      "narration": "Even luxury cardholders rarely beat the house effortlessly. Flagship travel cards charge five-fifty to nearly seven hundred annually, locking perks inside expiring monthly partner credits.",
+      "durationSec": 10.7,
+      "accent": "gold",
+      "source": "Published U.S. premium card fee schedules (2024)",
+      "sfx": "paper"
+    },
+    {
+      "id": "act3-breakage-split",
+      "type": "split-compare",
+      "title": "The Quiet Profit Inside Unused Rewards",
+      "leftTitle": "Points Earned",
+      "leftValue": "Marketed Loud",
+      "leftDetail": "Headline 3×–5× multipliers on ads",
+      "rightTitle": "Points Unredeemed",
+      "rightValue": "Breakage",
+      "rightDetail": "Expired or devalued points lower bank cost",
+      "narration": "Accounting calls unused rewards breakage. Forgotten credits, devalued hotel award charts, and expired vouchers trim bank payouts — widening the gap between slick commercials and reality.",
+      "durationSec": 10.5,
+      "accent": "green",
+      "source": "Loyalty accounting concept (ASC 606 breakage)",
+      "sfx": "click"
+    },
+    {
+      "id": "act3-fed-note-stat",
+      "type": "kinetic-stat",
+      "label": "U.S. Credit Card Rewards Paid Annually (CFPB 2022–2023 Est.)",
+      "value": 40,
+      "prefix": "$",
+      "suffix": "B+",
+      "decimals": 0,
+      "caption": "Consumer Financial Protection Bureau research notes major issuers pay out over $40B per year in rewards.",
+      "narration": "Federal regulators estimate major U.S. issuers pay over forty billion dollars in annual rewards. Yet swipe fees alone do not cover that whole forty-billion-dollar check.",
+      "durationSec": 10.5,
+      "accent": "gold",
+      "source": "CFPB Consumer Credit Card Market Report (2023)",
+      "sfx": "whoosh"
+    },
+    {
+      "id": "act3-act3-to-act4-map",
+      "type": "world-map",
+      "title": "Where the Rest of the Rewards Bill Hides",
+      "subtitle": "Beyond swipe fees sits America’s second funding engine: revolving consumer credit interest.",
+      "highlightCountries": [
+        "840"
+      ],
+      "marker": {
+        "lon": -77,
+        "lat": 38.9,
+        "label": "Fed G.19 · NY Fed Debt Reports"
+      },
+      "narration": "If merchants fund half your cashback, a second, harsher crowd finances the rest — Americans carrying revolving credit balances past twenty-two percent interest.",
+      "durationSec": 10.5,
+      "accent": "red",
+      "source": "Federal Reserve G.19 & NY Fed Household Debt Reports",
+      "sfx": "whoosh"
+    },
+    {
+      "id": "act4-card",
+      "type": "chapter-card",
+      "chapterNumber": "ACT IV",
+      "title": "Revolvers & 22% APR",
+      "subtitle": "How unpaid balances fund the other half of the points machine.",
+      "narration": "Act four: revolvers and twenty-two percent interest.",
+      "durationSec": 5,
+      "accent": "red",
+      "sfx": "whoosh"
+    },
+    {
+      "id": "act4-debt-stat",
+      "type": "kinetic-stat",
+      "label": "U.S. Credit Card Debt (NY Fed, Q4 2024)",
+      "value": 1.21,
+      "prefix": "$",
+      "suffix": "T",
+      "decimals": 2,
+      "caption": "Total revolving credit card balances hit a record $1.21 trillion in the fourth quarter of 2024.",
+      "narration": "By late twenty twenty-four, American credit card debt shattered one point two one trillion dollars — an all-time record tracked by the New York Federal Reserve.",
+      "durationSec": 10.5,
+      "accent": "red",
+      "source": "Federal Reserve Bank of New York (Q4 2024 Household Debt Report)",
+      "sfx": "sub-boom"
+    },
+    {
+      "id": "act4-apr-chart",
+      "type": "animated-chart",
+      "chartType": "line",
+      "title": "2024 U.S. Credit Card APR (Fed G.19, Accounts Assessed Interest)",
+      "unitPrefix": "",
+      "unitSuffix": "%",
+      "callout": "Peak 23.37%",
+      "data": [
+        {
+          "label": "Q1 2024",
+          "value": 22.63,
+          "highlight": false
+        },
+        {
+          "label": "Q2 2024",
+          "value": 22.78,
+          "highlight": false
+        },
+        {
+          "label": "Q3 2024",
+          "value": 23.37,
+          "highlight": true
+        },
+        {
+          "label": "Q4 2024",
+          "value": 22.8,
+          "highlight": false
+        }
+      ],
+      "narration": "Now read the interest rate attached. Federal Reserve data shows accounts actually assessed interest averaged between twenty-two point six and twenty-three point four percent in twenty twenty-four.",
+      "durationSec": 10.9,
+      "accent": "red",
+      "source": "Federal Reserve Board G.19 Consumer Credit Release (2024)",
+      "sfx": "whoosh"
+    },
+    {
+      "id": "act4-transactor-revolver-split",
+      "type": "split-compare",
+      "title": "Two Tribes Inside Every Bank Portfolio",
+      "leftTitle": "Transactors",
+      "leftValue": "Pay in Full",
+      "leftDetail": "Zero APR paid; collect rewards + float",
+      "rightTitle": "Revolvers",
+      "rightValue": "Carry Balance",
+      "rightDetail": "Pay 22%+ APR; drive core bank profit",
+      "narration": "Bankers split cardholders into two camps. Transactors pay monthly in full and pocket perks free. Revolvers carry balances — paying steep interest that fuels portfolio profits.",
+      "durationSec": 10.6,
+      "accent": "gold",
+      "source": "Consumer credit industry & CFPB portfolio terminology",
+      "sfx": "click"
+    },
+    {
+      "id": "act4-all-vs-assessed-quote",
+      "type": "newspaper-quote",
+      "publication": "FEDERAL RESERVE G.19",
+      "dateLabel": "Q4 2024 DATA RELEASE",
+      "headline": "Higher Rates Hit Borrowers Who Revolve",
+      "quote": "In Q4 2024, stated APR across all accounts stood at 21.47%, while accounts actually assessed interest carried an effective rate of 22.80%.",
+      "highlightText": "effective rate of 22.80%",
+      "narration": "Spot the hidden gap inside Fed tables. All accounts averaged twenty-one point five percent, while borrowers actually paying interest faced twenty-two point eight percent effective rates.",
+      "durationSec": 10.8,
+      "accent": "red",
+      "source": "Federal Reserve Board G.19 Consumer Credit Release (Q4 2024)",
+      "sfx": "paper"
+    },
+    {
+      "id": "act4-pain-of-paying-phone",
+      "type": "phone-mockup",
+      "appName": "BEHAVIORAL ECONOMICS",
+      "badge": "PRELEC & LOEWENSTEIN (1998)",
+      "headline": "Decoupling Pain From Spending",
+      "priceTag": "Tap Now · Pay in 30 Days",
+      "subline": "Cash triggers immediate psychological friction; credit pushes the bill weeks away.",
+      "alertText": "Result: card shoppers consistently spend more than cash shoppers.",
+      "narration": "Why carry such punishing rates? Economists Prelec and Loewenstein named it the pain of paying. Handing over cash stings immediately. Plastic delays that sting for weeks.",
+      "durationSec": 10.7,
+      "accent": "blue",
+      "source": "Prelec & Loewenstein (1998), The Red and the Black, Marketing Science",
+      "sfx": "click"
+    },
+    {
+      "id": "act4-min-payment-split",
+      "type": "split-compare",
+      "title": "The Minimum Payment Trap ($5,000 at 22.8% APR)",
+      "leftTitle": "Pay Minimum (~2%–3%)",
+      "leftValue": "Years of Debt",
+      "leftDetail": "Illustrative interest can rival principal",
+      "rightTitle": "Pay in Full",
+      "rightValue": "$0 Interest",
+      "rightDetail": "Only way rewards remain net positive",
+      "narration": "Enter the minimum payment anchor. Seeing a tiny amount due feels merciful. In truth, dragging five thousand dollars across years at twenty-two percent quietly doubles costs.",
+      "durationSec": 10.6,
+      "accent": "red",
+      "source": "Illustrative amortization at 22.8% APR",
+      "sfx": "click"
+    },
+    {
+      "id": "act4-overspend-stat",
+      "type": "kinetic-stat",
+      "label": "Months of Rewards Wiped by One Late Balance (Illustrative)",
+      "value": 11,
+      "prefix": "~",
+      "suffix": " mo",
+      "decimals": 0,
+      "caption": "At 2% cashback vs. ~22.8% APR (~1.9%/month), carrying a balance for a single month nearly erases a full year of rewards.",
+      "narration": "Check the brutal math. Twenty-two point eight percent APR charges nearly one point nine percent monthly. One slip carrying a balance wipes out roughly eleven months of cashback.",
+      "durationSec": 10.9,
+      "accent": "red",
+      "source": "Illustrative arithmetic: 22.8% ÷ 12 ≈ 1.9% monthly vs. 2% flat cashback",
+      "sfx": "sub-boom"
+    },
+    {
+      "id": "act4-interest-fees-chart",
+      "type": "animated-chart",
+      "chartType": "bar",
+      "title": "Where Card Issuer Revenue Really Comes From (Illustrative %)",
+      "unitPrefix": "",
+      "unitSuffix": "%",
+      "callout": "Interest Dominates",
+      "data": [
+        {
+          "label": "Interest Charges",
+          "value": 70,
+          "highlight": true
+        },
+        {
+          "label": "Interchange Fees",
+          "value": 22,
+          "highlight": false
+        },
+        {
+          "label": "Annual / Late Fees",
+          "value": 8,
+          "highlight": false
+        }
+      ],
+      "narration": "Across major portfolios, interest dominates everything — often supplying two-thirds or more of issuer revenue, while swipe fees and late charges fill the smaller remainder.",
+      "durationSec": 10.4,
+      "accent": "gold",
+      "source": "Illustrative mix based on CFPB Consumer Credit Card Market Report findings",
+      "sfx": "whoosh"
+    },
+    {
+      "id": "act4-cfpb-late-fee-quote",
+      "type": "newspaper-quote",
+      "publication": "CFPB MARKET REPORT",
+      "dateLabel": "CONSUMER CREDIT DATA",
+      "headline": "The Real Cross-Subsidy Inside Banks",
+      "quote": "Cardholders who carry revolving balances pay the overwhelming majority of interest and fees, effectively lowering borrowing and reward costs for transactors.",
+      "highlightText": "pay the overwhelming majority of interest and fees",
+      "narration": "A second subsidy therefore runs right inside banks themselves. Struggling revolvers paying steep interest and late fees keep zero-fee cashback lavish for disciplined monthly payers.",
+      "durationSec": 10.6,
+      "accent": "blue",
+      "source": "Summary of CFPB Consumer Credit Card Market Report analyses",
+      "sfx": "paper"
+    },
+    {
+      "id": "act4-points-chasing-phone",
+      "type": "phone-mockup",
+      "appName": "SIGN-UP BONUS ENGINE",
+      "badge": "GAMIFIED TARGET",
+      "headline": "Spend $4,000 in 90 Days",
+      "priceTag": "Unlock 60,000 Points",
+      "subline": "Encourages accelerated purchases to cross arbitrary welcome-bonus thresholds.",
+      "alertText": "Overspending just $300 negates most typical bonus value.",
+      "narration": "Welcome bonuses pour fuel onto psychology. Spend four thousand dollars in ninety days for sixty thousand points. Suddenly shoppers invent purchases they never originally needed.",
+      "durationSec": 10.5,
+      "accent": "gold",
+      "source": "Illustrative sign-up bonus structure from U.S. rewards market",
+      "sfx": "click"
+    },
+    {
+      "id": "act4-chase-margin-split",
+      "type": "split-compare",
+      "title": "Why Banks Happily Advertise 5% Categories",
+      "leftTitle": "Loss Leader",
+      "leftValue": "5% Bonus",
+      "leftDetail": "Quarterly cap limits actual payout",
+      "rightTitle": "Habit Formed",
+      "rightValue": "Top of Wallet",
+      "rightDetail": "Card stays default after cap resets",
+      "narration": "How do issuers afford five-percent rotating categories? Strict quarterly caps minimize cost. The real prize is locking their plastic into your wallet’s default slot permanently.",
+      "durationSec": 10.5,
+      "accent": "green",
+      "source": "Card-issuing marketing economics (top-of-wallet strategy)",
+      "sfx": "click"
+    },
+    {
+      "id": "act4-delinquency-chart",
+      "type": "animated-chart",
+      "chartType": "line",
+      "title": "U.S. Credit Card Balances Climbing Post-Pandemic ($T)",
+      "unitPrefix": "$",
+      "unitSuffix": "T",
+      "callout": "Record $1.21T",
+      "data": [
+        {
+          "label": "Q4 2020",
+          "value": 0.82,
+          "highlight": false
+        },
+        {
+          "label": "Q4 2021",
+          "value": 0.86,
+          "highlight": false
+        },
+        {
+          "label": "Q4 2022",
+          "value": 0.99,
+          "highlight": false
+        },
+        {
+          "label": "Q4 2023",
+          "value": 1.13,
+          "highlight": false
+        },
+        {
+          "label": "Q4 2024",
+          "value": 1.21,
+          "highlight": true
+        }
+      ],
+      "narration": "Balances sprinted from eight hundred twenty billion in late twenty twenty to one point two one trillion by late twenty twenty-four — nearly fifty percent growth in four years.",
+      "durationSec": 10.8,
+      "accent": "red",
+      "source": "Federal Reserve Bank of New York Quarterly Household Debt Reports (2020–2024)",
+      "sfx": "whoosh"
+    },
+    {
+      "id": "act4-two-engines-stat",
+      "type": "kinetic-stat",
+      "label": "Combined Engines Funding Rewards",
+      "value": 2,
+      "prefix": "",
+      "suffix": " tolls",
+      "decimals": 0,
+      "caption": "Engine 1: $148.5B U.S. credit card merchant fees. Engine 2: 22%+ APR paid on revolving balances.",
+      "narration": "Strip away glossy commercials and just two engines remain: merchant swipe fees inside shelf prices, and revolvers paying twenty-two percent interest. Now watch regulators step in.",
+      "durationSec": 10.6,
+      "accent": "gold",
+      "source": "Synthesis of Nilson Report 2024 & Federal Reserve G.19 data",
+      "sfx": "sub-boom"
+    },
+    {
+      "id": "act4-transition-map",
+      "type": "world-map",
+      "title": "One Planet. Wildly Different Rules.",
+      "subtitle": "What happens to card rewards the day governments cap swipe fees by law?",
+      "highlightCountries": [
+        "840",
+        "276",
+        "250",
+        "724",
+        "380",
+        "826",
+        "036"
+      ],
+      "marker": {
+        "lon": 4.4,
+        "lat": 50.8,
+        "label": "Brussels · EU 0.3% Cap"
+      },
+      "narration": "You need not guess what happens under strict fee caps. Europe, Australia, and Britain already ran the experiment — while Washington attempted a half-measure in twenty ten.",
+      "durationSec": 10.6,
+      "accent": "blue",
+      "source": "EU Regulation 2015/751; RBA Australia; Dodd-Frank Durbin Amendment",
+      "sfx": "whoosh"
+    },
+    {
+      "id": "act5-card",
+      "type": "chapter-card",
+      "chapterNumber": "ACT V",
+      "title": "The Durbin Detour & Global Caps",
+      "subtitle": "How half-regulation reshaped American wallets and Europe took the leap.",
+      "narration": "Act five: the Durbin detour and global caps.",
+      "durationSec": 5,
+      "accent": "green",
+      "sfx": "whoosh"
+    },
+    {
+      "id": "act5-durbin-quote",
+      "type": "newspaper-quote",
+      "publication": "DODD-FRANK ACT · SECTION 1075",
+      "dateLabel": "2010–2011 IMPLEMENTATION",
+      "headline": "Congress Caps Debit — Leaves Credit Untouched",
+      "quote": "The Durbin Amendment capped debit card interchange for banks over $10 billion in assets at 21 cents plus 0.05 percent, with a 1-cent fraud adjustment.",
+      "highlightText": "21 cents plus 0.05 percent",
+      "narration": "In twenty ten, the Durbin Amendment capped big-bank debit fees at twenty-one cents plus zero point zero five percent — leaving lucrative credit cards completely untouched.",
+      "durationSec": 10.6,
+      "accent": "blue",
+      "source": "Federal Reserve Regulation II (12 CFR Part 235, Durbin Amendment)",
+      "sfx": "paper"
+    },
+    {
+      "id": "act5-durbin-split",
+      "type": "split-compare",
+      "title": "What Big Banks Did Right After Durbin (2011)",
+      "leftTitle": "Debit Cards",
+      "leftValue": "Capped",
+      "leftDetail": "Rewards gutted; free checking shrank",
+      "rightTitle": "Credit Cards",
+      "rightValue": "Uncapped",
+      "rightDetail": "Banks poured marketing into 2%+ cards",
+      "narration": "Unintended consequences struck fast. Banks gutted debit rewards, shrank free checking, and redirected their marketing firepower straight into uncapped, wildly lucrative credit card programs.",
+      "durationSec": 10.5,
+      "accent": "gold",
+      "source": "Federal Reserve & academic analyses of Regulation II (2011–2014)",
+      "sfx": "click"
+    },
+    {
+      "id": "act5-eu-cap-chart",
+      "type": "animated-chart",
+      "chartType": "bar",
+      "title": "Maximum Credit Card Interchange: U.S. vs. Capped Regions (%)",
+      "unitPrefix": "",
+      "unitSuffix": "%",
+      "callout": "7× Higher in U.S.",
+      "data": [
+        {
+          "label": "EU Cap (2015)",
+          "value": 0.3,
+          "highlight": false
+        },
+        {
+          "label": "UK Domestic Cap",
+          "value": 0.3,
+          "highlight": false
+        },
+        {
+          "label": "Australia Cap",
+          "value": 0.5,
+          "highlight": false
+        },
+        {
+          "label": "U.S. Avg Credit",
+          "value": 2.2,
+          "highlight": true
+        }
+      ],
+      "narration": "Europe went all the way. In twenty fifteen, Brussels capped debit at zero point two percent and credit at zero point three — roughly seven times below America.",
+      "durationSec": 10.7,
+      "accent": "green",
+      "source": "EU Regulation 2015/751; UK PSR; RBA Australia; U.S. industry averages",
+      "sfx": "whoosh"
+    },
+    {
+      "id": "act5-eu-stat",
+      "type": "kinetic-stat",
+      "label": "EU Legal Ceiling on Consumer Credit Interchange",
+      "value": 0.3,
+      "prefix": "",
+      "suffix": "%",
+      "decimals": 1,
+      "caption": "EU Regulation 2015/751 also caps consumer debit cards at 0.2% across the European Economic Area.",
+      "narration": "Thirty cents maximum on a hundred-euro purchase. Unsurprisingly, generous two-percent cashback vanished across Paris, Berlin, and Madrid almost overnight once bank subsidies dried up.",
+      "durationSec": 10.5,
+      "accent": "green",
+      "source": "European Union Interchange Fee Regulation (2015/751)",
+      "sfx": "whoosh"
+    },
+    {
+      "id": "act5-eu-vs-us-split",
+      "type": "split-compare",
+      "title": "Same Coffee Shop. Different Continent.",
+      "leftTitle": "Berlin, Germany",
+      "leftValue": "~$0.30 Fee",
+      "leftDetail": "Lower prices; basic 0.1%–0.5% rewards",
+      "rightTitle": "Austin, Texas",
+      "rightValue": "~$2.50 Fee",
+      "rightDetail": "Higher baked-in fee; lush 2%–4% perks",
+      "narration": "A hundred-euro Berlin café tab costs roughly thirty cents in interchange. An identical Austin bistro bill drains over two dollars fifty directly from the owner.",
+      "durationSec": 10.5,
+      "accent": "blue",
+      "source": "Illustrative comparison reflecting EU 0.3% cap vs. U.S. rewards rates",
+      "sfx": "click"
+    },
+    {
+      "id": "act5-uk-brexit-phone",
+      "type": "phone-mockup",
+      "appName": "CROSS-BORDER LOOPHOLE",
+      "badge": "POST-BREXIT SHIFT",
+      "headline": "UK-to-EU Card Fees Rose 5×",
+      "priceTag": "0.3% → 1.5% Online",
+      "subline": "After leaving the EU, cross-border card-not-present credit rates jumped sharply.",
+      "alertText": "Proof that caps — not goodwill — keep interchange low.",
+      "narration": "Need proof that law holds fees down? After Brexit lifted EU caps on UK-to-EU online shopping, networks quintupled credit interchange from zero point three to one point five percent.",
+      "durationSec": 10.8,
+      "accent": "red",
+      "source": "UK Payment Systems Regulator (PSR) cross-border fee review (2023–2024)",
+      "sfx": "click"
+    },
+    {
+      "id": "act5-global-alternatives-map",
+      "type": "world-map",
+      "title": "Countries Building Around the Card Duopoly",
+      "subtitle": "Brazil’s Pix and India’s UPI route billions of instant bank-to-bank payments at near-zero merchant cost.",
+      "highlightCountries": [
+        "076",
+        "356",
+        "528",
+        "616"
+      ],
+      "marker": {
+        "lon": 78.9,
+        "lat": 20.5,
+        "label": "India UPI · Instant Rails"
+      },
+      "narration": "Other nations bypassed foreign card duopolies entirely. Brazil’s Pix and India’s UPI route instant bank-to-bank QR payments at practically zero cost for neighborhood merchants.",
+      "durationSec": 10.4,
+      "accent": "green",
+      "source": "Banco Central do Brasil (Pix); NPCI India (UPI); Dutch iDEAL / Polish BLIK",
+      "sfx": "whoosh"
+    },
+    {
+      "id": "act5-pix-upi-split",
+      "type": "split-compare",
+      "title": "Two Visions of Digital Checkout",
+      "leftTitle": "U.S. Card Rails",
+      "leftValue": "1.5%–3.0%",
+      "leftDetail": "Funded by fees + points ecosystem",
+      "rightTitle": "Pix / UPI Style",
+      "rightValue": "Near $0",
+      "rightDetail": "Public instant account-to-account rails",
+      "narration": "Street vendors in São Paulo or Mumbai accept instant digital bank payments practically free. American food trucks still hand over nearly three percent on every tap.",
+      "durationSec": 10.5,
+      "accent": "green",
+      "source": "Central bank instant-payment benchmarks vs. U.S. card rates",
+      "sfx": "click"
+    },
+    {
+      "id": "act5-ccca-quote",
+      "type": "newspaper-quote",
+      "publication": "U.S. CONGRESS · POLICY HEARINGS",
+      "dateLabel": "CREDIT CARD COMPETITION ACT",
+      "headline": "The Battle Over Two Routing Networks",
+      "quote": "Proposed bipartisan legislation would require the largest issuing banks to enable at least two unaffiliated payment networks on every credit card, only one of which may be Visa or Mastercard.",
+      "highlightText": "at least two unaffiliated payment networks on every credit card",
+      "narration": "Bipartisan lawmakers proposed the Credit Card Competition Act, requiring giant issuers to enable a second competing network alongside Visa or Mastercard for merchant routing.",
+      "durationSec": 10.5,
+      "accent": "gold",
+      "source": "U.S. Senate Judiciary / Credit Card Competition Act bill text",
+      "sfx": "paper"
+    },
+    {
+      "id": "act5-lobby-war-split",
+      "type": "split-compare",
+      "title": "The High-Stakes Lobbying War",
+      "leftTitle": "Merchant Coalitions",
+      "leftValue": "$15B+/yr",
+      "leftDetail": "Claimed savings passed to lower prices",
+      "rightTitle": "Banks & Airlines",
+      "rightValue": "Rewards at Risk",
+      "rightDetail": "Warn routing caps would shrink perks",
+      "narration": "Lobbyists waged total war. Retailers estimate fifteen billion dollars in yearly savings. Banks and airlines fired back warning ads claiming travel points would disappear.",
+      "durationSec": 10.4,
+      "accent": "red",
+      "source": "Public testimony & coalition filings on Credit Card Competition Act",
+      "sfx": "click"
+    },
+    {
+      "id": "act5-australia-stat",
+      "type": "kinetic-stat",
+      "label": "Australia’s Credit Card Fee Ceiling (RBA Reform)",
+      "value": 0.5,
+      "prefix": "",
+      "suffix": "% avg",
+      "decimals": 1,
+      "caption": "Australia capped average credit interchange at 0.5% (0.8% max per transaction) and legalized merchant surcharging.",
+      "narration": "Australia combined both levers in two thousand three: capping credit interchange near zero point five percent and allowing transparent surcharging so shoppers finally saw costs.",
+      "durationSec": 10.5,
+      "accent": "blue",
+      "source": "Reserve Bank of Australia (RBA) payments system reforms",
+      "sfx": "whoosh"
+    },
+    {
+      "id": "act5-surcharge-phone",
+      "type": "phone-mockup",
+      "appName": "TRANSPARENT RECEIPT",
+      "badge": "PRICE SIGNAL RESTORED",
+      "headline": "Subtotal: $100.00",
+      "priceTag": "Debit: +$0 · Credit: +$2.20",
+      "subline": "When customers pay the fee directly, loyalty shifts toward cheaper rails.",
+      "alertText": "Waiters and small retailers increasingly add 3% credit card notices.",
+      "narration": "American diners increasingly print dual totals right on the check: cash discount versus three-percent card fee. Suddenly that invisible toll steps squarely into daylight.",
+      "durationSec": 10.4,
+      "accent": "gold",
+      "source": "Illustrative dual-pricing receipt trend in U.S. hospitality",
+      "sfx": "click"
+    },
+    {
+      "id": "act5-settlement-chart",
+      "type": "animated-chart",
+      "chartType": "bar",
+      "title": "How Fee Transparency Shifts Consumer Behavior (Illustrative %)",
+      "unitPrefix": "",
+      "unitSuffix": "%",
+      "callout": "Surcharges Work",
+      "data": [
+        {
+          "label": "No Fee Shown",
+          "value": 78,
+          "highlight": true
+        },
+        {
+          "label": "3% Surcharge Shown",
+          "value": 34,
+          "highlight": false
+        }
+      ],
+      "narration": "Transparency shifts habits instantly. Hide the fee, and nearly four in five shoppers tap credit. Print three percent clearly, and debit suddenly wins back checkout.",
+      "durationSec": 10.4,
+      "accent": "green",
+      "source": "Illustrative depiction of consumer response to explicit card surcharging",
+      "sfx": "whoosh"
+    },
+    {
+      "id": "act5-nuance-quote",
+      "type": "newspaper-quote",
+      "publication": "THE POLICY TRADE-OFF",
+      "dateLabel": "WHO REALLY WINS?",
+      "headline": "No Free Lunch in Payments",
+      "quote": "Every payment system must fund fraud protection, instant settlement, and consumer disputes — the only question is whether fees are visible or hidden in retail prices.",
+      "highlightText": "whether fees are visible or hidden in retail prices",
+      "narration": "Cards genuinely deliver fraud protection, chargeback rights, and global convenience. The real debate is never ending plastic — it is hiding huge tolls inside everyone’s groceries.",
+      "durationSec": 10.5,
+      "accent": "blue",
+      "source": "Balanced synthesis of Federal Reserve & payments industry arguments",
+      "sfx": "paper"
+    },
+    {
+      "id": "epilogue-card",
+      "type": "chapter-card",
+      "chapterNumber": "EPILOGUE",
+      "title": "Reading the Hidden Ledger",
+      "subtitle": "How to play the game honestly without falling into the debt trap.",
+      "narration": "Epilogue: reading the hidden ledger at checkout.",
+      "durationSec": 5,
+      "accent": "gold",
+      "sfx": "whoosh"
+    },
+    {
+      "id": "epilogue-rule-split",
+      "type": "split-compare",
+      "title": "The Honest Cashback Checklist",
+      "leftTitle": "Golden Rule #1",
+      "leftValue": "Auto-Pay Full",
+      "leftDetail": "Never pay 22% APR to chase 2% back",
+      "rightTitle": "Golden Rule #2",
+      "rightValue": "Ignore Bonuses",
+      "rightDetail": "If it forces unplanned spending",
+      "narration": "Playing America’s system smartly takes discipline. Automate full monthly payments so interest never strikes. And ignore flashy welcome bonuses whenever they tempt unplanned purchases.",
+      "durationSec": 10.5,
+      "accent": "green",
+      "source": "Personal finance risk-management principle",
+      "sfx": "click"
+    },
+    {
+      "id": "epilogue-surcharge-math-phone",
+      "type": "phone-mockup",
+      "appName": "CHECKOUT MATH",
+      "badge": "QUICK DECISION",
+      "headline": "Store Adds 3% Card Fee?",
+      "priceTag": "2% Back − 3% Fee = −1%",
+      "subline": "Switch straight to debit, ACH, or cash when surcharge beats your earn rate.",
+      "alertText": "Check the receipt before tapping plastic.",
+      "narration": "Run quick math on surcharges too. Paying a three-percent card fee just to earn two percent cashback leaves you losing one dollar every hundred spent.",
+      "durationSec": 10.5,
+      "accent": "blue",
+      "source": "Illustrative surcharge vs. rewards comparison",
+      "sfx": "click"
+    },
+    {
+      "id": "epilogue-annual-fee-stat",
+      "type": "kinetic-stat",
+      "label": "Break-Even Spend on $550 Card at 2% Incremental Edge (Illustrative)",
+      "value": 27500,
+      "prefix": "$",
+      "suffix": "",
+      "decimals": 0,
+      "caption": "You need tens of thousands in spending — or full natural perk use — just to recover steep annual fees.",
+      "narration": "Audit annual fees ruthlessly every year. If a five-hundred-fifty-dollar card forces awkward spending just to redeem credits, a simple zero-fee flat card wins cleanly.",
+      "durationSec": 10.4,
+      "accent": "gold",
+      "source": "Illustrative break-even math ($550 ÷ 0.02 = $27,500)",
+      "sfx": "whoosh"
+    },
+    {
+      "id": "epilogue-system-chart",
+      "type": "animated-chart",
+      "chartType": "bar",
+      "title": "The Full Cashback Ledger at a Glance ($B, 2024)",
+      "unitPrefix": "$",
+      "unitSuffix": "B",
+      "callout": "Hidden Scale",
+      "data": [
+        {
+          "label": "Est. Rewards Paid",
+          "value": 40,
+          "highlight": false
+        },
+        {
+          "label": "Visa+MC Credit Fees",
+          "value": 111.2,
+          "highlight": true
+        },
+        {
+          "label": "All U.S. Credit Fees",
+          "value": 148.5,
+          "highlight": true
+        },
+        {
+          "label": "Total Card Fees",
+          "value": 187.2,
+          "highlight": true
+        }
+      ],
+      "narration": "Remember the full scale. Forty billion in rewards looks impressive — until stacked beside one hundred eighty-seven billion in total American card fees financing banks.",
+      "durationSec": 10.5,
+      "accent": "red",
+      "source": "The Nilson Report (2024); CFPB rewards estimate",
+      "sfx": "whoosh"
+    },
+    {
+      "id": "epilogue-final-quote",
+      "type": "newspaper-quote",
+      "publication": "THE HIDDEN LEDGER",
+      "dateLabel": "EPISODE 10 CONCLUSION",
+      "headline": "Generosity Never Scales to $187 Billion",
+      "quote": "Whenever a financial product promises you free money at every checkout, stop looking at the card in your hand — and start looking at who owns the price tag.",
+      "highlightText": "start looking at who owns the price tag",
+      "narration": "Whenever a card promises free drinks and easy cash back, remember gravity. Banks never invented charity — they built an invisible toll, letting everyone share the bill.",
+      "durationSec": 10.7,
+      "accent": "gold",
+      "source": "The Hidden Ledger editorial conclusion",
+      "sfx": "paper"
+    },
+    {
+      "id": "epilogue-next-map",
+      "type": "world-map",
+      "title": "Coming Next on The Hidden Ledger",
+      "subtitle": "If cards hide a $187B toll in retail prices, wait until you price the \"free\" apps in your pocket.",
+      "highlightCountries": [
+        "840",
+        "276",
+        "826",
+        "392",
+        "156",
+        "356"
+      ],
+      "marker": {
+        "lon": -122.1,
+        "lat": 37.4,
+        "label": "Silicon Valley · Episode 11"
+      },
+      "narration": "Cards are hardly the only free bargain charging you behind closed doors. Next, we move from wallets to screens — where algorithms auction your spare seconds.",
+      "durationSec": 10.5,
+      "accent": "blue",
+      "source": "Preview of Episode 11: The Attention Economy Machine",
+      "sfx": "whoosh"
+    },
+    {
+      "id": "epilogue-outro-hook",
+      "type": "hook-title",
+      "kicker": "NEXT · EPISODE 11",
+      "headline": "How Algorithms Turned Attention Into a $600B Asset",
+      "subheadline": "Subscribe to The Hidden Ledger to uncover the invisible economics hiding inside everyday life.",
+      "narration": "Subscribe to The Hidden Ledger, read every receipt closely, and watch Episode Eleven next to see how human attention became big tech’s richest asset.",
+      "durationSec": 10.3,
+      "accent": "gold",
+      "sfx": "sub-boom"
+    }
+  ]
+}

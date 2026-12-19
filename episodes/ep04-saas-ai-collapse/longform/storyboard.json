@@ -1,0 +1,1616 @@
+{
+  "id": "ep04-longform",
+  "title": "The Quiet Collapse of $100/Month Software",
+  "format": "longform",
+  "fps": 30,
+  "voice": "am_michael",
+  "showCaptions": true,
+  "seriesLabel": "THE HIDDEN LEDGER",
+  "scenes": [
+    {
+      "id": "co-01-hook",
+      "type": "hook-title",
+      "kicker": "DOCUMENTARY · EPISODE 04",
+      "headline": "The Quiet Collapse of $100/Mo Software",
+      "subheadline": "How AI agents broke the most profitable business model in modern corporate history.",
+      "narration": "For twenty years, Silicon Valley built an unstoppable money printer renting software per employee. Now artificial intelligence is quietly tearing that formula apart.",
+      "durationSec": 10.6,
+      "accent": "red",
+      "sfx": "sub-boom"
+    },
+    {
+      "id": "co-02-stat",
+      "type": "kinetic-stat",
+      "label": "Annual SaaS Spend Per Employee",
+      "value": 4830,
+      "prefix": "$",
+      "suffix": "+",
+      "decimals": 0,
+      "caption": "Average annual software expenditure per worker reached record highs even as corporate app counts began flattening.",
+      "comparisonPct": 78,
+      "comparisonLabel": "Enterprises facing steep renewal price increases",
+      "narration": "Today, the average company spends nearly five thousand dollars per employee every single year on cloud subscriptions. That silent recurring tax funded an entire generation of tech giants.",
+      "durationSec": 10.8,
+      "accent": "gold",
+      "source": "Zylo SaaS Management Index (2025)",
+      "sfx": "whoosh"
+    },
+    {
+      "id": "co-03-split",
+      "type": "split-compare",
+      "title": "The Equation Wall Street Never Priced In",
+      "leftTitle": "2019 Seat Math",
+      "leftValue": "10 Logins",
+      "leftDetail": "10 humans × $100/mo = $1,000 monthly forever",
+      "rightTitle": "2026 Agent Math",
+      "rightValue": "2 Logins",
+      "rightDetail": "2 humans + AI agents handle the same workload",
+      "narration": "Here is the nightmare hiding inside every software boardroom. If two workers armed with autonomous agents can replace a ten-person team, eighty percent of seat revenue vanishes overnight.",
+      "durationSec": 10.9,
+      "accent": "red",
+      "source": "Illustrative Enterprise Licensing Model",
+      "sfx": "click"
+    },
+    {
+      "id": "co-04-quote",
+      "type": "newspaper-quote",
+      "publication": "ENTERPRISE FINANCE BRIEFING",
+      "dateLabel": "STRUCTURAL SHIFT",
+      "headline": "When Headcount Stopped Driving Growth",
+      "quote": "For two decades, software investors assumed white-collar employment would always expand. AI agents decouple company output from human logins, attacking the very foundation of per-seat pricing.",
+      "highlightText": "decouple company output from human logins",
+      "narration": "Software executives never sold code. They sold a tax on human hiring. Once output separated from headcount, capitalism’s smartest pricing engine cracked.",
+      "durationSec": 10.7,
+      "accent": "blue",
+      "source": "Enterprise Software Economics Retrospectives",
+      "sfx": "paper"
+    },
+    {
+      "id": "co-05-chart",
+      "type": "animated-chart",
+      "chartType": "bar",
+      "title": "Classic SaaS vs. AI-Heavy Gross Margins (Illustrative)",
+      "unitPrefix": "",
+      "unitSuffix": "%",
+      "callout": "Margin Squeeze",
+      "data": [
+        {
+          "label": "Retail",
+          "value": 28,
+          "highlight": false
+        },
+        {
+          "label": "Airlines",
+          "value": 30,
+          "highlight": false
+        },
+        {
+          "label": "AI App*",
+          "value": 52,
+          "highlight": false
+        },
+        {
+          "label": "Classic SaaS",
+          "value": 80,
+          "highlight": true
+        }
+      ],
+      "narration": "Worse still, replacing human clicks with artificial intelligence costs real electricity and expensive chips. Classic eighty-percent software margins are colliding head-on with industrial infrastructure bills.",
+      "durationSec": 10.3,
+      "accent": "red",
+      "source": "Public Financial Benchmarks (*Illustrative AI Inference Margin)",
+      "sfx": "whoosh"
+    },
+    {
+      "id": "co-06-phone",
+      "type": "phone-mockup",
+      "appName": "FINANCE RENEWAL ALERT",
+      "badge": "AUDIT TRIGGERED",
+      "headline": "Cancel Before Auto-Renew",
+      "priceTag": "$184,000/yr",
+      "subline": "42% of paid licenses untouched in the past 60 days — AI add-on fee pending.",
+      "alertText": "Across the Fortune 500, every software invoice is now under trial.",
+      "narration": "That is why finance chiefs worldwide are opening spreadsheets with knives out. This is the hidden ledger behind hundred-dollar software’s quiet collapse.",
+      "durationSec": 10.2,
+      "accent": "gold",
+      "sfx": "click"
+    },
+    {
+      "id": "a1-00-card",
+      "type": "chapter-card",
+      "chapterNumber": "ACT I",
+      "title": "The Cathedral of Seat Rent",
+      "subtitle": "How boxed discs became an eighty-percent-margin recurring empire.",
+      "narration": "Act one: the cathedral of seat rent, and how Salesforce invented the greatest recurring revenue machine.",
+      "durationSec": 5,
+      "accent": "blue",
+      "sfx": "whoosh"
+    },
+    {
+      "id": "a1-01-split",
+      "type": "split-compare",
+      "title": "Before the Cloud Changed Everything",
+      "leftTitle": "1990s Boxed Era",
+      "leftValue": "1× License",
+      "leftDetail": "CDs, on-site servers, 18–22% annual maintenance",
+      "rightTitle": "2000s Cloud Era",
+      "rightValue": "Per Seat/Mo",
+      "rightDetail": "Browser login, auto-updates, endless rent",
+      "narration": "In the nineteen-nineties, buying business software felt like buying machinery. You paid Oracle or Siebel huge sums upfront, installed servers in a basement, and prayed upgrades worked.",
+      "durationSec": 10.7,
+      "accent": "blue",
+      "source": "Historical Enterprise Software Licensing Models",
+      "sfx": "click"
+    },
+    {
+      "id": "a1-02-quote",
+      "type": "newspaper-quote",
+      "publication": "SAN FRANCISCO · 1999",
+      "dateLabel": "NO SOFTWARE ERA",
+      "headline": "Salesforce Declares War on the CD",
+      "quote": "By pitching software as a utility delivered over the open web for a simple monthly fee per user, Salesforce turned unpredictable one-time sales into compounding annuity streams.",
+      "highlightText": "unpredictable one-time sales into compounding annuity streams",
+      "narration": "Then in nineteen ninety-nine, Marc Benioff launched Salesforce with a crossed-out software logo. His radical pitch sounded boring at first: stop buying disks, just rent logins monthly.",
+      "durationSec": 10.8,
+      "accent": "blue",
+      "source": "Salesforce Founding History & Public Archives",
+      "sfx": "paper"
+    },
+    {
+      "id": "a1-03-stat",
+      "type": "kinetic-stat",
+      "label": "Elite Net Dollar Retention Benchmark",
+      "value": 120,
+      "prefix": "",
+      "suffix": "%+",
+      "decimals": 0,
+      "caption": "Top cloud companies grew revenue 20%+ annually from existing customers alone through seat expansion and tier upgrades.",
+      "comparisonPct": 80,
+      "comparisonLabel": "Share of enterprise value driven by recurring retention",
+      "narration": "Wall Street quickly realized something magical. Whenever a client hired more salespeople, Salesforce collected automatically without pitching a brand-new contract. Existing customers quietly grew twenty percent richer.",
+      "durationSec": 10.9,
+      "accent": "green",
+      "source": "Historical Public SaaS S-1 Filings & Cloud Benchmarks",
+      "sfx": "whoosh"
+    },
+    {
+      "id": "a1-04-chart",
+      "type": "animated-chart",
+      "chartType": "line",
+      "title": "Zero Marginal Cost Scaling Curve (Illustrative)",
+      "unitPrefix": "$",
+      "unitSuffix": "",
+      "callout": "Near-Zero Copy Cost",
+      "data": [
+        {
+          "label": "100 Users",
+          "value": 120
+        },
+        {
+          "label": "1K Users",
+          "value": 38
+        },
+        {
+          "label": "10K Users",
+          "value": 14
+        },
+        {
+          "label": "100K Users",
+          "value": 7
+        },
+        {
+          "label": "1M Users",
+          "value": 4,
+          "highlight": true
+        }
+      ],
+      "narration": "Unlike factories building steel or shipping sneakers, duplicating software costs practically nothing. Serving the ten-thousandth customer takes almost identical engineering effort to serving the first hundred.",
+      "durationSec": 10.4,
+      "accent": "gold",
+      "source": "Illustrative Multi-Tenant Cloud Economics Curve",
+      "sfx": "whoosh"
+    },
+    {
+      "id": "a1-05-phone",
+      "type": "phone-mockup",
+      "appName": "EMPLOYEE ONBOARDING",
+      "badge": "AUTO-PROVISIONED",
+      "headline": "1 New Hire = 14 New Invoices",
+      "priceTag": "+$410/mo",
+      "subline": "Slack, Zoom, CRM, Jira, Notion, Figma, BI dashboards, security SSO.",
+      "alertText": "Nobody signed a big check — every department added one more seat.",
+      "narration": "By the twenty-teens, every white-collar hire triggered an invisible waterfall of software bills. Chat, calendar, CRM, design, tickets, spreadsheets—each department quietly bolted on another monthly fee.",
+      "durationSec": 10.6,
+      "accent": "blue",
+      "sfx": "click"
+    },
+    {
+      "id": "a1-06-map",
+      "type": "world-map",
+      "title": "The Global Export of Silicon Valley Rent",
+      "subtitle": "Cloud platforms built in US and European hubs billed offices in almost every timezone",
+      "highlightCountries": [
+        "840",
+        "372",
+        "826",
+        "276",
+        "752",
+        "376"
+      ],
+      "marker": {
+        "lon": -122.42,
+        "lat": 37.77,
+        "label": "SAN FRANCISCO"
+      },
+      "narration": "From San Francisco to Dublin, Tel Aviv, London, and Stockholm, cloud founders discovered they could write code once and collect dollar-denominated rent from desks on every continent.",
+      "durationSec": 10.7,
+      "accent": "blue",
+      "source": "Global Enterprise SaaS Distribution Reports",
+      "sfx": "whoosh"
+    },
+    {
+      "id": "a1-07-quote",
+      "type": "newspaper-quote",
+      "publication": "WALL STREET VALUATION PLAYBOOK",
+      "dateLabel": "2012–2021 ZIRP ERA",
+      "headline": "Growth at Any Cost Rewarded Land Grabs",
+      "quote": "During a decade of near-zero interest rates, public markets prized predictable annual recurring revenue above immediate profit, paying twenty to forty times sales for fast-growing seat engines.",
+      "highlightText": "twenty to forty times sales for fast-growing seat engines",
+      "narration": "Cheap money fueled the fire. Venture investors stopped asking about profit and rewarded one metric only: how fast startups captured monthly seats.",
+      "durationSec": 10.6,
+      "accent": "gold",
+      "source": "Public SaaS Valuation Multiple Archives (2015–2021)",
+      "sfx": "paper"
+    },
+    {
+      "id": "a1-08-stat",
+      "type": "kinetic-stat",
+      "label": "Average Apps Per Large Enterprise",
+      "value": 100,
+      "prefix": "",
+      "suffix": "+",
+      "decimals": 0,
+      "caption": "Zylo enterprise audits routinely reveal hundreds of overlapping tools across large organizations.",
+      "comparisonPct": 68,
+      "comparisonLabel": "Organizations citing duplicate or overlapping apps",
+      "narration": "Within a decade, large firms juggled over a hundred cloud apps. Marketing bought three analytics suites while engineering ran four separate monitoring tools.",
+      "durationSec": 10.5,
+      "accent": "red",
+      "source": "Zylo SaaS Management Index Benchmarks",
+      "sfx": "sub-boom"
+    },
+    {
+      "id": "a1-09-split",
+      "type": "split-compare",
+      "title": "How Vendors Locked Companies In",
+      "leftTitle": "Easy Entry",
+      "leftValue": "Free Trial",
+      "leftDetail": "Credit-card signup bypasses IT procurement entirely",
+      "rightTitle": "Hard Exit",
+      "rightValue": "3-Yr Lock",
+      "rightDetail": "Data exports, integrations & steep opt-out windows",
+      "narration": "Sales teams mastered a brilliant two-step trap. First, let one eager manager swipe a corporate card for a free trial. Three years later, migrating off costs millions.",
+      "durationSec": 10.4,
+      "accent": "red",
+      "source": "Enterprise Procurement & Shadow IT Analyses",
+      "sfx": "click"
+    },
+    {
+      "id": "a1-10-chart",
+      "type": "animated-chart",
+      "chartType": "bar",
+      "title": "Where Unused \"Shelfware\" Hides (Illustrative Share)",
+      "unitPrefix": "",
+      "unitSuffix": "%",
+      "callout": "Wasted Budget",
+      "data": [
+        {
+          "label": "Core Email",
+          "value": 8,
+          "highlight": false
+        },
+        {
+          "label": "Messaging",
+          "value": 14,
+          "highlight": false
+        },
+        {
+          "label": "Analytics",
+          "value": 34,
+          "highlight": true
+        },
+        {
+          "label": "Specialty Tools",
+          "value": 42,
+          "highlight": true
+        }
+      ],
+      "narration": "Industry audits consistently uncover staggering waste known as shelfware. Companies routinely keep paying full monthly prices for expensive analytics dashboards opened twice a quarter by departed staff.",
+      "durationSec": 10.6,
+      "accent": "gold",
+      "source": "Illustrative License Utilization Breakdown (Zylo / Industry Audits)",
+      "sfx": "whoosh"
+    },
+    {
+      "id": "a1-11-phone",
+      "type": "phone-mockup",
+      "appName": "VENDOR PRICING PAGE",
+      "badge": "GOOD / BETTER / BEST",
+      "headline": "Basic Plan Missing SSO?",
+      "priceTag": "$129/user/mo",
+      "subline": "Upgrade to Enterprise to unlock single sign-on, audit logs, and API access.",
+      "alertText": "Security basics get bundled behind the highest per-seat paywall.",
+      "narration": "Then came the classic packaging squeeze. Need basic security controls like single sign-on or audit logs? Vendors locked them behind enterprise tiers charging double or triple per employee.",
+      "durationSec": 10.5,
+      "accent": "gold",
+      "sfx": "click"
+    },
+    {
+      "id": "a1-12-quote",
+      "type": "newspaper-quote",
+      "publication": "ANNUAL CONTRACT MECHANICS",
+      "dateLabel": "UPFRONT BILLING",
+      "headline": "Negative Working Capital Built Fortresses",
+      "quote": "By collecting twelve months of subscription cash upfront while delivering services gradually across the year, elite SaaS firms financed their own expansion using customer deposits.",
+      "highlightText": "financed their own expansion using customer deposits",
+      "narration": "Even cash timing tilted entirely toward the seller. Collecting twelve months upfront turned customers into interest-free banks, giving cloud leaders war chests to acquire every rising rival.",
+      "durationSec": 10.6,
+      "accent": "blue",
+      "source": "Corporate SaaS Cash-Flow Structure Analyses",
+      "sfx": "paper"
+    },
+    {
+      "id": "a1-13-stat",
+      "type": "kinetic-stat",
+      "label": "Peak Rule of 40 Target",
+      "value": 40,
+      "prefix": "",
+      "suffix": "%+",
+      "decimals": 0,
+      "caption": "Combined revenue growth rate plus free cash flow margin became Wall Street’s golden SaaS scorecard.",
+      "comparisonPct": 72,
+      "comparisonLabel": "Public SaaS leaders defending durable recurring cash flow",
+      "narration": "Add revenue growth to cash margin, hit forty percent, and Wall Street crowned you unstoppable. For nearly twenty years, that formula looked like an immortal economic law.",
+      "durationSec": 10.2,
+      "accent": "green",
+      "source": "Public SaaS Financial Metrics Framework",
+      "sfx": "whoosh"
+    },
+    {
+      "id": "a1-14-split",
+      "type": "split-compare",
+      "title": "The Quiet Fragility Underneath",
+      "leftTitle": "Hidden Assumption",
+      "leftValue": "+Headcount",
+      "leftDetail": "More revenue requires hiring more clicking humans",
+      "rightTitle": "Actual Reality",
+      "rightValue": "Fragile",
+      "rightDetail": "Zero moat if software stops needing human operators",
+      "narration": "Every castle carries one fatal crack. Per-seat software depended completely on a single quiet assumption: that getting more work done would always require hiring more people to click buttons.",
+      "durationSec": 10.5,
+      "accent": "red",
+      "source": "Strategic Analysis of Software Monetization",
+      "sfx": "sub-boom"
+    },
+    {
+      "id": "a2-00-card",
+      "type": "chapter-card",
+      "chapterNumber": "ACT II",
+      "title": "When Renewal Fatigue Met the Agent",
+      "subtitle": "Interest rates squeezed budgets right before AI broke headcount math.",
+      "narration": "Act two: when budget freezes collided with software tools that no longer needed human operators.",
+      "durationSec": 5.1,
+      "accent": "red",
+      "sfx": "whoosh"
+    },
+    {
+      "id": "a2-01-chart",
+      "type": "animated-chart",
+      "chartType": "line",
+      "title": "SaaS Multiple Reset After 2021 Peak (Illustrative Index)",
+      "unitPrefix": "",
+      "unitSuffix": "x",
+      "callout": "Valuation Crash",
+      "data": [
+        {
+          "label": "2019",
+          "value": 11
+        },
+        {
+          "label": "2020",
+          "value": 18
+        },
+        {
+          "label": "2021",
+          "value": 26,
+          "highlight": true
+        },
+        {
+          "label": "2022",
+          "value": 7
+        },
+        {
+          "label": "2023",
+          "value": 6
+        },
+        {
+          "label": "2024",
+          "value": 6.5
+        }
+      ],
+      "narration": "The first tremor struck in twenty twenty-two. As central banks jacked up interest rates, software valuations crashed from over twenty-five times revenue back toward single digits almost overnight.",
+      "durationSec": 10.7,
+      "accent": "red",
+      "source": "Public Cloud Index Valuation Trends (Illustrative EV/NTM Revenue)",
+      "sfx": "sub-boom"
+    },
+    {
+      "id": "a2-02-quote",
+      "type": "newspaper-quote",
+      "publication": "PROCUREMENT BENCHMARK REPORT",
+      "dateLabel": "2023–2025 SQUEEZE",
+      "headline": "Price Hikes Replace Seat Expansion",
+      "quote": "With enterprise clients freezing headcount and trimming redundant licenses, software vendors increasingly leaned on double-digit renewal increases and bundled feature uplifts to sustain revenue growth.",
+      "highlightText": "double-digit renewal increases and bundled feature uplifts",
+      "narration": "Suddenly, companies stopped hiring. Facing shrinking new-seat pipelines, legacy vendors pulled their oldest lever: cranking up renewal prices well above inflation while threatening to drop legacy discounts.",
+      "durationSec": 10.8,
+      "accent": "gold",
+      "source": "Vertice / SaaStr / Zylo Enterprise Renewal Benchmarks",
+      "sfx": "paper"
+    },
+    {
+      "id": "a2-03-phone",
+      "type": "phone-mockup",
+      "appName": "ENTERPRISE RENEWAL NOTICE",
+      "badge": "PRICE INCREASE",
+      "headline": "Your Contract Just Jumped +18%",
+      "priceTag": "+AI Bundle",
+      "subline": "Optional copilot features are now folded directly into your base tier.",
+      "alertText": "Paying more for fewer seats sparked a boardroom rebellion.",
+      "narration": "Buyers felt ambushed. Vendors wrapped experimental chatbots inside existing plans and slapped ten- to twenty-percent uplifts onto renewal quotes—even for teams that never asked for artificial intelligence.",
+      "durationSec": 10.4,
+      "accent": "red",
+      "sfx": "click"
+    },
+    {
+      "id": "a2-04-stat",
+      "type": "kinetic-stat",
+      "label": "Native AI App Spend Growth (YoY)",
+      "value": 75,
+      "prefix": "+",
+      "suffix": "%",
+      "decimals": 0,
+      "caption": "While traditional seat counts flattened, enterprises redirected fresh software dollars straight into AI-native platforms.",
+      "comparisonPct": 75,
+      "comparisonLabel": "Year-over-year surge in enterprise AI-native spending",
+      "narration": "Meanwhile, money was not disappearing—it was defecting. Zylo tracked company spending on AI-native applications exploding seventy-five percent in a single year, cannibalizing budgets once reserved for incumbents.",
+      "durationSec": 10.7,
+      "accent": "green",
+      "source": "Zylo SaaS Management Index (2025)",
+      "sfx": "whoosh"
+    },
+    {
+      "id": "a2-05-split",
+      "type": "split-compare",
+      "title": "Two Waves Hit Incumbents Simultaneously",
+      "leftTitle": "Wave One (2022)",
+      "leftValue": "CFO Audits",
+      "leftDetail": "Cut unused seats, demand discounts, consolidate suites",
+      "rightTitle": "Wave Two (2024+)",
+      "rightValue": "AI Agents",
+      "rightDetail": "Question whether the software itself is replaceable",
+      "narration": "Budget cutting alone would have been survivable. What terrified executives was wave two: buyers realizing that modern language models could actually perform the work behind those menus.",
+      "durationSec": 10.4,
+      "accent": "red",
+      "source": "Enterprise Technology Strategy Analyses",
+      "sfx": "click"
+    },
+    {
+      "id": "a2-06-quote",
+      "type": "newspaper-quote",
+      "publication": "FINTECH DISPATCH · 2024",
+      "dateLabel": "KLARNA BOMBSHELL",
+      "headline": "AI Handles Work of 700 Agents",
+      "quote": "Swedish fintech Klarna reported that its AI customer service assistant handled two-thirds of chats in its first month, doing the workload equivalent of roughly seven hundred full-time staff.",
+      "highlightText": "equivalent of roughly seven hundred full-time staff",
+      "narration": "Then Swedish payments giant Klarna detonated a public relations grenade. In early twenty twenty-four, it claimed an AI assistant handled two-thirds of support chats—matching seven hundred workers.",
+      "durationSec": 10.8,
+      "accent": "gold",
+      "source": "Klarna Public Press Release (Feb 2024)",
+      "sfx": "paper"
+    },
+    {
+      "id": "a2-07-map",
+      "type": "world-map",
+      "title": "Stockholm Shook Silicon Valley",
+      "subtitle": "Klarna’s public exit from major US SaaS vendors reverberated across global boardrooms",
+      "highlightCountries": [
+        "752",
+        "840",
+        "826",
+        "276"
+      ],
+      "marker": {
+        "lon": 18.07,
+        "lat": 59.33,
+        "label": "STOCKHOLM"
+      },
+      "narration": "Months later, Stockholm doubled down—announcing plans to phase out massive contracts with Salesforce and Workday in favor of streamlined internal software stitched together with artificial intelligence.",
+      "durationSec": 10.5,
+      "accent": "red",
+      "source": "Klarna Public Statements / CFO Dive & Engineering.com (2024)",
+      "sfx": "whoosh"
+    },
+    {
+      "id": "a2-08-split",
+      "type": "split-compare",
+      "title": "The Honest Plot Twist at Klarna (2025)",
+      "leftTitle": "2024 Headline",
+      "leftValue": "All-In AI",
+      "leftDetail": "Aggressive automation & sweeping headcount cuts",
+      "rightTitle": "2025 Reality",
+      "rightValue": "Hybrid Care",
+      "rightDetail": "Re-hiring humans after quality dropped on complex cases",
+      "narration": "Yet real life is messier than hype. By twenty twenty-five, Klarna’s chief executive admitted pushing automation too far hurt service quality, resuming human hiring for complex customer problems.",
+      "durationSec": 10.6,
+      "accent": "blue",
+      "source": "Bloomberg / Klarna CEO Public Remarks (May 2025)",
+      "sfx": "click"
+    },
+    {
+      "id": "a2-09-quote",
+      "type": "newspaper-quote",
+      "publication": "TECH LEADERSHIP MEMOS · 2025",
+      "dateLabel": "SHOPIFY & DUOLINGO",
+      "headline": "Prove AI Cannot Do It Before Hiring",
+      "quote": "Internal executive memos across leading technology firms began requiring managers to demonstrate why artificial intelligence could not accomplish a task before requesting any new human headcount.",
+      "highlightText": "demonstrate why artificial intelligence could not accomplish a task",
+      "narration": "Still, the cultural dam had burst. In twenty twenty-five, chief executives at Shopify and Duolingo issued blunt internal memos: prove AI cannot do the job before hiring anyone.",
+      "durationSec": 10.7,
+      "accent": "red",
+      "source": "Public Executive Memos (Shopify & Duolingo, 2025)",
+      "sfx": "paper"
+    },
+    {
+      "id": "a2-10-stat",
+      "type": "kinetic-stat",
+      "label": "Code Generation Productivity Shift (Illustrative)",
+      "value": 35,
+      "prefix": "+",
+      "suffix": "%",
+      "decimals": 0,
+      "caption": "Controlled studies and enterprise surveys report double-digit speedups for routine coding tasks, collapsing build-time barriers.",
+      "comparisonPct": 35,
+      "comparisonLabel": "Typical routine engineering velocity gain in AI-assisted workflows",
+      "narration": "That shift changed the timeless build-versus-buy equation. When small engineering teams can prototype internal dashboards, trackers, and connectors in days, paying sixty dollars a seat feels absurd.",
+      "durationSec": 10.6,
+      "accent": "green",
+      "source": "Illustrative Benchmark Range (GitHub / Academic Copilot Studies)",
+      "sfx": "whoosh"
+    },
+    {
+      "id": "a2-11-phone",
+      "type": "phone-mockup",
+      "appName": "INTERNAL ENGINEERING SLACK",
+      "badge": "BUILD VS BUY",
+      "headline": "Why Are We Paying $90K for This?",
+      "priceTag": "Built in 4 Days",
+      "subline": "Two engineers replaced a rigid SaaS ticketing tracker using AI coding agents.",
+      "alertText": "Maintenance still costs time — yet SaaS vendors lost their monopoly on UI.",
+      "narration": "Across mid-sized companies, Slack channels asked a dangerous question. Why rent a bloated tracker for ninety thousand yearly when developers can spin up their own?",
+      "durationSec": 10.9,
+      "accent": "gold",
+      "sfx": "click"
+    },
+    {
+      "id": "a2-12-chart",
+      "type": "animated-chart",
+      "chartType": "bar",
+      "title": "Software Segments Most Exposed to AI Replacement (Illustrative)",
+      "unitPrefix": "",
+      "unitSuffix": "/10",
+      "callout": "Risk Index",
+      "data": [
+        {
+          "label": "Core ERP",
+          "value": 2.2,
+          "highlight": false
+        },
+        {
+          "label": "Payroll/Tax",
+          "value": 2.5,
+          "highlight": false
+        },
+        {
+          "label": "Basic CRM",
+          "value": 6.1,
+          "highlight": false
+        },
+        {
+          "label": "Support/Docs",
+          "value": 8.4,
+          "highlight": true
+        },
+        {
+          "label": "Thin Wrappers",
+          "value": 9.2,
+          "highlight": true
+        }
+      ],
+      "narration": "Not every category bleeds equally. Complex payroll tax engines sit behind steel walls, while simple form builders, basic content generators, and shallow reporting tools face immediate extinction.",
+      "durationSec": 10.4,
+      "accent": "red",
+      "source": "Illustrative Enterprise Software AI Displacement Matrix",
+      "sfx": "whoosh"
+    },
+    {
+      "id": "a2-13-quote",
+      "type": "newspaper-quote",
+      "publication": "SOFTWARE STRATEGY INSIGHT",
+      "dateLabel": "REVERSE UNBUNDLING",
+      "headline": "When a Feature Loses Its Standalone Price",
+      "quote": "Countless billion-dollar startups simply put a clean interface over a database and a basic workflow. Once foundation models absorb those workflows natively, standalone interfaces become mere features.",
+      "highlightText": "standalone interfaces become mere features",
+      "narration": "Look back at twenty-ten startup advice: take one tab of Excel, slap on a sleek browser skin, charge fifty dollars monthly. Today, AI models swallow those single-purpose tabs whole.",
+      "durationSec": 10.8,
+      "accent": "blue",
+      "source": "Venture & Enterprise Software Structural Analyses",
+      "sfx": "paper"
+    },
+    {
+      "id": "a2-14-split",
+      "type": "split-compare",
+      "title": "How Value Migrates Down the Stack",
+      "leftTitle": "2015 Winner",
+      "leftValue": "Best UI",
+      "leftDetail": "Prettier buttons, smoother forms, nicer dashboards",
+      "rightTitle": "2026 Winner",
+      "rightValue": "Best Agent",
+      "rightDetail": "Finishes tasks autonomously across messy company data",
+      "narration": "In twenty fifteen, better buttons won the market. A decade later, nobody celebrates a prettier dashboard when an autonomous agent quietly finishes the spreadsheet before nine o’clock.",
+      "durationSec": 10.3,
+      "accent": "gold",
+      "source": "Enterprise UX & Agent Architecture Frameworks",
+      "sfx": "click"
+    },
+    {
+      "id": "a2-15-stat",
+      "type": "kinetic-stat",
+      "label": "Global Software Market Transition",
+      "value": 1,
+      "prefix": "$",
+      "suffix": "T+",
+      "decimals": 0,
+      "caption": "Over a trillion dollars in enterprise IT software spending is gradually migrating from static tools to intelligent workflows.",
+      "comparisonPct": 60,
+      "comparisonLabel": "Portion of contracts reviewing AI clauses at renewal",
+      "narration": "Over a trillion dollars in global software revenue is entering a slow-motion repricing cycle. And when vendors scrambled to respond, they crashed into an even uglier problem: physics.",
+      "durationSec": 10.6,
+      "accent": "red",
+      "source": "Gartner / Global Enterprise Software Spend Estimates",
+      "sfx": "sub-boom"
+    },
+    {
+      "id": "a3-00-card",
+      "type": "chapter-card",
+      "chapterNumber": "ACT III",
+      "title": "The Gross Margin Trap",
+      "subtitle": "Why artificial intelligence turns zero-cost software back into a utility bill.",
+      "narration": "Act three: the gross margin trap, where every smart answer burns silicon, electricity, and profit.",
+      "durationSec": 5,
+      "accent": "gold",
+      "sfx": "whoosh"
+    },
+    {
+      "id": "a3-01-split",
+      "type": "split-compare",
+      "title": "The Hidden Cost Inside Every Prompt",
+      "leftTitle": "Classic Click",
+      "leftValue": "~$0.00",
+      "leftDetail": "Database read uses fractions of a penny of CPU",
+      "rightTitle": "Agent Loop",
+      "rightValue": "$0.05–$0.50",
+      "rightDetail": "Multi-step reasoning burns heavy GPU inference tokens",
+      "narration": "Every time a human clicks a traditional CRM filter, server cost rounds down to zero. When an AI agent reasons through ten tool calls, cloud chips burn real cash.",
+      "durationSec": 10.7,
+      "accent": "red",
+      "source": "Illustrative Cloud Inference vs. CRUD Query Cost",
+      "sfx": "click"
+    },
+    {
+      "id": "a3-02-map",
+      "type": "world-map",
+      "title": "Software Now Runs on Concrete and Power Grids",
+      "subtitle": "Hyperscale GPU clusters anchor modern software margins to physical electricity markets",
+      "highlightCountries": [
+        "840",
+        "276",
+        "392",
+        "156",
+        "356",
+        "528"
+      ],
+      "marker": {
+        "lon": -77.49,
+        "lat": 39.04,
+        "label": "NORTHERN VIRGINIA"
+      },
+      "narration": "Follow the money behind any flashy AI demo and it ends in concrete warehouses from Northern Virginia to Europe and Asia—humming with megawatts of cooling fans and silicon racks.",
+      "durationSec": 10.7,
+      "accent": "blue",
+      "source": "Global Data Center Capacity & Energy Reports",
+      "sfx": "whoosh"
+    },
+    {
+      "id": "a3-03-stat",
+      "type": "kinetic-stat",
+      "label": "Nvidia Data-Center Era Gross Margin",
+      "value": 75,
+      "prefix": "~",
+      "suffix": "%",
+      "decimals": 0,
+      "caption": "Historically software kept 75–80% margins; now chipmakers capture a massive slice of the AI value chain.",
+      "comparisonPct": 75,
+      "comparisonLabel": "Value captured at the hardware bottleneck layer",
+      "narration": "Notice who took the software margin. Nvidia routinely posts gross margins around seventy-five percent—the exact monopoly cushion SaaS companies enjoyed before intelligence needed armies of specialized chips.",
+      "durationSec": 10.7,
+      "accent": "gold",
+      "source": "Nvidia Public SEC Earnings Disclosures (FY2025)",
+      "sfx": "sub-boom"
+    },
+    {
+      "id": "a3-04-chart",
+      "type": "animated-chart",
+      "chartType": "bar",
+      "title": "Cost of Goods Sold: Classic vs. AI Software (Illustrative)",
+      "unitPrefix": "",
+      "unitSuffix": "%",
+      "callout": "Compute Tax",
+      "data": [
+        {
+          "label": "Classic SaaS",
+          "value": 20,
+          "highlight": false
+        },
+        {
+          "label": "Hybrid SaaS",
+          "value": 33,
+          "highlight": false
+        },
+        {
+          "label": "AI Copilot",
+          "value": 48,
+          "highlight": true
+        },
+        {
+          "label": "Heavy Agents",
+          "value": 60,
+          "highlight": true
+        }
+      ],
+      "narration": "If traditional software spends twenty cents per dollar on servers, heavy agent apps can burn forty to sixty cents on models and cloud bills.",
+      "durationSec": 10.8,
+      "accent": "red",
+      "source": "Illustrative Gross Margin Compression Models (Cloud/AI Disclosures)",
+      "sfx": "whoosh"
+    },
+    {
+      "id": "a3-05-phone",
+      "type": "phone-mockup",
+      "appName": "AI POWER USER ALERT",
+      "badge": "UNIT ECONOMICS LOSS",
+      "headline": "Heavy Users Drain Profit",
+      "priceTag": "-$140 Loss",
+      "subline": "Subscriber pays $20/mo flat fee while burning $160/mo in reasoning tokens.",
+      "alertText": "All-you-can-eat AI subscriptions break whenever customers love the product too much.",
+      "narration": "That creates a bizarre inversion. Traditional apps profited when customers logged in daily. Flat-rate AI tools lose money on their most enthusiastic users.",
+      "durationSec": 10.7,
+      "accent": "red",
+      "sfx": "click"
+    },
+    {
+      "id": "a3-06-quote",
+      "type": "newspaper-quote",
+      "publication": "SOFTWARE PRICING CASE STUDY",
+      "dateLabel": "SALESFORCE AGENTFORCE",
+      "headline": "From $2 Conversations to Flex Credits",
+      "quote": "After launching Agentforce at two dollars per AI conversation, Salesforce introduced usage-based Flex Credits priced around ten cents per action—alongside bundled monthly per-user tiers.",
+      "highlightText": "ten cents per action—alongside bundled monthly per-user tiers",
+      "narration": "Watch how fast even SaaS’s king scrambled. Salesforce launched Agentforce at two dollars per chat, added ten-cent credits, then bundled subscriptions back.",
+      "durationSec": 10.9,
+      "accent": "gold",
+      "source": "Salesforce Agentforce Public Pricing Announcements (2024–2025)",
+      "sfx": "paper"
+    },
+    {
+      "id": "a3-07-split",
+      "type": "split-compare",
+      "title": "Two Competing Pricing Bets",
+      "leftTitle": "Microsoft Copilot",
+      "leftValue": "$30/user/mo",
+      "leftDetail": "Classic flat seat add-on stacked atop Office 365",
+      "rightTitle": "Intercom Fin",
+      "rightValue": "$0.99/ticket",
+      "rightDetail": "Pure outcome billing only when an issue resolves",
+      "narration": "Across Silicon Valley, giants placed wildly different bets. Microsoft bolted thirty-dollar monthly Copilot seats onto Office, while Intercom charged ninety-nine cents only when its AI fully solved a ticket.",
+      "durationSec": 10.6,
+      "accent": "blue",
+      "source": "Public Pricing Pages (Microsoft 365 Copilot / Intercom Fin)",
+      "sfx": "click"
+    },
+    {
+      "id": "a3-08-stat",
+      "type": "kinetic-stat",
+      "label": "Example Per-Action AI Credit",
+      "value": 0.1,
+      "prefix": "$",
+      "suffix": "",
+      "decimals": 2,
+      "caption": "Micro-metered agent actions turn software from a flat monthly pass into a spinning utility meter.",
+      "comparisonPct": 60,
+      "comparisonLabel": "Vendors experimenting with hybrid seat + usage pricing",
+      "narration": "Ten cents here, ninety-nine cents there. Slowly, quietly, enterprise software is evolving backward—from unlimited monthly passes into metered electric utilities ticking upward with every completed digital task.",
+      "durationSec": 10.6,
+      "accent": "gold",
+      "source": "Salesforce Flex Credits / Enterprise AI Pricing Benchmarks",
+      "sfx": "whoosh"
+    },
+    {
+      "id": "a3-09-chart",
+      "type": "animated-chart",
+      "chartType": "line",
+      "title": "Rise of Usage & Hybrid Pricing Adoption (Illustrative)",
+      "unitPrefix": "",
+      "unitSuffix": "%",
+      "callout": "Model Shift",
+      "data": [
+        {
+          "label": "2020",
+          "value": 18
+        },
+        {
+          "label": "2021",
+          "value": 24
+        },
+        {
+          "label": "2022",
+          "value": 31
+        },
+        {
+          "label": "2023",
+          "value": 42
+        },
+        {
+          "label": "2024",
+          "value": 54
+        },
+        {
+          "label": "2025",
+          "value": 63,
+          "highlight": true
+        }
+      ],
+      "narration": "Survey after survey shows pure flat-rate subscriptions shrinking as a share of modern pricing sheets. Over half of growing software companies now blend base access with metered consumption tiers.",
+      "durationSec": 10.6,
+      "accent": "green",
+      "source": "Industry Usage-Based Pricing Trend Reports (Illustrative Curve)",
+      "sfx": "whoosh"
+    },
+    {
+      "id": "a3-10-quote",
+      "type": "newspaper-quote",
+      "publication": "DEVELOPER TOOL ECONOMICS",
+      "dateLabel": "CODING IDE SHAKEUP",
+      "headline": "Token Limits Replace Unlimited Coding Plans",
+      "quote": "Rapidly growing AI coding platforms discovered that generous flat subscriptions could not absorb surging reasoning-model requests, forcing pivots toward credit pools, rate caps, and tiered overages.",
+      "highlightText": "credit pools, rate caps, and tiered overages",
+      "narration": "Even breakout AI startups learned this lesson painfully. Popular coding assistants burned through investor cash subsidizing unlimited prompts before hastily adding fast-request caps, credit pools, and overage meters.",
+      "durationSec": 10.7,
+      "accent": "red",
+      "source": "Developer Tool Public Pricing Revisions (2024–2025)",
+      "sfx": "paper"
+    },
+    {
+      "id": "a3-11-phone",
+      "type": "phone-mockup",
+      "appName": "CLOUD API METER",
+      "badge": "24/7 EXECUTION",
+      "headline": "Agent Spun Overnight: 14,200 Calls",
+      "priceTag": "$1,420 Bill",
+      "subline": "An automated workflow retried a failed prompt loop while staff slept.",
+      "alertText": "Metered pricing shifts engineering mistakes straight onto the finance ledger.",
+      "narration": "Think about what happens when code never sleeps. One poorly configured retry loop running at three in the morning can rack up thousands in API bills before sunrise.",
+      "durationSec": 10.3,
+      "accent": "red",
+      "sfx": "click"
+    },
+    {
+      "id": "a3-12-split",
+      "type": "split-compare",
+      "title": "Falling Token Costs vs. Rising Usage",
+      "leftTitle": "Price / Token",
+      "leftValue": "Collapsing",
+      "leftDetail": "Smaller models drop unit costs drastically each year",
+      "rightTitle": "Total Tokens",
+      "rightValue": "Exploding",
+      "rightDetail": "Agentic workflows consume 100× more context & steps",
+      "narration": "Wait—aren’t AI chips getting cheaper every year? Yes, per token. Economists call what happens next Jevons paradox: cheaper intelligence triggers vastly more automated work, keeping bills stubbornly high.",
+      "durationSec": 10.8,
+      "accent": "blue",
+      "source": "LLM API Pricing History & Jevons Paradox Framework",
+      "sfx": "whoosh"
+    },
+    {
+      "id": "a3-13-stat",
+      "type": "kinetic-stat",
+      "label": "Illustrative Annual Inference Cost Drop",
+      "value": 80,
+      "prefix": "-",
+      "suffix": "%",
+      "decimals": 0,
+      "caption": "Equivalent-capability model API prices dropped sharply year over year, even as multi-step agents consumed far more total tokens.",
+      "comparisonPct": 80,
+      "comparisonLabel": "Rapid unit cost deflation for comparable model quality",
+      "narration": "Unit prices for yesterday’s smartest models plunge wildly every twelve months. Yet startups survive only by adopting tomorrow’s heavier reasoning models—trapping margins inside an endless hardware treadmill.",
+      "durationSec": 10.7,
+      "accent": "green",
+      "source": "Public Foundation Model API Price Logs (Illustrative Equivalent-Tier Drop)",
+      "sfx": "whoosh"
+    },
+    {
+      "id": "a3-14-quote",
+      "type": "newspaper-quote",
+      "publication": "CLOUD CFO REALITY CHECK",
+      "dateLabel": "WALL STREET PRESSURE",
+      "headline": "Investors Penalize Unpredictable Revenue",
+      "quote": "Public software shareholders love steady annual subscriptions because next quarter is visible months ahead; consumption revenue swings sharply whenever enterprise clients tighten usage.",
+      "highlightText": "consumption revenue swings sharply whenever enterprise clients tighten usage",
+      "narration": "And here is the trap’s cruelest irony. Even when vendors want usage pricing to protect margins, Wall Street punishes volatile revenue with lower valuation multiples than steady subscriptions.",
+      "durationSec": 10.5,
+      "accent": "gold",
+      "source": "Public SaaS & Consumption Equity Research Notes",
+      "sfx": "paper"
+    },
+    {
+      "id": "a3-15-split",
+      "type": "split-compare",
+      "title": "Stuck Between Two Unforgiving Masters",
+      "leftTitle": "Keep Flat Seats",
+      "leftValue": "Margin Bleed",
+      "leftDetail": "Heavy AI users destroy 80% gross margin cushion",
+      "rightTitle": "Pure Usage Meter",
+      "rightValue": "CFO Revolt",
+      "rightDetail": "Clients hate unpredictable bills & lower stock multiples",
+      "narration": "That impossible dilemma—flat seats bleed compute margins while pure meters terrify CFOs—ignited a full-blown repricing civil war across every boardroom in enterprise technology.",
+      "durationSec": 10.1,
+      "accent": "red",
+      "source": "Enterprise Software Monetization Analysis",
+      "sfx": "sub-boom"
+    },
+    {
+      "id": "a4-00-card",
+      "type": "chapter-card",
+      "chapterNumber": "ACT IV",
+      "title": "The Repricing Civil War",
+      "subtitle": "Inside the tug-of-war between buyers, vendors, regulators, and Wall Street.",
+      "narration": "Act four: the repricing civil war between software giants, regulators, private equity, and fed-up buyers.",
+      "durationSec": 5,
+      "accent": "blue",
+      "sfx": "whoosh"
+    },
+    {
+      "id": "a4-01-quote",
+      "type": "newspaper-quote",
+      "publication": "FEDERAL TRADE COMMISSION · 2024",
+      "dateLabel": "JUNE 2024 LAWSUIT",
+      "headline": "Regulators Target Hidden Cancellation Fees",
+      "quote": "Federal regulators accused Adobe of trapping subscribers inside annual plans paid monthly by obscuring hefty early termination fees and erecting convoluted multi-step cancellation hurdles.",
+      "highlightText": "obscuring hefty early termination fees",
+      "narration": "When subscription frustration boils over, Washington intervenes. In June twenty twenty-four, the FTC sued Adobe over hidden fees and multi-step cancellation mazes.",
+      "durationSec": 10.9,
+      "accent": "red",
+      "source": "FTC Complaint Against Adobe Inc. (June 2024)",
+      "sfx": "paper"
+    },
+    {
+      "id": "a4-02-phone",
+      "type": "phone-mockup",
+      "appName": "SUBSCRIPTION PORTAL",
+      "badge": "EARLY EXIT PENALTY",
+      "headline": "Want to Cancel Your Plan?",
+      "priceTag": "50% Fee",
+      "subline": "Remaining months billed at half rate if canceled before annual lock expires.",
+      "alertText": "Forced lock-in buys short-term revenue — and long-term buyer fury.",
+      "narration": "Nothing signals weakening pricing power faster than hostility at the exit door. When customers feel punished for leaving, they hunt twice as hard for open-source or AI-native replacements.",
+      "durationSec": 10.5,
+      "accent": "red",
+      "sfx": "click"
+    },
+    {
+      "id": "a4-03-split",
+      "type": "split-compare",
+      "title": "The Emerging Compromise Contract",
+      "leftTitle": "Base Platform",
+      "leftValue": "Min Commit",
+      "leftDetail": "Guaranteed annual floor satisfies Wall Street visibility",
+      "rightTitle": "Credit Pool",
+      "rightValue": "Shared Cap",
+      "rightDetail": "Flexible consumption shared across humans & agents",
+      "narration": "Out of the wreckage, a new truce is emerging: minimum annual commitments paired with shared credit pools. Vendors keep Wall Street predictable, while buyers stop paying per idle employee.",
+      "durationSec": 10.6,
+      "accent": "gold",
+      "source": "Enterprise Hybrid Contract Benchmarks (2025)",
+      "sfx": "click"
+    },
+    {
+      "id": "a4-04-stat",
+      "type": "kinetic-stat",
+      "label": "Multi-Year Lock-In Resistance",
+      "value": 3,
+      "prefix": "",
+      "suffix": " yrs",
+      "decimals": 0,
+      "caption": "Traditional three-year fixed seat contracts face pushback as buyers demand flexibility, swap rights, and true-down clauses.",
+      "comparisonPct": 65,
+      "comparisonLabel": "Procurement teams negotiating annual flexibility clauses",
+      "narration": "Remember when signing a rigid three-year seat contract felt standard? Today’s procurement teams demand swap clauses—letting companies trade dead human seats directly into AI execution credits mid-contract.",
+      "durationSec": 10.5,
+      "accent": "blue",
+      "source": "Enterprise SaaS Procurement Trends (Vertice / Zylo Context)",
+      "sfx": "whoosh"
+    },
+    {
+      "id": "a4-05-chart",
+      "type": "animated-chart",
+      "chartType": "bar",
+      "title": "Evolution of Software Billing Models (Illustrative Value)",
+      "unitPrefix": "",
+      "unitSuffix": "x",
+      "callout": "Monetization Arc",
+      "data": [
+        {
+          "label": "Boxed CD",
+          "value": 1,
+          "highlight": false
+        },
+        {
+          "label": "Per-Seat SaaS",
+          "value": 3.5,
+          "highlight": false
+        },
+        {
+          "label": "Pure Usage",
+          "value": 4.1,
+          "highlight": false
+        },
+        {
+          "label": "Hybrid / Outcome",
+          "value": 5,
+          "highlight": true
+        }
+      ],
+      "narration": "Step back and the historical arc clicks into focus. Software moved from selling physical boxes, to renting digital seats, to charging only when real business outcomes actually clear.",
+      "durationSec": 10.4,
+      "accent": "green",
+      "source": "Illustrative Software Monetization Evolution",
+      "sfx": "whoosh"
+    },
+    {
+      "id": "a4-06-map",
+      "type": "world-map",
+      "title": "Open-Weight Models Attack Closed Margins",
+      "subtitle": "Competitive models from the US, France, and China erode proprietary software moats",
+      "highlightCountries": [
+        "840",
+        "250",
+        "156",
+        "276",
+        "826"
+      ],
+      "marker": {
+        "lon": 2.35,
+        "lat": 48.86,
+        "label": "PARIS · OPEN AI"
+      },
+      "narration": "Meanwhile, geography complicated every pricing meeting. Open-weight models shipped from labs in California, Paris, and China—giving software buyers cheap self-hosted brains immune to Silicon Valley’s markup.",
+      "durationSec": 10.4,
+      "accent": "green",
+      "source": "Global Open-Weight AI Model Releases (2024–2025)",
+      "sfx": "whoosh"
+    },
+    {
+      "id": "a4-07-quote",
+      "type": "newspaper-quote",
+      "publication": "PRIVATE EQUITY SOFTWARE PLAYBOOK",
+      "dateLabel": "BUYOUT CONSOLIDATION",
+      "headline": "Extracting Cash From Sticky Legacy Suites",
+      "quote": "Private equity giants acquired dozens of maturing SaaS firms at discounted multiples, cutting bloated marketing budgets while raising prices on deeply entrenched corporate customers hesitant to migrate.",
+      "highlightText": "raising prices on deeply entrenched corporate customers",
+      "narration": "Whenever growth stalls, buyout titans circle like sharks. Firms like Thoma Bravo and Vista Equity scoop up sluggish software brands, slash sales overhead, and quietly monetize switching-cost inertia.",
+      "durationSec": 10.8,
+      "accent": "gold",
+      "source": "Enterprise Software M&A & Private Equity Coverage",
+      "sfx": "paper"
+    },
+    {
+      "id": "a4-08-split",
+      "type": "split-compare",
+      "title": "Model Labs Moving Up the Food Chain",
+      "leftTitle": "2023 Role",
+      "leftValue": "Pipe Supplier",
+      "leftDetail": "Sell raw API tokens to SaaS incumbents below",
+      "rightTitle": "2026 Role",
+      "rightValue": "Direct Rival",
+      "rightDetail": "Enterprise workspaces, connectors & built-in agents",
+      "narration": "Incumbents face a pincer attack from above too. Foundation labs are no longer content supplying raw API pipes—they are launching polished enterprise workspaces competing directly for employee screens.",
+      "durationSec": 10.5,
+      "accent": "red",
+      "source": "Enterprise AI Platform Product Roadmaps (2024–2025)",
+      "sfx": "click"
+    },
+    {
+      "id": "a4-09-stat",
+      "type": "kinetic-stat",
+      "label": "Annual Enterprise Seat Audit Savings (Illustrative)",
+      "value": 22,
+      "prefix": "",
+      "suffix": "%",
+      "decimals": 0,
+      "caption": "Organizations actively consolidating overlapping tools and reclaiming inactive logins routinely trim a fifth of SaaS bills.",
+      "comparisonPct": 22,
+      "comparisonLabel": "Illustrative cost reduction from structured license cleanup",
+      "narration": "Whole startups now exist solely to hunt wasted software licenses. A disciplined ninety-day audit typically reclaims around twenty percent of annual spend—pure free cash without firing a single worker.",
+      "durationSec": 10.6,
+      "accent": "green",
+      "source": "Illustrative Range Based on SaaS Management Platform Case Studies",
+      "sfx": "whoosh"
+    },
+    {
+      "id": "a4-10-phone",
+      "type": "phone-mockup",
+      "appName": "PROCUREMENT WAR ROOM",
+      "badge": "CONSOLIDATION WIN",
+      "headline": "3 Redundant Tools Cut to 1",
+      "priceTag": "Saved $310K",
+      "subline": "Replaced overlapping project trackers, AI writers, and survey add-ons.",
+      "alertText": "Best-of-breed tool sprawl is giving way to fewer, deeper platforms.",
+      "narration": "For ten years, startups told IT leaders to buy twenty specialized apps instead of one suite. Now exhausted CIOs are swinging violently back toward consolidation—cutting three invoices into one.",
+      "durationSec": 10.5,
+      "accent": "blue",
+      "sfx": "click"
+    },
+    {
+      "id": "a4-11-quote",
+      "type": "newspaper-quote",
+      "publication": "OUTCOME BILLING CHALLENGES",
+      "dateLabel": "ATTRIBUTION PROBLEM",
+      "headline": "Who Actually Closed the Deal?",
+      "quote": "Paying software vendors per business outcome sounds fair in theory, yet enterprises quickly discover messy attribution disputes whenever both human staff and AI agents touch the same sale.",
+      "highlightText": "messy attribution disputes whenever both human staff and AI agents",
+      "narration": "Outcome pricing sounds spotless on stage—until lawyers read the contract. If an AI drafts an email, a human takes the call, and marketing ran an ad, who earned commission?",
+      "durationSec": 10.6,
+      "accent": "gold",
+      "source": "CFO Dive & Enterprise Contract Design Analyses",
+      "sfx": "paper"
+    },
+    {
+      "id": "a4-12-chart",
+      "type": "animated-chart",
+      "chartType": "bar",
+      "title": "How Easy Is Outcome Verification? (Illustrative)",
+      "unitPrefix": "",
+      "unitSuffix": "%",
+      "callout": "Clarity Score",
+      "data": [
+        {
+          "label": "Ticket Resolved",
+          "value": 88,
+          "highlight": true
+        },
+        {
+          "label": "Invoice Matched",
+          "value": 84,
+          "highlight": true
+        },
+        {
+          "label": "Code PR Merged",
+          "value": 62,
+          "highlight": false
+        },
+        {
+          "label": "Sales Deal Won",
+          "value": 29,
+          "highlight": false
+        }
+      ],
+      "narration": "That explains why outcome fees thrive first in clear, binary lanes—resolved support tickets and reconciled invoices—while struggling anywhere credit gets blurred across human judgment, brand, and timing.",
+      "durationSec": 10.5,
+      "accent": "blue",
+      "source": "Illustrative Enterprise Outcome-Pricing Measurability Index",
+      "sfx": "whoosh"
+    },
+    {
+      "id": "a4-13-split",
+      "type": "split-compare",
+      "title": "Data Gravity vs. Switching Cost",
+      "leftTitle": "Fake Moat",
+      "leftValue": "UI Habit",
+      "leftDetail": "Employees prefer familiar colors & keyboard shortcuts",
+      "rightTitle": "Real Moat",
+      "rightValue": "Ledger Truth",
+      "rightDetail": "Years of audited records, permissions & tax history",
+      "narration": "Through all this noise, the smartest buyers stopped confusing familiarity with irreplaceability. Muscle memory vanishes in a month; ten years of audited financial history stays bolted to the floor.",
+      "durationSec": 10.6,
+      "accent": "green",
+      "source": "Enterprise Architecture Risk Frameworks",
+      "sfx": "click"
+    },
+    {
+      "id": "a4-14-stat",
+      "type": "kinetic-stat",
+      "label": "The Silent Rise of API-First Work",
+      "value": 90,
+      "prefix": "",
+      "suffix": "%",
+      "decimals": 0,
+      "caption": "In agentic enterprises, software increasingly serves machine-to-machine workflows rather than human browser clicks.",
+      "comparisonPct": 90,
+      "comparisonLabel": "Illustrative share of routine data lookups shifting to agents",
+      "narration": "Imagine walking into an office where nine out of ten software queries come from autonomous programs via APIs—never opening a browser window, never clicking a glowing upgrade banner.",
+      "durationSec": 10.3,
+      "accent": "blue",
+      "source": "Illustrative Agentic Workflow Projection",
+      "sfx": "whoosh"
+    },
+    {
+      "id": "a4-15-quote",
+      "type": "newspaper-quote",
+      "publication": "SOFTWARE ANALYST CONSENSUS",
+      "dateLabel": "HEADLESS FUTURE",
+      "headline": "SaaS Survives — Seat Taxes Shrink",
+      "quote": "Software is not dying as an industry, but the era of collecting effortless hundred-dollar monthly rents simply because a company grew its payroll is permanently coming to an end.",
+      "highlightText": "collecting effortless hundred-dollar monthly rents",
+      "narration": "Make no mistake: enterprise software is not disappearing. What is collapsing is the lazy miracle of taxing every new name added to a company’s payroll directory.",
+      "durationSec": 10.2,
+      "accent": "red",
+      "source": "Public Enterprise Software Industry Commentary (2025)",
+      "sfx": "paper"
+    },
+    {
+      "id": "a5-00-card",
+      "type": "chapter-card",
+      "chapterNumber": "ACT V",
+      "title": "Systems of Record vs. Ghost Seats",
+      "subtitle": "Separating the durable platforms from the billion-dollar wrappers.",
+      "narration": "Act five: who survives the great software reset, and which billion-dollar habits die forever.",
+      "durationSec": 5,
+      "accent": "green",
+      "sfx": "whoosh"
+    },
+    {
+      "id": "a5-01-split",
+      "type": "split-compare",
+      "title": "The Three-Layer Survival Test",
+      "leftTitle": "Ghost Seat Risk",
+      "leftValue": "Thin Apps",
+      "leftDetail": "Single-player utilities, copy templates, basic forms",
+      "rightTitle": "Fortress Core",
+      "rightValue": "Record + Trust",
+      "rightDetail": "Compliance, audited data, cross-team orchestration",
+      "narration": "Strip away marketing buzzwords and survival comes down to one brutal test. Does a platform hold legally binding records and orchestrate risk—or does it merely display pretty forms?",
+      "durationSec": 10.6,
+      "accent": "green",
+      "source": "Enterprise Software Moat Frameworks",
+      "sfx": "click"
+    },
+    {
+      "id": "a5-02-quote",
+      "type": "newspaper-quote",
+      "publication": "REGULATORY LIABILITY REALITY",
+      "dateLabel": "ACCOUNTABILITY MOAT",
+      "headline": "Who Gets Sued When an Agent Fails?",
+      "quote": "An AI model can draft a payroll filing or audit ledger in seconds, yet regulators and boards still require insured, accountable software systems willing to stand behind legal compliance.",
+      "highlightText": "insured, accountable software systems willing to stand behind legal compliance",
+      "narration": "Here is Silicon Valley’s favorite blind spot: accountability. A clever chatbot can calculate payroll in three seconds—but nobody puts a hallucinating prompt in charge of wiring IRS taxes.",
+      "durationSec": 10.8,
+      "accent": "blue",
+      "source": "Enterprise Risk & Compliance Industry Analyses",
+      "sfx": "paper"
+    },
+    {
+      "id": "a5-03-stat",
+      "type": "kinetic-stat",
+      "label": "Target Seat-to-Agent Transition Window",
+      "value": 5,
+      "prefix": "",
+      "suffix": " yrs",
+      "decimals": 0,
+      "caption": "Enterprise core migrations happen slowly because ERP, banking, and compliance integrations span thousands of workflows.",
+      "comparisonPct": 45,
+      "comparisonLabel": "Gradual hybrid coexistence over next half-decade",
+      "narration": "That is why the collapse feels quiet rather than explosive. Corporations do not rip out databases overnight; instead, over five years, budgets bleed away at every annual renewal.",
+      "durationSec": 10.5,
+      "accent": "gold",
+      "source": "Illustrative Enterprise Migration Cycle Framework",
+      "sfx": "whoosh"
+    },
+    {
+      "id": "a5-04-chart",
+      "type": "animated-chart",
+      "chartType": "line",
+      "title": "Illustrative Corporate Budget Shift: Seats vs. AI Credits",
+      "unitPrefix": "",
+      "unitSuffix": "%",
+      "callout": "Budget Crossover",
+      "data": [
+        {
+          "label": "2022",
+          "value": 8
+        },
+        {
+          "label": "2023",
+          "value": 14
+        },
+        {
+          "label": "2024",
+          "value": 23
+        },
+        {
+          "label": "2025",
+          "value": 34
+        },
+        {
+          "label": "2026*",
+          "value": 44
+        },
+        {
+          "label": "2027*",
+          "value": 52,
+          "highlight": true
+        }
+      ],
+      "narration": "Follow the curve forward. Each renewal cycle trims another slice of human dashboard seats and shifts those dollars into shared credit pools feeding automated workflows running quietly behind the curtain.",
+      "durationSec": 10.7,
+      "accent": "green",
+      "source": "Illustrative Enterprise Budget Reallocation Projection (*Projected)",
+      "sfx": "whoosh"
+    },
+    {
+      "id": "a5-05-phone",
+      "type": "phone-mockup",
+      "appName": "NEXT-GEN CFO PLAYBOOK",
+      "badge": "RULE #1",
+      "headline": "Separate Data From Interface",
+      "priceTag": "Own Exports",
+      "subline": "Mandate open API access and penalty-free full database export in every contract.",
+      "alertText": "If you cannot take your records cleanly, you are renting a cage.",
+      "narration": "Rule one of the new buyer playbook: separate your data from the screen. Never sign an enterprise contract without guaranteed open API access and painless export of every record.",
+      "durationSec": 10.6,
+      "accent": "blue",
+      "sfx": "click"
+    },
+    {
+      "id": "a5-06-split",
+      "type": "split-compare",
+      "title": "Hard Caps Beat Blank Checks",
+      "leftTitle": "Dangerous Clause",
+      "leftValue": "Uncapped",
+      "leftDetail": "Auto-billing overages at full retail credit rates",
+      "rightTitle": "Smart Clause",
+      "rightValue": "Hard Cap",
+      "rightDetail": "Alerts at 75%, auto-throttle at 100%, volume tiers",
+      "narration": "Rule two: never hand any AI vendor an uncapped credit meter. Insist on written alerts at seventy-five percent usage, automatic spending ceilings, and steep volume discounts before signing.",
+      "durationSec": 10.4,
+      "accent": "green",
+      "source": "Enterprise Procurement Negotiation Playbook",
+      "sfx": "click"
+    },
+    {
+      "id": "a5-07-quote",
+      "type": "newspaper-quote",
+      "publication": "SMALL BUSINESS ECONOMICS",
+      "dateLabel": "DEMOCRATIZED TOOLS",
+      "headline": "Tiny Teams Gain Fortune 500 Leverage",
+      "quote": "While giant software incumbents scramble to defend high-margin seat counts, five-person companies gain access to automated legal, finance, coding, and support capabilities once affordable only to conglomerates.",
+      "highlightText": "once affordable only to conglomerates",
+      "narration": "Yet for small teams and founders, this collapse is pure liberation. Five people working from a kitchen table can suddenly automate workflows that once demanded fifty salaries and massive contracts.",
+      "durationSec": 10.7,
+      "accent": "gold",
+      "source": "Small Business AI Adoption Commentary",
+      "sfx": "paper"
+    },
+    {
+      "id": "a5-08-map",
+      "type": "world-map",
+      "title": "Global Competition Drives Prices Down",
+      "subtitle": "Distributed engineering teams in North America, Europe, and Asia build leaner AI-native challengers",
+      "highlightCountries": [
+        "840",
+        "124",
+        "826",
+        "276",
+        "356",
+        "392"
+      ],
+      "marker": {
+        "lon": 77.59,
+        "lat": 12.97,
+        "label": "BENGALURU"
+      },
+      "narration": "Across Bengaluru, Toronto, Berlin, Tokyo, and Austin, leaner startups built from scratch on AI agents operate with a fraction of legacy headcount—undercutting incumbents locked into expensive sales armies.",
+      "durationSec": 10.5,
+      "accent": "green",
+      "source": "Global Startup Ecosystem Reports",
+      "sfx": "whoosh"
+    },
+    {
+      "id": "a5-09-stat",
+      "type": "kinetic-stat",
+      "label": "The New Startup Revenue Efficiency",
+      "value": 2,
+      "prefix": "$",
+      "suffix": "M+",
+      "decimals": 0,
+      "caption": "Elite AI-native teams generate dramatically higher revenue per employee than classic 2015-era SaaS peers.",
+      "comparisonPct": 82,
+      "comparisonLabel": "Shift toward smaller teams powered by deep automation",
+      "narration": "Legacy cloud firms bragged about raising huge rounds to hire armies of account executives. Modern challengers reach millions in revenue per employee—proving the old bloated playbook is rapidly expiring.",
+      "durationSec": 10.6,
+      "accent": "gold",
+      "source": "Illustrative AI-Native Startup Efficiency Benchmarks",
+      "sfx": "whoosh"
+    },
+    {
+      "id": "a5-10-chart",
+      "type": "animated-chart",
+      "chartType": "bar",
+      "title": "Who Wins the Next Decade of Software? (Illustrative)",
+      "unitPrefix": "",
+      "unitSuffix": "/10",
+      "callout": "Durability",
+      "data": [
+        {
+          "label": "Copycat UI",
+          "value": 2,
+          "highlight": false
+        },
+        {
+          "label": "Flat Seat CRM",
+          "value": 4.8,
+          "highlight": false
+        },
+        {
+          "label": "AI Compute",
+          "value": 8.6,
+          "highlight": true
+        },
+        {
+          "label": "Core Ledger",
+          "value": 8.9,
+          "highlight": true
+        }
+      ],
+      "narration": "Follow the durability score. Copycat interfaces evaporate, flat seat tools shrink, while the owners of physical compute and irreplaceable systems of record quietly negotiate the new digital tollbooths.",
+      "durationSec": 10.4,
+      "accent": "blue",
+      "source": "Illustrative Long-Term Software Moat Ranking",
+      "sfx": "whoosh"
+    },
+    {
+      "id": "a5-11-phone",
+      "type": "phone-mockup",
+      "appName": "FINAL BUYER CHECKLIST",
+      "badge": "AUDIT TODAY",
+      "headline": "Ask One Brutal Question",
+      "priceTag": "ROI First",
+      "subline": "Does this tool replace completed work — or just charge an AI tax on old habits?",
+      "alertText": "Audit idle logins, cap credit meters, and refuse automatic renewal hikes.",
+      "narration": "Whenever a vendor pitches an AI upgrade, ask one razor-sharp question. Does this actually eliminate finished work on our ledger—or simply tack an AI tax onto old habits?",
+      "durationSec": 10.3,
+      "accent": "green",
+      "sfx": "click"
+    },
+    {
+      "id": "a5-12-quote",
+      "type": "newspaper-quote",
+      "publication": "THE HIDDEN LEDGER PRINCIPLE",
+      "dateLabel": "PRICING TRUTH",
+      "headline": "Every Rent Eventually Meets Its Replacement",
+      "quote": "Whenever an industry builds eighty-percent margins by charging a toll on human friction, technology eventually arrives to erase the friction—and force the tollbooth back down toward real cost.",
+      "highlightText": "force the tollbooth back down toward real cost",
+      "narration": "History writes the same footnote over every golden business model. Whenever an industry builds eighty-percent margins taxing friction, invention eventually strips the friction away and exposes true cost.",
+      "durationSec": 10.6,
+      "accent": "gold",
+      "source": "The Hidden Ledger Editorial Synthesis",
+      "sfx": "paper"
+    },
+    {
+      "id": "a5-13-split",
+      "type": "split-compare",
+      "title": "Software’s Identity Crisis Resolved",
+      "leftTitle": "Old Promise",
+      "leftValue": "Rent Access",
+      "leftDetail": "Sell glowing buttons and hope humans stay busy",
+      "rightTitle": "New Promise",
+      "rightValue": "Deliver Output",
+      "rightDetail": "Get paid only when measurable problems disappear",
+      "narration": "Software was never about glowing buttons on a monitor. It was about finished work—and AI just forced the bill to match reality.",
+      "durationSec": 10.3,
+      "accent": "green",
+      "source": "The Hidden Ledger — Episode 04 Synthesis",
+      "sfx": "click"
+    },
+    {
+      "id": "ep-01-stat",
+      "type": "kinetic-stat",
+      "label": "The Golden Age of Per-Seat Rent",
+      "value": 25,
+      "prefix": "~",
+      "suffix": " yrs",
+      "decimals": 0,
+      "caption": "From Salesforce’s 1999 launch to the 2024–2026 agentic pivot, pure seat pricing ruled a quarter-century.",
+      "comparisonPct": 100,
+      "comparisonLabel": "One of the highest-margin business eras ever recorded",
+      "narration": "Twenty-five years. From nineteen ninety-nine to the rise of autonomous agents, per-seat cloud software gave humanity one of the most lucrative tollbooths ever designed on paper.",
+      "durationSec": 10.3,
+      "accent": "gold",
+      "source": "Enterprise Software Historical Timeline (1999–2025)",
+      "sfx": "whoosh"
+    },
+    {
+      "id": "ep-02-quote",
+      "type": "newspaper-quote",
+      "publication": "ECONOMIC PATTERN",
+      "dateLabel": "BEYOND SOFTWARE",
+      "headline": "When Perception Masks Abundance",
+      "quote": "Per-seat pricing proved that products costing almost nothing to reproduce can command fortunes—so long as buyers believe there is no alternative to paying the monthly gatekeeper.",
+      "highlightText": "products costing almost nothing to reproduce can command fortunes",
+      "narration": "Yet software was not the first industry to spin near-zero reproduction cost into astronomical prices. It was not even the boldest illusion ever sold to ordinary shoppers.",
+      "durationSec": 10.4,
+      "accent": "blue",
+      "source": "The Hidden Ledger Series Arc",
+      "sfx": "paper"
+    },
+    {
+      "id": "ep-03-split",
+      "type": "split-compare",
+      "title": "Two Masters of Manufactured Pricing",
+      "leftTitle": "Episode 04",
+      "leftValue": "Seat Rent",
+      "leftDetail": "Tax every employee login until AI agents arrive",
+      "rightTitle": "Episode 05",
+      "rightValue": "Stone Vaults",
+      "rightDetail": "Lock away carbon crystals until reactors arrive",
+      "narration": "Software giants protected margins with locked digital seats. A century earlier, another empire built an even tighter monopoly—by locking glittering stones underground and rewriting human romance.",
+      "durationSec": 10.4,
+      "accent": "gold",
+      "source": "The Hidden Ledger Episode Bridge",
+      "sfx": "click"
+    },
+    {
+      "id": "ep-04-phone",
+      "type": "phone-mockup",
+      "appName": "THE HIDDEN LEDGER",
+      "badge": "SUBSCRIBE & SHARE",
+      "headline": "Follow the Money Behind Everyday Prices",
+      "priceTag": "Ep. 04 Complete",
+      "subline": "New deep-dive business & economic documentaries every week.",
+      "alertText": "Next up: De Beers, N.W. Ayer, and the lab-grown diamond earthquake.",
+      "narration": "If you enjoyed peeling back software’s billing sheet, follow The Hidden Ledger—because our next story exposes the twentieth century’s greatest scarcity illusion.",
+      "durationSec": 10.5,
+      "accent": "blue",
+      "sfx": "whoosh"
+    },
+    {
+      "id": "ep-05-outro",
+      "type": "hook-title",
+      "kicker": "NEXT ON THE HIDDEN LEDGER",
+      "headline": "Scarcity Was Always Negotiable.",
+      "subheadline": "Up next: How one company convinced the entire world that diamonds are rare.",
+      "narration": "Software relied on locked seats. Next, step inside the London vaults where one cartel convinced the entire planet that diamonds are rare—and forever.",
+      "durationSec": 10.1,
+      "accent": "gold",
+      "sfx": "sub-boom"
+    }
+  ]
+}

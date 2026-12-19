@@ -1,0 +1,131 @@
+{
+  "id": "s19-stock-index-trillions",
+  "title": "How Three Companies Control $20 Trillion of Index Funds",
+  "format": "short",
+  "fps": 30,
+  "voice": "am_michael",
+  "showCaptions": true,
+  "seriesLabel": "THE HIDDEN LEDGER",
+  "scenes": [
+    {
+      "id": "hook",
+      "type": "hook-title",
+      "kicker": "PASSIVE POWER",
+      "headline": "Three Firms. Every Major Brand.",
+      "subheadline": "Look inside almost any S&P 500 shareholder list.",
+      "narration": "Open the top shareholder list for Apple, Microsoft, or Coke. Three names appear again and again: Vanguard, BlackRock, and State Street.",
+      "durationSec": 5.1,
+      "accent": "gold",
+      "sfx": "sub-boom"
+    },
+    {
+      "id": "stat-sp500",
+      "type": "kinetic-stat",
+      "label": "Avg. Combined S&P 500 Stake",
+      "value": 25,
+      "prefix": "~",
+      "suffix": "%",
+      "decimals": 0,
+      "caption": "Together they hold roughly one-quarter of the average S&P 500 company.",
+      "comparisonPct": 88,
+      "comparisonLabel": "S&P 500 firms where they're #1 shareholder",
+      "narration": "Together, these three asset managers hold roughly twenty-five percent of the average S&P 500 company — for millions of everyday savers.",
+      "durationSec": 5.2,
+      "accent": "gold",
+      "source": "Academic Governance Studies / Institutional Filings",
+      "sfx": "whoosh"
+    },
+    {
+      "id": "chart-big3",
+      "type": "animated-chart",
+      "chartType": "bar",
+      "title": "Avg. Stake in S&P 500 Companies",
+      "unitPrefix": "",
+      "unitSuffix": "%",
+      "callout": "~25% Combined",
+      "data": [
+        { "label": "State Street", "value": 4.9, "highlight": false },
+        { "label": "BlackRock", "value": 8.5, "highlight": false },
+        { "label": "Vanguard", "value": 11.3, "highlight": true }
+      ],
+      "narration": "On average, State Street holds nearly five percent, BlackRock eight and a half, and Vanguard over eleven percent of America's biggest firms.",
+      "durationSec": 5.3,
+      "accent": "blue",
+      "source": "Recent S&P 500 Institutional Ownership Estimates",
+      "sfx": "whoosh"
+    },
+    {
+      "id": "split-truth",
+      "type": "split-compare",
+      "title": "The Crucial Distinction",
+      "leftTitle": "Who Owns the Cash",
+      "leftValue": "You Do",
+      "leftDetail": "401(k)s, IRAs, pensions, ETFs",
+      "rightTitle": "Who Casts Votes",
+      "rightValue": "The Big 3",
+      "rightDetail": "Centralized proxy voting teams",
+      "narration": "They don't own those trillions for themselves — it's your retirement money. Yet their stewardship teams still cast millions of corporate votes.",
+      "durationSec": 5.2,
+      "accent": "gold",
+      "source": "SEC / Asset Manager Stewardship Disclosures",
+      "sfx": "whoosh"
+    },
+    {
+      "id": "quote-gov",
+      "type": "newspaper-quote",
+      "publication": "CORPORATE GOVERNANCE",
+      "dateLabel": "INDEX FUND ERA",
+      "headline": "Concentration Without Precedent",
+      "quote": "Even as passive index funds lower fees for everyday savers, centralized proxy voting power places historic influence inside just three firms.",
+      "highlightText": "historic influence inside just three firms",
+      "narration": "Low-fee index funds transformed retirement investing. Still, researchers warn centralized voting creates historic influence inside just three firms.",
+      "durationSec": 5.2,
+      "accent": "red",
+      "source": "Corporate Governance Research Literature",
+      "sfx": "paper"
+    },
+    {
+      "id": "phone-401k",
+      "type": "phone-mockup",
+      "appName": "RETIREMENT APP",
+      "badge": "0.03% FEE",
+      "headline": "S&P 500 Index Fund",
+      "priceTag": "$33T+ AUM",
+      "subline": "Combined total global assets across stocks, bonds, and cash.",
+      "alertText": "Every paycheck automatically feeds the same giant funds.",
+      "narration": "Every payday, automatic 401(k) contributions flow into ultra-cheap index funds — pushing total assets across all markets past thirty-three trillion.",
+      "durationSec": 5.4,
+      "accent": "green",
+      "source": "BlackRock, Vanguard & State Street Public AUM",
+      "sfx": "click"
+    },
+    {
+      "id": "map-flows",
+      "type": "world-map",
+      "title": "Wall Street's Global Reach",
+      "subtitle": "U.S. index giants invest across every major market",
+      "highlightCountries": ["840", "826", "276", "392", "124"],
+      "marker": {
+        "lon": -74.01,
+        "lat": 40.71,
+        "label": "NEW YORK / VALLEY FORGE"
+      },
+      "narration": "Headquartered on the U.S. East Coast, their passive funds now touch stock exchanges from London to Frankfurt and Tokyo.",
+      "durationSec": 4.9,
+      "accent": "blue",
+      "source": "Global ETF & Index Industry Data",
+      "sfx": "whoosh"
+    },
+    {
+      "id": "closing",
+      "type": "hook-title",
+      "kicker": "THE HIDDEN LEDGER",
+      "headline": "Your Money. Their Vote.",
+      "subheadline": "Follow The Hidden Ledger for hidden economics daily.",
+      "narration": "Index funds win on low fees — just remember who holds the ballot. Follow The Hidden Ledger for hidden economics daily.",
+      "durationSec": 4.9,
+      "accent": "gold",
+      "sfx": "sub-boom"
+    }
+  ]
+}

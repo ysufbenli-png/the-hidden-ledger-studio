@@ -1,0 +1,130 @@
+{
+  "id": "s01-costco-hotdog-loss-leader",
+  "title": "Why Costco Still Sells a $1.50 Hot Dog",
+  "format": "short",
+  "fps": 30,
+  "voice": "am_michael",
+  "showCaptions": true,
+  "seriesLabel": "THE HIDDEN LEDGER",
+  "scenes": [
+    {
+      "id": "hook",
+      "type": "hook-title",
+      "kicker": "HIDDEN ECONOMICS",
+      "headline": "Why Costco Refuses to Raise $1.50",
+      "subheadline": "Same hot dog price since 1985. That's not charity.",
+      "narration": "Costco hasn't raised its hot dog price since 1985 — and that loss makes billions.",
+      "durationSec": 4.4,
+      "accent": "red",
+      "sfx": "sub-boom"
+    },
+    {
+      "id": "split-inflation",
+      "type": "split-compare",
+      "title": "40 Years of Inflation",
+      "leftTitle": "Costco Today",
+      "leftValue": "$1.50",
+      "leftDetail": "Hot dog + 20 oz soda",
+      "rightTitle": "Inflation Adjusted",
+      "rightValue": "$4.50+",
+      "rightDetail": "1985 dollars in today's cash",
+      "narration": "Adjusted for inflation, that combo should cost over four dollars fifty today. Costco froze it at one fifty.",
+      "durationSec": 5.0,
+      "accent": "gold",
+      "source": "U.S. BLS CPI Inflation Calculator",
+      "sfx": "whoosh"
+    },
+    {
+      "id": "stat-volume",
+      "type": "kinetic-stat",
+      "label": "Hot Dog Combos Sold Annually",
+      "value": 200,
+      "prefix": "",
+      "suffix": "M+",
+      "decimals": 0,
+      "caption": "Costco even built its own hot dog factories to cut out suppliers.",
+      "comparisonPct": 93,
+      "comparisonLabel": "US & Canada membership renewal rate",
+      "narration": "They sell over 200 million combos a year — and keep 93 percent of members renewing.",
+      "durationSec": 5.1,
+      "accent": "green",
+      "source": "Costco Wholesale FY2024 Annual Report",
+      "sfx": "click"
+    },
+    {
+      "id": "quote-sinegal",
+      "type": "newspaper-quote",
+      "publication": "CO-FOUNDER LEGEND",
+      "dateLabel": "COSTCO CULTURE",
+      "headline": "The Most Famous Threat in Retail",
+      "quote": "When CEO Craig Jelinek said they were losing money, co-founder Jim Sinegal told him: If you raise the price of the hot dog, I will kill you.",
+      "highlightText": "If you raise the price of the hot dog, I will kill you.",
+      "narration": "When the CEO complained about losing money, Costco's co-founder warned him never to touch the price.",
+      "durationSec": 5.2,
+      "accent": "red",
+      "source": "Public Remarks Reported by CNBC / Seattle Times",
+      "sfx": "paper"
+    },
+    {
+      "id": "chart-profit",
+      "type": "animated-chart",
+      "chartType": "bar",
+      "title": "Where Costco Really Earns Profit",
+      "unitPrefix": "$",
+      "unitSuffix": "B",
+      "callout": "Fees Power Net Income",
+      "data": [
+        { "label": "Membership Fees", "value": 4.8, "highlight": true },
+        { "label": "Net Income", "value": 7.4, "highlight": false }
+      ],
+      "narration": "Because Costco isn't selling hot dogs. Membership fees alone hit 4.8 billion dollars — about two-thirds of net income.",
+      "durationSec": 5.4,
+      "accent": "gold",
+      "source": "Costco Wholesale FY2024 Form 10-K (Rounded)",
+      "sfx": "whoosh"
+    },
+    {
+      "id": "phone-card",
+      "type": "phone-mockup",
+      "appName": "MEMBERSHIP ECONOMICS",
+      "badge": "LOSS LEADER TRAP",
+      "headline": "Come For Lunch. Spend $150.",
+      "priceTag": "$65 / yr",
+      "subline": "A cheap snack builds unbeatable trust before you fill the cart.",
+      "alertText": "Trust drops your guard on bulk buys inside the warehouse.",
+      "narration": "That one-fifty hot dog pays for itself the second you pay sixty-five dollars a year and walk inside.",
+      "durationSec": 5.2,
+      "accent": "blue",
+      "source": "Illustrative Warehouse Shopping Model",
+      "sfx": "click"
+    },
+    {
+      "id": "map-global",
+      "type": "world-map",
+      "title": "One Price Hook, Global Loyalty",
+      "subtitle": "Major markets running the warehouse membership model",
+      "highlightCountries": ["840", "826", "392", "250"],
+      "marker": {
+        "lon": -122.0,
+        "lat": 47.5,
+        "label": "ISSAQUAH, WA"
+      },
+      "narration": "From Seattle to London, Tokyo, and Paris, the food court turns skepticism into lifelong loyalty.",
+      "durationSec": 4.9,
+      "accent": "blue",
+      "source": "Costco Global Warehouse Locations",
+      "sfx": "whoosh"
+    },
+    {
+      "id": "closing",
+      "type": "hook-title",
+      "kicker": "THE HIDDEN LEDGER",
+      "headline": "Cheap Bait. Billion-Dollar Moat.",
+      "subheadline": "Follow The Hidden Ledger for hidden economics daily.",
+      "narration": "The hot dog isn't lunch. It's marketing. Follow The Hidden Ledger for hidden economics daily.",
+      "durationSec": 4.6,
+      "accent": "gold",
+      "sfx": "sub-boom"
+    }
+  ]
+}

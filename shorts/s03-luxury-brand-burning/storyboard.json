@@ -1,0 +1,129 @@
+{
+  "id": "s03-luxury-brand-burning",
+  "title": "Why Luxury Brands Destroy Unsold Stock",
+  "format": "short",
+  "fps": 30,
+  "voice": "am_michael",
+  "showCaptions": true,
+  "seriesLabel": "THE HIDDEN LEDGER",
+  "scenes": [
+    {
+      "id": "hook",
+      "type": "hook-title",
+      "kicker": "SCARCITY ECONOMICS",
+      "headline": "Why Luxury Brands Burn Goods",
+      "subheadline": "They would rather turn bags to ash than put them on sale.",
+      "narration": "Some luxury brands would rather burn millions in unsold goods than sell them at a discount.",
+      "durationSec": 4.4,
+      "accent": "red",
+      "sfx": "sub-boom"
+    },
+    {
+      "id": "stat-burberry",
+      "type": "kinetic-stat",
+      "label": "Burberry Unsold Stock Destroyed (FY2018)",
+      "value": 28.6,
+      "prefix": "£",
+      "suffix": "M",
+      "decimals": 1,
+      "caption": "Clothing, accessories, and perfume worth ~£28.6M destroyed in a single year.",
+      "comparisonPct": 100,
+      "comparisonLabel": "Zero clearance rack markdowns",
+      "narration": "In one year alone, Burberry admitted destroying 28.6 million pounds of unsold clothes and perfume.",
+      "durationSec": 5.2,
+      "accent": "red",
+      "source": "Burberry FY2017–18 Annual Report",
+      "sfx": "whoosh"
+    },
+    {
+      "id": "split-choice",
+      "type": "split-compare",
+      "title": "The Brutal Luxury Equation",
+      "leftTitle": "70% Discount Rack",
+      "leftValue": "Kills Prestige",
+      "leftDetail": "Rich buyers stop paying full price",
+      "rightTitle": "Destroy Stock",
+      "rightValue": "Protects Margin",
+      "rightDetail": "Scarcity keeps prices sky high",
+      "narration": "A discount rack makes quick cash — but it destroys the illusion that makes wealthy buyers pay thousands.",
+      "durationSec": 5.1,
+      "accent": "gold",
+      "sfx": "click"
+    },
+    {
+      "id": "chart-value",
+      "type": "animated-chart",
+      "chartType": "bar",
+      "title": "What a Luxury Buyer Pays For (Illustrative)",
+      "unitPrefix": "",
+      "unitSuffix": "%",
+      "callout": "Scarcity Is the Product",
+      "data": [
+        { "label": "Materials", "value": 15, "highlight": false },
+        { "label": "Craft & Ops", "value": 20, "highlight": false },
+        { "label": "Status & Moat", "value": 65, "highlight": true }
+      ],
+      "narration": "With ultra-luxury goods, you're not paying mostly for leather or stitching. You're paying for artificial scarcity.",
+      "durationSec": 5.2,
+      "accent": "gold",
+      "source": "Illustrative Luxury Pricing Breakdown",
+      "sfx": "whoosh"
+    },
+    {
+      "id": "quote-report",
+      "type": "newspaper-quote",
+      "publication": "ANNUAL REPORT DISCLOSURE",
+      "dateLabel": "2018 BACKLASH",
+      "headline": "Outrage Forces a Policy Reversal",
+      "quote": "Burberry pledged to stop destroying unsaleable finished products immediately, acknowledging that protecting brand exclusivity could no longer justify the waste.",
+      "highlightText": "protecting brand exclusivity could no longer justify the waste",
+      "narration": "After global backlash, Burberry vowed to stop burning goods — admitting exclusivity couldn't justify the waste.",
+      "durationSec": 5.3,
+      "accent": "green",
+      "source": "Burberry 2018 Policy Announcement (Paraphrased)",
+      "sfx": "paper"
+    },
+    {
+      "id": "map-europe",
+      "type": "world-map",
+      "title": "Europe Draws a Legal Line",
+      "subtitle": "France & the EU banned destroying unsold apparel",
+      "highlightCountries": ["250", "826", "380", "276"],
+      "marker": {
+        "lon": 2.35,
+        "lat": 48.85,
+        "label": "PARIS"
+      },
+      "narration": "France banned destroying unsold non-food goods, and the European Union followed with new apparel rules.",
+      "durationSec": 5.0,
+      "accent": "blue",
+      "source": "France AGEC Law (2020) & EU ESPR (2024)",
+      "sfx": "whoosh"
+    },
+    {
+      "id": "phone-resale",
+      "type": "phone-mockup",
+      "appName": "VIP ACCESS ONLY",
+      "badge": "NEW STRATEGY",
+      "headline": "Private Waitlists & Quotas",
+      "priceTag": "INVITE ONLY",
+      "subline": "Instead of burning excess, brands limit output up front.",
+      "alertText": "Waitlists protect scarcity without sparking headlines.",
+      "narration": "So luxury houses pivoted: make fewer pieces, hike prices, and turn shopping into a waitlist game.",
+      "durationSec": 5.0,
+      "accent": "gold",
+      "sfx": "click"
+    },
+    {
+      "id": "closing",
+      "type": "hook-title",
+      "kicker": "THE HIDDEN LEDGER",
+      "headline": "Scarcity Costs Nothing. Discounts Cost Everything.",
+      "subheadline": "Follow The Hidden Ledger for hidden economics daily.",
+      "narration": "In luxury, excess inventory is poison. Follow The Hidden Ledger for hidden economics daily.",
+      "durationSec": 4.6,
+      "accent": "gold",
+      "sfx": "sub-boom"
+    }
+  ]
+}

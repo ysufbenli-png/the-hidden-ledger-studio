@@ -1,0 +1,131 @@
+{
+  "id": "s18-ticket-fee-drip-pricing",
+  "title": "How a $40 Concert Ticket Becomes $85 at Checkout",
+  "format": "short",
+  "fps": 30,
+  "voice": "am_michael",
+  "showCaptions": true,
+  "seriesLabel": "THE HIDDEN LEDGER",
+  "scenes": [
+    {
+      "id": "hook",
+      "type": "hook-title",
+      "kicker": "DRIP PRICING",
+      "headline": "How $40 Turns Into $85",
+      "subheadline": "You didn't miss the price. They hid it.",
+      "narration": "You click a forty-dollar concert ticket. Four screens later, your card gets hit for eighty-five dollars. How did that happen?",
+      "durationSec": 4.9,
+      "accent": "red",
+      "sfx": "sub-boom"
+    },
+    {
+      "id": "phone-checkout",
+      "type": "phone-mockup",
+      "appName": "TICKET CHECKOUT",
+      "badge": "01:42 LEFT",
+      "headline": "Order Total Updated",
+      "priceTag": "$85.00",
+      "subline": "Ticket $40 + Service $20 + Facility $14 + Order $6 + Tax $5.",
+      "alertText": "Countdown timer spikes panic at the final step.",
+      "narration": "First they show the base seat. Once a countdown clock traps your brain, service, facility, and order fees drop all at once.",
+      "durationSec": 5.3,
+      "accent": "red",
+      "source": "Illustrative checkout breakdown",
+      "sfx": "click"
+    },
+    {
+      "id": "split-who",
+      "type": "split-compare",
+      "title": "Who Actually Gets the Fees?",
+      "leftTitle": "What Fans Blame",
+      "leftValue": "The App",
+      "leftDetail": "Acts as the visible villain",
+      "rightTitle": "Behind the Split",
+      "rightValue": "Venues Too",
+      "rightDetail": "Exclusive deals share fee revenue",
+      "narration": "Here is the twist: the ticketing platform acts as the bad guy, while venues often pocket a huge cut of those service fees.",
+      "durationSec": 5.1,
+      "accent": "gold",
+      "source": "GAO / Industry Ticketing Disclosures",
+      "sfx": "whoosh"
+    },
+    {
+      "id": "stat-gao",
+      "type": "kinetic-stat",
+      "label": "Avg. Primary Ticket Fees",
+      "value": 27,
+      "prefix": "",
+      "suffix": "%",
+      "decimals": 0,
+      "caption": "U.S. GAO found total add-on fees ranged from 13% up to 58% of face value.",
+      "comparisonPct": 31,
+      "comparisonLabel": "Average add-on fees on resale tickets",
+      "narration": "A U.S. government audit found primary ticket fees average twenty-seven percent — and spike up to fifty-eight percent of face value.",
+      "durationSec": 5.3,
+      "accent": "red",
+      "source": "U.S. Government Accountability Office (GAO)",
+      "sfx": "whoosh"
+    },
+    {
+      "id": "chart-drip",
+      "type": "animated-chart",
+      "chartType": "bar",
+      "title": "Illustrative Checkout Price Build",
+      "unitPrefix": "$",
+      "unitSuffix": "",
+      "callout": "+112% Jump",
+      "data": [
+        { "label": "Listed Seat", "value": 40, "highlight": false },
+        { "label": "+ Fees", "value": 80, "highlight": false },
+        { "label": "Final w/ Tax", "value": 85, "highlight": true }
+      ],
+      "narration": "Economists call this drip pricing. Showing only the headline price stops you from comparison shopping until you're emotionally committed.",
+      "durationSec": 5.2,
+      "accent": "gold",
+      "source": "Illustrative",
+      "sfx": "whoosh"
+    },
+    {
+      "id": "quote-gao",
+      "type": "newspaper-quote",
+      "publication": "U.S. GAO REPORT",
+      "dateLabel": "TICKETING AUDIT",
+      "headline": "Fees Hidden Until Final Screen",
+      "quote": "Major primary ticketing platforms often did not display total ticket prices with all mandatory fees until late in the checkout process.",
+      "highlightText": "until late in the checkout process",
+      "narration": "Even federal auditors called it out: mandatory fees stay buried until the very end of checkout, right before you tap pay.",
+      "durationSec": 5.1,
+      "accent": "blue",
+      "source": "U.S. GAO Event Ticket Sales Report",
+      "sfx": "paper"
+    },
+    {
+      "id": "map-rules",
+      "type": "world-map",
+      "title": "All-In Pricing Pushback",
+      "subtitle": "Lawmakers target hidden checkout fees globally",
+      "highlightCountries": ["840", "124", "826", "036"],
+      "marker": {
+        "lon": -77.0,
+        "lat": 38.9,
+        "label": "U.S. REGULATORS"
+      },
+      "narration": "Regulators across the US, Canada, UK, and Australia are now pushing all-in pricing laws to expose the real total upfront.",
+      "durationSec": 4.9,
+      "accent": "blue",
+      "source": "FTC / Global Consumer Protection Rules",
+      "sfx": "whoosh"
+    },
+    {
+      "id": "closing",
+      "type": "hook-title",
+      "kicker": "THE HIDDEN LEDGER",
+      "headline": "Judge the Final Screen.",
+      "subheadline": "Follow The Hidden Ledger for hidden economics daily.",
+      "narration": "Toggle all-in price first, and never let a timer rush you. Follow The Hidden Ledger for hidden economics daily.",
+      "durationSec": 4.8,
+      "accent": "gold",
+      "sfx": "sub-boom"
+    }
+  ]
+}

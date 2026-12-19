@@ -1,0 +1,131 @@
+{
+  "id": "s05-movie-theater-popcorn",
+  "title": "Why Movie Theaters Don't Actually Sell Movies",
+  "format": "short",
+  "fps": 30,
+  "voice": "am_michael",
+  "showCaptions": true,
+  "seriesLabel": "THE HIDDEN LEDGER",
+  "scenes": [
+    {
+      "id": "hook",
+      "type": "hook-title",
+      "kicker": "HIDDEN ECONOMICS",
+      "headline": "Theaters Aren't in the Movie Business",
+      "subheadline": "The film gets you in the chair. Popcorn pays the rent.",
+      "narration": "Movie theaters don't actually make their real money from movies. They run high-margin snack stands.",
+      "durationSec": 4.5,
+      "accent": "gold",
+      "sfx": "sub-boom"
+    },
+    {
+      "id": "split-ticket",
+      "type": "split-compare",
+      "title": "Where a $12 Ticket Goes (Illustrative)",
+      "leftTitle": "Movie Studio",
+      "leftValue": "~$6.50",
+      "leftDetail": "Typical studio box-office share",
+      "rightTitle": "The Theater",
+      "rightValue": "~$5.50",
+      "rightDetail": "Still has to pay rent & staff",
+      "narration": "On a twelve-dollar ticket, Hollywood studios often grab over half right off the top — especially opening weekend.",
+      "durationSec": 5.2,
+      "accent": "red",
+      "source": "Exhibitor 10-K Filings (Typical Split, Illustrative)",
+      "sfx": "whoosh"
+    },
+    {
+      "id": "stat-margin",
+      "type": "kinetic-stat",
+      "label": "Typical Popcorn Gross Margin",
+      "value": 85,
+      "prefix": "~",
+      "suffix": "%",
+      "decimals": 0,
+      "caption": "Kernels, oil, salt, and paper cups cost pennies per bucket.",
+      "comparisonPct": 85,
+      "comparisonLabel": "Estimated gross margin on concessions",
+      "narration": "Popcorn flips the script. Kernels and soda cost pennies, generating roughly eighty-five percent gross margins.",
+      "durationSec": 5.1,
+      "accent": "green",
+      "source": "Public Cinema Financial Analyses (Illustrative Avg)",
+      "sfx": "click"
+    },
+    {
+      "id": "chart-compare",
+      "type": "animated-chart",
+      "chartType": "bar",
+      "title": "Profit Kept Per Customer (Illustrative)",
+      "unitPrefix": "$",
+      "unitSuffix": "",
+      "callout": "Snacks Beat Tickets",
+      "data": [
+        { "label": "Ticket Net", "value": 5.5, "highlight": false },
+        { "label": "Large Soda", "value": 5.0, "highlight": false },
+        { "label": "Popcorn Tub", "value": 8.5, "highlight": true }
+      ],
+      "narration": "That means a single tub of buttered popcorn can leave the theater with more profit than your movie ticket.",
+      "durationSec": 5.2,
+      "accent": "gold",
+      "source": "Illustrative Per-Customer Theater Economics",
+      "sfx": "whoosh"
+    },
+    {
+      "id": "phone-size",
+      "type": "phone-mockup",
+      "appName": "CONCESSION MENU",
+      "badge": "DECOY PRICING",
+      "headline": "Upgrade For Only $1 More",
+      "priceTag": "$10.50",
+      "subline": "Medium costs $9.50 to make Large feel like a steal.",
+      "alertText": "The extra popcorn costs the theater almost nothing.",
+      "narration": "Notice how a large costs barely a dollar more than a medium? That's decoy pricing nudging you upward.",
+      "durationSec": 5.1,
+      "accent": "red",
+      "source": "Behavioral Economics / Decoy Effect",
+      "sfx": "click"
+    },
+    {
+      "id": "quote-econ",
+      "type": "newspaper-quote",
+      "publication": "CINEMA ECONOMICS",
+      "dateLabel": "PRICE DISCRIMINATION",
+      "headline": "Why Theaters Won't Cut Snack Prices",
+      "quote": "High concession prices act as a clever filter, charging casual fans less at the box office while collecting bigger profits from superfans hungry for the full experience.",
+      "highlightText": "charging casual fans less at the box office",
+      "narration": "Economists call it price discrimination: cheap seats fill rooms, while snacks tax the superfans who stay.",
+      "durationSec": 5.2,
+      "accent": "blue",
+      "source": "Standard Industrial Organization Concept (Paraphrased)",
+      "sfx": "paper"
+    },
+    {
+      "id": "map-chains",
+      "type": "world-map",
+      "title": "A Global Concession Model",
+      "subtitle": "Major cinema markets relying on lobby margins",
+      "highlightCountries": ["840", "826", "250", "276", "392"],
+      "marker": {
+        "lon": -94.6,
+        "lat": 38.9,
+        "label": "LEAWOOD, KS"
+      },
+      "narration": "From Kansas to London, Paris, and Tokyo, almost every major theater chain survives on the lobby counter.",
+      "durationSec": 4.9,
+      "accent": "blue",
+      "source": "Global Cinema Exhibitor Business Models",
+      "sfx": "whoosh"
+    },
+    {
+      "id": "closing",
+      "type": "hook-title",
+      "kicker": "THE HIDDEN LEDGER",
+      "headline": "You Came for Cinema. You Paid for Corn.",
+      "subheadline": "Follow The Hidden Ledger for hidden economics daily.",
+      "narration": "The movie is just the ad for the popcorn. Follow The Hidden Ledger for hidden economics daily.",
+      "durationSec": 4.6,
+      "accent": "gold",
+      "sfx": "sub-boom"
+    }
+  ]
+}

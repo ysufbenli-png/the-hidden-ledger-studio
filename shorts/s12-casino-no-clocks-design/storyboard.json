@@ -1,0 +1,129 @@
+{
+  "id": "s12-casino-no-clocks-design",
+  "title": "Why Casinos Never Have Clocks or Windows",
+  "format": "short",
+  "fps": 30,
+  "voice": "am_michael",
+  "showCaptions": true,
+  "seriesLabel": "THE HIDDEN LEDGER",
+  "scenes": [
+    {
+      "id": "hook",
+      "type": "hook-title",
+      "kicker": "CHOICE ARCHITECTURE",
+      "headline": "Why Casinos Hide the Sun",
+      "subheadline": "Every hallway is built to erase time.",
+      "narration": "Walk into almost any casino on Earth and try to find a clock or a window. You can't.",
+      "durationSec": 4.6,
+      "accent": "gold",
+      "sfx": "sub-boom"
+    },
+    {
+      "id": "stat-ggr",
+      "type": "kinetic-stat",
+      "label": "Nevada 2024 Gaming Win",
+      "value": 15.6,
+      "prefix": "$",
+      "suffix": "B",
+      "decimals": 1,
+      "caption": "Nevada casinos collected a record $15.61 billion from players in 2024.",
+      "comparisonPct": 67,
+      "comparisonLabel": "Share from slot machines alone ($10.5B)",
+      "narration": "In 2024 alone, Nevada casinos won fifteen point six billion dollars — two-thirds of it from slot machines.",
+      "durationSec": 5.2,
+      "accent": "gold",
+      "source": "Nevada Gaming Control Board (2024)",
+      "sfx": "whoosh"
+    },
+    {
+      "id": "split-design",
+      "type": "split-compare",
+      "title": "Two Ways to Design a Room",
+      "leftTitle": "Outside World",
+      "leftValue": "Time Cues",
+      "leftDetail": "Sunlight, exits, clocks",
+      "rightTitle": "Casino Floor",
+      "rightValue": "Flow State",
+      "rightDetail": "Warm light, mazes, chimes",
+      "narration": "Normal buildings point you to the exit. Casino floors remove sunlight and straight lines so your brain loses track of hours.",
+      "durationSec": 5.1,
+      "accent": "red",
+      "sfx": "whoosh"
+    },
+    {
+      "id": "quote-friedman",
+      "type": "newspaper-quote",
+      "publication": "CASINO DESIGN RESEARCH",
+      "dateLabel": "FRIEDMAN PRINCIPLES",
+      "headline": "The Floor Is the Machine",
+      "quote": "Removing external distractions like clocks and daylight keeps attention locked on the gaming floor and extends average session length.",
+      "highlightText": "keeps attention locked on the gaming floor",
+      "narration": "Psychologists call it a timeless zone: strip out outside cues, keep attention locked on the floor, and sessions stretch longer.",
+      "durationSec": 5.2,
+      "accent": "gold",
+      "source": "Bill Friedman, Designing Casinos to Dominate the Competition",
+      "sfx": "paper"
+    },
+    {
+      "id": "chart-win",
+      "type": "animated-chart",
+      "chartType": "bar",
+      "title": "Where Nevada's $15.6B Win Comes From",
+      "unitPrefix": "$",
+      "unitSuffix": "B",
+      "callout": "Slots Lead 2:1",
+      "data": [
+        { "label": "Table Games", "value": 5.1, "highlight": false },
+        { "label": "Slot Machines", "value": 10.5, "highlight": true }
+      ],
+      "narration": "Slot machines drive ten point five billion dollars a year, double table games, using flashing wins even on net losses.",
+      "durationSec": 5.1,
+      "accent": "red",
+      "source": "Nevada Gaming Control Board (2024)",
+      "sfx": "whoosh"
+    },
+    {
+      "id": "phone-modern",
+      "type": "phone-mockup",
+      "appName": "YOUR PHONE",
+      "badge": "NO CLOCKS EITHER",
+      "headline": "Endless Scroll Feed",
+      "priceTag": "2h 41m",
+      "subline": "Pull to refresh — modeled on slot rewards.",
+      "alertText": "Full-screen apps even hide the status bar time.",
+      "narration": "And notice what modern full-screen apps borrow from Vegas: hidden status bars, flashing alerts, and pull-to-refresh levers.",
+      "durationSec": 5.1,
+      "accent": "blue",
+      "source": "Illustrative",
+      "sfx": "click"
+    },
+    {
+      "id": "map-hubs",
+      "type": "world-map",
+      "title": "A Global Blueprint",
+      "subtitle": "Major casino design markets adopting timeless floors",
+      "highlightCountries": ["840", "156", "036", "826"],
+      "marker": {
+        "lon": -115.17,
+        "lat": 36.11,
+        "label": "LAS VEGAS STRIP"
+      },
+      "narration": "Pioneered on the Las Vegas Strip, this exact architectural playbook now runs from Macau to Melbourne.",
+      "durationSec": 4.7,
+      "accent": "blue",
+      "source": "Global Gaming Industry Overview",
+      "sfx": "whoosh"
+    },
+    {
+      "id": "closing",
+      "type": "hook-title",
+      "kicker": "THE HIDDEN LEDGER",
+      "headline": "Lose Track of Time. Lose Cash.",
+      "subheadline": "Follow The Hidden Ledger for hidden economics daily.",
+      "narration": "When a room hides the clock, your time is the product. Follow The Hidden Ledger for hidden economics daily.",
+      "durationSec": 4.9,
+      "accent": "gold",
+      "sfx": "sub-boom"
+    }
+  ]
+}

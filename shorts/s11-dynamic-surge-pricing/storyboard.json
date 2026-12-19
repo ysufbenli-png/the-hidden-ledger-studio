@@ -1,0 +1,131 @@
+{
+  "id": "s11-dynamic-surge-pricing",
+  "title": "How Apps Quietly Charge You More When You're Desperate",
+  "format": "short",
+  "fps": 30,
+  "voice": "am_michael",
+  "showCaptions": true,
+  "seriesLabel": "THE HIDDEN LEDGER",
+  "scenes": [
+    {
+      "id": "hook",
+      "type": "hook-title",
+      "kicker": "DYNAMIC PRICING",
+      "headline": "Why the Same Ride Costs 3x More",
+      "subheadline": "The price isn't set by the road. It's set by urgency.",
+      "narration": "Two people standing on the same corner can tap the same button and get completely different prices.",
+      "durationSec": 4.6,
+      "accent": "red",
+      "sfx": "sub-boom"
+    },
+    {
+      "id": "phone-surge",
+      "type": "phone-mockup",
+      "appName": "RIDE APP",
+      "badge": "HIGH DEMAND",
+      "headline": "4-Mile Trip Home",
+      "priceTag": "$48.50",
+      "subline": "Normal fare: $16.00 — 3.0x surge active.",
+      "alertText": "Drivers nearby are busy. Prices update in real time.",
+      "narration": "A normal sixteen-dollar ride jumps to forty-eight fifty the instant rain hits or a concert lets out.",
+      "durationSec": 5.0,
+      "accent": "red",
+      "source": "Illustrative",
+      "sfx": "click"
+    },
+    {
+      "id": "split-willingness",
+      "type": "split-compare",
+      "title": "Who Pays the Peak Price?",
+      "leftTitle": "100% Battery",
+      "leftValue": "Waits 15 min",
+      "leftDetail": "More price-sensitive",
+      "rightTitle": "Under 5% Battery",
+      "rightValue": "Pays Now",
+      "rightDetail": "Higher urgency to accept",
+      "narration": "When you have time, you wait it out. When you are desperate to get home, price sensitivity collapses.",
+      "durationSec": 4.9,
+      "accent": "gold",
+      "source": "Illustrative",
+      "sfx": "whoosh"
+    },
+    {
+      "id": "quote-chen",
+      "type": "newspaper-quote",
+      "publication": "NPR HIDDEN BRAIN",
+      "dateLabel": "2016 INTERVIEW",
+      "headline": "The Low-Battery Insight",
+      "quote": "Uber researchers noticed riders with nearly dead phone batteries were far more willing to pay surge multipliers, though the company denies using battery level to set fares.",
+      "highlightText": "far more willing to pay surge multipliers",
+      "narration": "Uber's own former head of economic research revealed low-battery riders accept surge fares faster, though Uber denies charging by battery.",
+      "durationSec": 5.4,
+      "accent": "gold",
+      "source": "NPR Hidden Brain, 'Your Brain on Uber' (2016)",
+      "sfx": "paper"
+    },
+    {
+      "id": "chart-multiplier",
+      "type": "animated-chart",
+      "chartType": "bar",
+      "title": "Price of One Identical Route",
+      "unitPrefix": "$",
+      "unitSuffix": "",
+      "callout": "3x Spread",
+      "data": [
+        { "label": "2 PM Tue", "value": 16, "highlight": false },
+        { "label": "5 PM Rush", "value": 28, "highlight": false },
+        { "label": "Storm Exit", "value": 49, "highlight": true }
+      ],
+      "narration": "Algorithms no longer ask what a trip costs. They test the exact ceiling a trapped buyer will tolerate.",
+      "durationSec": 5.0,
+      "accent": "red",
+      "source": "Illustrative",
+      "sfx": "whoosh"
+    },
+    {
+      "id": "stat-ftc",
+      "type": "kinetic-stat",
+      "label": "Firms Probed in FTC Study",
+      "value": 8,
+      "prefix": "",
+      "suffix": " Companies",
+      "decimals": 0,
+      "caption": "Regulators ordered 8 intermediaries to disclose surveillance pricing tools.",
+      "comparisonPct": 100,
+      "comparisonLabel": "Focused on personalized demand pricing",
+      "narration": "In 2024, the Federal Trade Commission ordered eight major pricing intermediaries to disclose how personal data shapes prices.",
+      "durationSec": 5.2,
+      "accent": "blue",
+      "source": "FTC Surveillance Pricing 6(b) Orders (2024)",
+      "sfx": "whoosh"
+    },
+    {
+      "id": "map-global",
+      "type": "world-map",
+      "title": "From Airlines to Every App",
+      "subtitle": "Dynamic pricing dominates travel, rides, and retail",
+      "highlightCountries": ["840", "826", "124", "036", "276"],
+      "marker": {
+        "lon": -77.0,
+        "lat": 38.9,
+        "label": "WASHINGTON, D.C."
+      },
+      "narration": "Airlines invented yield management in the nineteen eighties. Now rideshares, hotels, and delivery apps run it everywhere.",
+      "durationSec": 5.1,
+      "accent": "blue",
+      "source": "FTC / Industry Pricing Reports",
+      "sfx": "whoosh"
+    },
+    {
+      "id": "closing",
+      "type": "hook-title",
+      "kicker": "THE HIDDEN LEDGER",
+      "headline": "Urgency Is the Real Markup.",
+      "subheadline": "Follow The Hidden Ledger for hidden economics daily.",
+      "narration": "Wait ten minutes or compare apps, because urgency is the real markup. Follow The Hidden Ledger for hidden economics daily.",
+      "durationSec": 5.0,
+      "accent": "gold",
+      "sfx": "sub-boom"
+    }
+  ]
+}

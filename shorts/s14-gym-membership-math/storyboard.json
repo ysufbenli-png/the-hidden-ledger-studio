@@ -1,0 +1,130 @@
+{
+  "id": "s14-gym-membership-math",
+  "title": "The Dark Math Keeping Cheap Gyms Alive",
+  "format": "short",
+  "fps": 30,
+  "voice": "am_michael",
+  "showCaptions": true,
+  "seriesLabel": "THE HIDDEN LEDGER",
+  "scenes": [
+    {
+      "id": "hook",
+      "type": "hook-title",
+      "kicker": "SUBSCRIPTION MATH",
+      "headline": "How $10 Gyms Afford Rent",
+      "subheadline": "They don't profit when you show up.",
+      "narration": "A giant gym with rows of treadmills can't survive on ten dollars a month — unless most members never walk in.",
+      "durationSec": 4.8,
+      "accent": "red",
+      "sfx": "sub-boom"
+    },
+    {
+      "id": "stat-members",
+      "type": "kinetic-stat",
+      "label": "Avg. Members Per Club",
+      "value": 7000,
+      "prefix": "~",
+      "suffix": "",
+      "decimals": 0,
+      "caption": "20.8M members across ~2,896 clubs averages roughly 7,000 per location.",
+      "comparisonPct": 25,
+      "comparisonLabel": "Estimated active regular attendees",
+      "narration": "Planet Fitness has over twenty million members across roughly twenty-nine hundred clubs — about seven thousand members per building.",
+      "durationSec": 5.3,
+      "accent": "gold",
+      "source": "Planet Fitness Public Filings / Industry Estimates",
+      "sfx": "whoosh"
+    },
+    {
+      "id": "split-capacity",
+      "type": "split-compare",
+      "title": "The Impossible Rush Hour",
+      "leftTitle": "Sold Memberships",
+      "leftValue": "~7,000",
+      "leftDetail": "Paying every month",
+      "rightTitle": "Building Capacity",
+      "rightValue": "~350",
+      "rightDetail": "Safe floor capacity at once",
+      "narration": "A typical club comfortably fits about three hundred fifty people at once. If even ten percent showed up together, the doors would jam.",
+      "durationSec": 5.3,
+      "accent": "red",
+      "source": "Illustrative club capacity vs. average membership",
+      "sfx": "whoosh"
+    },
+    {
+      "id": "chart-attendance",
+      "type": "animated-chart",
+      "chartType": "bar",
+      "title": "Who Actually Uses the Gym?",
+      "unitPrefix": "",
+      "unitSuffix": "%",
+      "callout": "~75% Rarely Go",
+      "data": [
+        { "label": "Regulars", "value": 25, "highlight": false },
+        { "label": "Ghost Members", "value": 75, "highlight": true }
+      ],
+      "narration": "Industry data suggests only about one in four members visits regularly. Roughly seventy-five percent pay for guilt, not iron.",
+      "durationSec": 5.1,
+      "accent": "red",
+      "source": "Fitness Industry Utilization Analyses",
+      "sfx": "whoosh"
+    },
+    {
+      "id": "phone-friction",
+      "type": "phone-mockup",
+      "appName": "ACCOUNT SETTINGS",
+      "badge": "ACTION BLOCKED",
+      "headline": "Cancel Membership",
+      "priceTag": "$15 / mo",
+      "subline": "To cancel, visit your home club or mail a certified letter.",
+      "alertText": "One-click signup. Multi-step cancellation.",
+      "narration": "You can sign up on your phone in sixty seconds, yet canceling often demands an in-person trip or certified mail.",
+      "durationSec": 5.1,
+      "accent": "gold",
+      "source": "Illustrative",
+      "sfx": "click"
+    },
+    {
+      "id": "quote-ftc",
+      "type": "newspaper-quote",
+      "publication": "FEDERAL TRADE COMMISSION",
+      "dateLabel": "CLICK-TO-CANCEL RULE",
+      "headline": "End Cancellation Mazes",
+      "quote": "Sellers must make it just as easy for consumers to cancel a subscription as it was to sign up in the first place.",
+      "highlightText": "just as easy for consumers to cancel",
+      "narration": "That exact friction pushed federal regulators to push click-to-cancel rules requiring cancellations to be as easy as signups.",
+      "durationSec": 5.0,
+      "accent": "blue",
+      "source": "FTC Negative Option Rule Summary",
+      "sfx": "paper"
+    },
+    {
+      "id": "map-hvlp",
+      "type": "world-map",
+      "title": "The Budget Gym Boom",
+      "subtitle": "High-volume, low-price clubs spread globally",
+      "highlightCountries": ["840", "124", "826", "276", "036"],
+      "marker": {
+        "lon": -70.95,
+        "lat": 43.07,
+        "label": "HAMPTON, NH"
+      },
+      "narration": "Built in New England and copied across Canada, Europe, and Australia, cheap gyms mastered the art of selling aspiration.",
+      "durationSec": 5.0,
+      "accent": "blue",
+      "source": "Global Fitness Industry Reports",
+      "sfx": "whoosh"
+    },
+    {
+      "id": "closing",
+      "type": "hook-title",
+      "kicker": "THE HIDDEN LEDGER",
+      "headline": "They Sell the Intention.",
+      "subheadline": "Follow The Hidden Ledger for hidden economics daily.",
+      "narration": "The cheapest gyms don't sell workouts — they sell the intention. Follow The Hidden Ledger for hidden economics daily.",
+      "durationSec": 4.9,
+      "accent": "gold",
+      "sfx": "sub-boom"
+    }
+  ]
+}

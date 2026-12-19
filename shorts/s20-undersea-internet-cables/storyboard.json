@@ -1,0 +1,130 @@
+{
+  "id": "s20-undersea-internet-cables",
+  "title": "99% of the Internet Runs Through Wires Under the Ocean",
+  "format": "short",
+  "fps": 30,
+  "voice": "am_michael",
+  "showCaptions": true,
+  "seriesLabel": "THE HIDDEN LEDGER",
+  "scenes": [
+    {
+      "id": "hook",
+      "type": "hook-title",
+      "kicker": "HIDDEN INFRASTRUCTURE",
+      "headline": "The Cloud Lives Underwater",
+      "subheadline": "Not satellites. Glass threads on the seabed.",
+      "narration": "We call it the cloud — yet almost every international message, video, and bank transfer travels along the bottom of the ocean.",
+      "durationSec": 5.0,
+      "accent": "blue",
+      "sfx": "sub-boom"
+    },
+    {
+      "id": "stat-traffic",
+      "type": "kinetic-stat",
+      "label": "International Data by Cable",
+      "value": 99,
+      "prefix": "~",
+      "suffix": "%",
+      "decimals": 0,
+      "caption": "Roughly 99% of intercontinental internet traffic uses submarine fiber cables.",
+      "comparisonPct": 99,
+      "comparisonLabel": "Undersea fiber vs. ~1% satellite",
+      "narration": "Roughly ninety-nine percent of intercontinental internet traffic moves through undersea fiber-optic cables — not satellites overhead.",
+      "durationSec": 5.0,
+      "accent": "blue",
+      "source": "TeleGeography Submarine Cable Map",
+      "sfx": "whoosh"
+    },
+    {
+      "id": "split-scale",
+      "type": "split-compare",
+      "title": "What Actually Lies on the Seabed",
+      "leftTitle": "Deep-Ocean Core",
+      "leftValue": "Garden Hose",
+      "leftDetail": "Thin glass fibers, copper & shield",
+      "rightTitle": "Total Network",
+      "rightValue": "600+ Cables",
+      "rightDetail": "1.4M+ km across ocean floors",
+      "narration": "In the deep ocean, the cable carrying whole continents' data is barely thicker than a garden hose, armored against fishing nets and anchors.",
+      "durationSec": 5.3,
+      "accent": "gold",
+      "source": "TeleGeography Submarine Cable FAQ",
+      "sfx": "whoosh"
+    },
+    {
+      "id": "chart-owners",
+      "type": "animated-chart",
+      "chartType": "bar",
+      "title": "Why Cables Beat Satellites",
+      "unitPrefix": "",
+      "unitSuffix": "%",
+      "callout": "Fiber Dominates",
+      "data": [
+        { "label": "Satellites", "value": 1, "highlight": false },
+        { "label": "Subsea Fiber", "value": 99, "highlight": true }
+      ],
+      "narration": "Satellites are vital for remote spots, yet glass fibers carry vastly more bandwidth at a fraction of the cost and delay.",
+      "durationSec": 4.9,
+      "accent": "blue",
+      "source": "TeleGeography / ITU Estimates",
+      "sfx": "whoosh"
+    },
+    {
+      "id": "quote-tele",
+      "type": "newspaper-quote",
+      "publication": "TELEGEOGRAPHY BRIEF",
+      "dateLabel": "INFRASTRUCTURE NOTE",
+      "headline": "The Fragile Arteries of Trade",
+      "quote": "More than 600 active submarine cable systems connect nearly 1,900 landing stations worldwide, carrying financial markets and global communications.",
+      "highlightText": "600 active submarine cable systems",
+      "narration": "Over six hundred active systems link nearly nineteen hundred landing stations — carrying trillion-dollar markets every single day.",
+      "durationSec": 5.1,
+      "accent": "gold",
+      "source": "TeleGeography Submarine Cable Map Data",
+      "sfx": "paper"
+    },
+    {
+      "id": "phone-ping",
+      "type": "phone-mockup",
+      "appName": "SIGNAL STATUS",
+      "badge": "ROUTE: ATLANTIC",
+      "headline": "Message Delivered",
+      "priceTag": "68 ms",
+      "subline": "New York to London via subsea glass fiber.",
+      "alertText": "Ships drag anchors over cables — causing most real outages.",
+      "narration": "Every time a ship accidentally drags an anchor through a coastal cable, repair vessels must race out to splice hair-thin glass at sea.",
+      "durationSec": 5.2,
+      "accent": "red",
+      "source": "Illustrative latency / TeleGeography outage data",
+      "sfx": "click"
+    },
+    {
+      "id": "map-landing",
+      "type": "world-map",
+      "title": "Continents Wired Together",
+      "subtitle": "Tech giants now fund and build their own subsea routes",
+      "highlightCountries": ["840", "826", "250", "392", "036", "156"],
+      "marker": {
+        "lon": -5.3,
+        "lat": 50.1,
+        "label": "CORNWALL LANDING HUB"
+      },
+      "narration": "Connecting America, Europe, Asia, and Australia, the world's biggest tech giants now fund their own private lines across the abyss.",
+      "durationSec": 5.1,
+      "accent": "blue",
+      "source": "TeleGeography / Global Cable Consortia",
+      "sfx": "whoosh"
+    },
+    {
+      "id": "closing",
+      "type": "hook-title",
+      "kicker": "THE HIDDEN LEDGER",
+      "headline": "The World Runs on Glass.",
+      "subheadline": "Follow The Hidden Ledger for hidden economics daily.",
+      "narration": "The modern economy hangs by a thread on the ocean floor. Follow The Hidden Ledger for hidden economics daily.",
+      "durationSec": 4.9,
+      "accent": "gold",
+      "sfx": "sub-boom"
+    }
+  ]
+}

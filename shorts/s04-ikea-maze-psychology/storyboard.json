@@ -1,0 +1,129 @@
+{
+  "id": "s04-ikea-maze-psychology",
+  "title": "Why IKEA Is Built Like a One-Way Maze",
+  "format": "short",
+  "fps": 30,
+  "voice": "am_michael",
+  "showCaptions": true,
+  "seriesLabel": "THE HIDDEN LEDGER",
+  "scenes": [
+    {
+      "id": "hook",
+      "type": "hook-title",
+      "kicker": "RETAIL PSYCHOLOGY",
+      "headline": "Why You Can't Exit IKEA Fast",
+      "subheadline": "That twisting floor plan wasn't an accident.",
+      "narration": "You walked into IKEA for one lamp and left with six candles. That maze did its job.",
+      "durationSec": 4.5,
+      "accent": "blue",
+      "sfx": "sub-boom"
+    },
+    {
+      "id": "stat-impulse",
+      "type": "kinetic-stat",
+      "label": "Estimated Unplanned Purchases",
+      "value": 60,
+      "prefix": "~",
+      "suffix": "%",
+      "decimals": 0,
+      "caption": "Shoppers routinely cite buying far more than what was on their list.",
+      "comparisonPct": 60,
+      "comparisonLabel": "Impulse share reported by UCL researcher",
+      "narration": "Researchers studying the layout found roughly sixty percent of IKEA buys are unplanned impulse items.",
+      "durationSec": 5.0,
+      "accent": "gold",
+      "source": "UCL Bartlett / Alan Penn Public Interviews",
+      "sfx": "whoosh"
+    },
+    {
+      "id": "quote-penn",
+      "type": "newspaper-quote",
+      "publication": "ARCHITECTURAL RESEARCH",
+      "dateLabel": "STORE DESIGN",
+      "headline": "Confusion Turns Into Browsing",
+      "quote": "The store is deliberately organized so you pass almost every single item in the catalog, turning deliberate shoppers into wandering impulse buyers.",
+      "highlightText": "you pass almost every single item in the catalog",
+      "narration": "By curving the path, IKEA forces you past nearly the entire catalog before you spot the exit.",
+      "durationSec": 5.2,
+      "accent": "blue",
+      "source": "Summary of Alan Penn Space Syntax Research",
+      "sfx": "paper"
+    },
+    {
+      "id": "split-path",
+      "type": "split-compare",
+      "title": "Two Store Blueprints",
+      "leftTitle": "Grid Grocery Store",
+      "leftValue": "Fast Exit",
+      "leftDetail": "Buy one item, leave in 4 minutes",
+      "rightTitle": "IKEA One-Way Loop",
+      "rightValue": "Total Exposure",
+      "rightDetail": "Every room whispers 'maybe'",
+      "narration": "Normal stores help you leave fast. IKEA builds tiny dream apartments that whisper: maybe your kitchen needs this.",
+      "durationSec": 5.2,
+      "accent": "gold",
+      "sfx": "whoosh"
+    },
+    {
+      "id": "chart-cart",
+      "type": "animated-chart",
+      "chartType": "bar",
+      "title": "What Ends Up in the Cart (Illustrative)",
+      "unitPrefix": "$",
+      "unitSuffix": "",
+      "callout": "Small Add-Ons Double the Bill",
+      "data": [
+        { "label": "Planned Lamp", "value": 35, "highlight": false },
+        { "label": "Candles & Bins", "value": 28, "highlight": false },
+        { "label": "Total Spent", "value": 78, "highlight": true }
+      ],
+      "narration": "You budget thirty-five dollars for a lamp, grab cheap bins along the arrows, and spend twice as much.",
+      "durationSec": 5.1,
+      "accent": "red",
+      "source": "Illustrative Shopping Cart Breakdown",
+      "sfx": "click"
+    },
+    {
+      "id": "phone-peakend",
+      "type": "phone-mockup",
+      "appName": "BEHAVIORAL ECONOMICS",
+      "badge": "PEAK-END RULE",
+      "headline": "End With Cheap Meatballs",
+      "priceTag": "$1 Hot Dog",
+      "subline": "A joyful bargain after checkout erases cart pain.",
+      "alertText": "You remember the cheap snack — not the extra $43.",
+      "narration": "Then right after checkout, a one-dollar hot dog hits the peak-end rule so you leave smiling.",
+      "durationSec": 5.0,
+      "accent": "green",
+      "sfx": "click"
+    },
+    {
+      "id": "map-sweden",
+      "type": "world-map",
+      "title": "Born in Sweden, Scaled Worldwide",
+      "subtitle": "Ingvar Kamprad's blueprint became a global retail playbook",
+      "highlightCountries": ["752", "840", "276", "826", "250", "392"],
+      "marker": {
+        "lon": 14.13,
+        "lat": 56.55,
+        "label": "ÄLMHULT, SWEDEN"
+      },
+      "narration": "Invented in Sweden in 1943, the same winding blueprint now guides shoppers across Europe, America, and Japan.",
+      "durationSec": 5.1,
+      "accent": "blue",
+      "source": "IKEA Global Store History",
+      "sfx": "whoosh"
+    },
+    {
+      "id": "closing",
+      "type": "hook-title",
+      "kicker": "THE HIDDEN LEDGER",
+      "headline": "The Arrows Aren't Help. They're Sales.",
+      "subheadline": "Follow The Hidden Ledger for hidden economics daily.",
+      "narration": "Those floor arrows aren't helping you out. They're selling to you. Follow The Hidden Ledger for hidden economics daily.",
+      "durationSec": 4.8,
+      "accent": "gold",
+      "sfx": "sub-boom"
+    }
+  ]
+}

@@ -1,0 +1,131 @@
+{
+  "id": "s17-subscription-car-features",
+  "title": "Why Cars Now Charge Rent for Heated Seats",
+  "format": "short",
+  "fps": 30,
+  "voice": "am_michael",
+  "showCaptions": true,
+  "seriesLabel": "THE HIDDEN LEDGER",
+  "scenes": [
+    {
+      "id": "hook",
+      "type": "hook-title",
+      "kicker": "SOFTWARE LOCK-IN",
+      "headline": "Why Cars Charge Rent for Heat",
+      "subheadline": "The wires are already in your seat.",
+      "narration": "Imagine buying a fifty-thousand-dollar car, discovering the heated seats are already installed — and getting billed monthly to turn them on.",
+      "durationSec": 5.0,
+      "accent": "red",
+      "sfx": "sub-boom"
+    },
+    {
+      "id": "phone-unlock",
+      "type": "phone-mockup",
+      "appName": "CAR CONNECTED STORE",
+      "badge": "HARDWARE INSTALLED",
+      "headline": "Activate Heated Seats",
+      "priceTag": "$18 / mo",
+      "subline": "Functions on Demand — winter toggle unlocked over the air.",
+      "alertText": "You already bought the copper coils. Software flips the switch.",
+      "narration": "That wasn't science fiction. Automakers rolled out app stores charging roughly eighteen dollars a month to unlock built-in seat heaters.",
+      "durationSec": 5.2,
+      "accent": "red",
+      "source": "BMW Functions on Demand (2022 rollout)",
+      "sfx": "click"
+    },
+    {
+      "id": "split-revenue",
+      "type": "split-compare",
+      "title": "Why Carmakers Want Rent",
+      "leftTitle": "One-Time Sale",
+      "leftValue": "$1x Margin",
+      "leftDetail": "Profit ends at dealership",
+      "rightTitle": "Feature Rent",
+      "rightValue": "Recurring",
+      "rightDetail": "Billed across 1st, 2nd, 3rd owner",
+      "narration": "When you buy a car outright, revenue stops at the dealership. Lock features behind software and every used owner becomes a new subscriber.",
+      "durationSec": 5.2,
+      "accent": "gold",
+      "source": "Illustrative",
+      "sfx": "whoosh"
+    },
+    {
+      "id": "chart-cost",
+      "type": "animated-chart",
+      "chartType": "bar",
+      "title": "Illustrative Seat-Heat Billing Over 6 Years",
+      "unitPrefix": "$",
+      "unitSuffix": "",
+      "callout": "Recurring Drain",
+      "data": [
+        { "label": "Upfront Option", "value": 415, "highlight": false },
+        { "label": "3 Yrs @ $18/mo", "value": 648, "highlight": false },
+        { "label": "6 Yrs @ $18/mo", "value": 1296, "highlight": true }
+      ],
+      "narration": "At eighteen dollars a month, a hardware option worth a few hundred dollars silently tops twelve hundred dollars over six years.",
+      "durationSec": 5.1,
+      "accent": "red",
+      "source": "Illustrative (BMW $18/mo rate annualized)",
+      "sfx": "whoosh"
+    },
+    {
+      "id": "quote-bmw",
+      "type": "newspaper-quote",
+      "publication": "AUTOMOTIVE PRESS",
+      "dateLabel": "SEPTEMBER 2023",
+      "headline": "BMW Scraps Heated Seat Subscriptions",
+      "quote": "BMW discontinued its heated seat subscription after weak customer demand and heavy backlash over perceived double-dipping on hardware.",
+      "highlightText": "heavy backlash over perceived double-dipping",
+      "narration": "In 2023, BMW actually backed down and killed the heated seat subscription after fierce backlash over perceived double-dipping.",
+      "durationSec": 5.1,
+      "accent": "green",
+      "source": "BMW / Forbes & The Drive (Sept. 2023)",
+      "sfx": "paper"
+    },
+    {
+      "id": "stat-price",
+      "type": "kinetic-stat",
+      "label": "Dropped Monthly Seat Fee",
+      "value": 18,
+      "prefix": "$",
+      "suffix": "/mo",
+      "decimals": 0,
+      "caption": "Hardware subscriptions failed — so automakers pivoted to software upgrades.",
+      "comparisonPct": 100,
+      "comparisonLabel": "Hardware features shifted back to upfront options",
+      "narration": "The eighteen-dollar seat fee died — but the playbook didn't. Now brands lock horsepower boosts, remote start, and driver assist behind apps.",
+      "durationSec": 5.3,
+      "accent": "gold",
+      "source": "BMW Functions on Demand / Industry Reports",
+      "sfx": "whoosh"
+    },
+    {
+      "id": "map-rollout",
+      "type": "world-map",
+      "title": "Where It Was Tested First",
+      "subtitle": "Hardware paywalls piloted across Europe, UK, and Asia",
+      "highlightCountries": ["276", "826", "840", "392"],
+      "marker": {
+        "lon": 11.58,
+        "lat": 48.14,
+        "label": "MUNICH, GERMANY"
+      },
+      "narration": "Piloted from Munich across the UK, Germany, and South Korea, carmakers tested exactly how far buyers would let ownership shrink.",
+      "durationSec": 5.0,
+      "accent": "blue",
+      "source": "BMW Global Rollout Reports (2022–2023)",
+      "sfx": "whoosh"
+    },
+    {
+      "id": "closing",
+      "type": "hook-title",
+      "kicker": "THE HIDDEN LEDGER",
+      "headline": "Ownership Is Turning Into Rent.",
+      "subheadline": "Follow The Hidden Ledger for hidden economics daily.",
+      "narration": "If they can lock a wire, you don't own the car — you license it. Follow The Hidden Ledger for hidden economics daily.",
+      "durationSec": 5.0,
+      "accent": "gold",
+      "sfx": "sub-boom"
+    }
+  ]
+}

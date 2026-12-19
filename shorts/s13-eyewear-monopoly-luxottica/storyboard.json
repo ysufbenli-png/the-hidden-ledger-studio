@@ -1,0 +1,130 @@
+{
+  "id": "s13-eyewear-monopoly-luxottica",
+  "title": "Why Every Designer Frame Costs $300",
+  "format": "short",
+  "fps": 30,
+  "voice": "am_michael",
+  "showCaptions": true,
+  "seriesLabel": "THE HIDDEN LEDGER",
+  "scenes": [
+    {
+      "id": "hook",
+      "type": "hook-title",
+      "kicker": "VERTICAL INTEGRATION",
+      "headline": "Why Designer Glasses Cost $300",
+      "subheadline": "Different logos. Same parent company.",
+      "narration": "Walk into the mall and compare ten designer glasses brands. Chances are, one giant sits behind half the wall.",
+      "durationSec": 4.8,
+      "accent": "gold",
+      "sfx": "sub-boom"
+    },
+    {
+      "id": "stat-rev",
+      "type": "kinetic-stat",
+      "label": "EssilorLuxottica Annual Revenue",
+      "value": 28.5,
+      "prefix": "€",
+      "suffix": "B",
+      "decimals": 1,
+      "caption": "Reported €28.49B (~$33B) annual revenue after merging lenses and frames.",
+      "comparisonPct": 15,
+      "comparisonLabel": "Estimated share of fragmented global market",
+      "narration": "EssilorLuxottica pulls in over twenty-eight billion euros a year, dominating both lenses and luxury frames worldwide.",
+      "durationSec": 5.2,
+      "accent": "gold",
+      "source": "EssilorLuxottica Full-Year Financial Results",
+      "sfx": "whoosh"
+    },
+    {
+      "id": "split-stack",
+      "type": "split-compare",
+      "title": "How One Stack Controls the Price",
+      "leftTitle": "What You See",
+      "leftValue": "10+ Brands",
+      "leftDetail": "Ray-Ban, Oakley, licensed icons",
+      "rightTitle": "Behind the Wall",
+      "rightValue": "One Owner",
+      "rightDetail": "Frames, lenses, stores, vision plans",
+      "narration": "You think you are shopping competitors. In reality, one firm can own the frame, the lens, the store, and the insurance plan.",
+      "durationSec": 5.3,
+      "accent": "red",
+      "sfx": "whoosh"
+    },
+    {
+      "id": "chart-markup",
+      "type": "animated-chart",
+      "chartType": "bar",
+      "title": "Typical Luxury Frame Price Stack",
+      "unitPrefix": "$",
+      "unitSuffix": "",
+      "callout": "Heavy Retail Markup",
+      "data": [
+        { "label": "Direct Factory", "value": 25, "highlight": false },
+        { "label": "Online Brand", "value": 95, "highlight": false },
+        { "label": "Licensed Mall", "value": 300, "highlight": true }
+      ],
+      "narration": "Direct-to-consumer brands sell similar acetate frames near ninety-five dollars. Add a licensed luxury logo and retail jumps to three hundred.",
+      "durationSec": 5.2,
+      "accent": "red",
+      "source": "Illustrative",
+      "sfx": "whoosh"
+    },
+    {
+      "id": "quote-60min",
+      "type": "newspaper-quote",
+      "publication": "ANNUAL REPORT SUMMARY",
+      "dateLabel": "VERTICAL MODEL",
+      "headline": "From Factory to Checkout",
+      "quote": "By combining ophthalmic lens leadership with owned optical retail chains and licensed luxury labels, EssilorLuxottica captures margin at every step.",
+      "highlightText": "captures margin at every step",
+      "narration": "Industry analysts call it vertical integration: when you own every step from factory to checkout, you capture margin at every step.",
+      "durationSec": 5.1,
+      "accent": "gold",
+      "source": "EssilorLuxottica Investor Filings / Industry Analysis",
+      "sfx": "paper"
+    },
+    {
+      "id": "phone-insurance",
+      "type": "phone-mockup",
+      "appName": "VISION CHECKOUT",
+      "badge": "IN-NETWORK",
+      "headline": "Designer Frame + Lenses",
+      "priceTag": "$319.00",
+      "subline": "Out-of-pocket after $150 benefit allowance.",
+      "alertText": "Owned chains include LensCrafters, Pearle Vision, and Sunglass Hut.",
+      "narration": "Even your vision benefit steers you toward owned chains like LensCrafters, Pearle Vision, and Sunglass Hut.",
+      "durationSec": 5.0,
+      "accent": "blue",
+      "source": "Illustrative",
+      "sfx": "click"
+    },
+    {
+      "id": "map-merger",
+      "type": "world-map",
+      "title": "A Franco-Italian Powerhouse",
+      "subtitle": "2018 merger united France's Essilor and Italy's Luxottica",
+      "highlightCountries": ["250", "380", "840", "826"],
+      "marker": {
+        "lon": 9.19,
+        "lat": 45.46,
+        "label": "MILAN, ITALY"
+      },
+      "narration": "Born in Italy and merged with France's lens leader in 2018, the empire stretches across America and Europe.",
+      "durationSec": 4.9,
+      "accent": "blue",
+      "source": "EssilorLuxottica Corporate History",
+      "sfx": "whoosh"
+    },
+    {
+      "id": "closing",
+      "type": "hook-title",
+      "kicker": "THE HIDDEN LEDGER",
+      "headline": "You're Paying for the Logo.",
+      "subheadline": "Follow The Hidden Ledger for hidden economics daily.",
+      "narration": "Next time check the manufacturer, not the logo on the arm. Follow The Hidden Ledger for hidden economics daily.",
+      "durationSec": 4.8,
+      "accent": "gold",
+      "sfx": "sub-boom"
+    }
+  ]
+}

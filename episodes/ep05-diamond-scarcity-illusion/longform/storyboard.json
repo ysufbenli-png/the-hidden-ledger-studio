@@ -1,0 +1,1614 @@
+{
+  "id": "ep05-longform",
+  "title": "How One Company Convinced the World Diamonds Are Rare",
+  "format": "longform",
+  "fps": 30,
+  "voice": "am_michael",
+  "showCaptions": true,
+  "seriesLabel": "THE HIDDEN LEDGER",
+  "scenes": [
+    {
+      "id": "co-01-hook",
+      "type": "hook-title",
+      "kicker": "DOCUMENTARY · EPISODE 05",
+      "headline": "How One Company Convinced the World Diamonds Are Rare",
+      "subheadline": "The untold story of history’s most ruthless supply cartel and greatest advertising illusion.",
+      "narration": "Diamonds are far less rare than jewelry counters imply. Their price came from a secret vault, ruthless consolidation, and four unforgettable words.",
+      "durationSec": 10.6,
+      "accent": "gold",
+      "sfx": "sub-boom"
+    },
+    {
+      "id": "co-02-stat",
+      "type": "kinetic-stat",
+      "label": "De Beers Peak Rough Diamond Control",
+      "value": 85,
+      "prefix": "~",
+      "suffix": "%",
+      "decimals": 0,
+      "caption": "At the height of its 20th-century syndicate, De Beers funneled roughly 85% of global rough diamond supply through one channel.",
+      "comparisonPct": 85,
+      "comparisonLabel": "Share of world rough diamonds controlled by a single cartel",
+      "narration": "For decades, De Beers controlled roughly eighty-five percent of the world’s rough diamonds—personally deciding precisely how scarce every single stone felt.",
+      "durationSec": 10.7,
+      "accent": "gold",
+      "source": "Historical Diamond Market Records / European Business Magazine",
+      "sfx": "whoosh"
+    },
+    {
+      "id": "co-03-split",
+      "type": "split-compare",
+      "title": "The Resale Shock That Exposes the Myth",
+      "leftTitle": "Jewelry Counter",
+      "leftValue": "$6,000",
+      "leftDetail": "Typical branded retail engagement ring markup",
+      "rightTitle": "Next-Day Resale",
+      "rightValue": "$2,400",
+      "rightDetail": "Steep drop the moment you walk past the door",
+      "narration": "Want proof in thirty seconds? Buy a six-thousand-dollar diamond ring and try selling it back tomorrow morning. That brutal sixty-percent collapse reveals everything about real scarcity.",
+      "durationSec": 10.6,
+      "accent": "red",
+      "source": "Illustrative Secondary Diamond Market Discount",
+      "sfx": "click"
+    },
+    {
+      "id": "co-04-quote",
+      "type": "newspaper-quote",
+      "publication": "INVESTIGATIVE ARCHIVE",
+      "dateLabel": "EDWARD JAY EPSTEIN",
+      "headline": "A Price Maintained by Silence and Vaults",
+      "quote": "The diamond cartel succeeded not merely by locking surplus stones away in London, but by persuading ordinary lovers that reselling a diamond was an unthinkable betrayal of romance.",
+      "highlightText": "reselling a diamond was an unthinkable betrayal of romance",
+      "narration": "Investigators uncovered a stunning double lock. Controlling mines was only half the trick—De Beers also needed to stop existing rings from ever returning to the open market.",
+      "durationSec": 10.6,
+      "accent": "blue",
+      "source": "Edward Jay Epstein — The Diamond Invention",
+      "sfx": "paper"
+    },
+    {
+      "id": "co-05-chart",
+      "type": "animated-chart",
+      "chartType": "bar",
+      "title": "Where a $6,000 Retail Ring Dollar Goes (Illustrative Stack)",
+      "unitPrefix": "$",
+      "unitSuffix": "",
+      "callout": "Markup Stack",
+      "data": [
+        {
+          "label": "Mine & Rough",
+          "value": 1100,
+          "highlight": false
+        },
+        {
+          "label": "Cut & Polish",
+          "value": 500,
+          "highlight": false
+        },
+        {
+          "label": "Wholesale",
+          "value": 1400,
+          "highlight": false
+        },
+        {
+          "label": "Retail Markup",
+          "value": 3000,
+          "highlight": true
+        }
+      ],
+      "narration": "Follow the receipt from earth to velvet box. Cutting and mining represent only a fraction of the price; branding, retail overhead, and scarcity premiums swallow the rest.",
+      "durationSec": 10.5,
+      "accent": "gold",
+      "source": "Illustrative Diamond Pipeline Value Breakdown",
+      "sfx": "whoosh"
+    },
+    {
+      "id": "co-06-phone",
+      "type": "phone-mockup",
+      "appName": "ENGAGEMENT CHECKOUT",
+      "badge": "PRICE ANCHORED",
+      "headline": "Two Months’ Salary Required?",
+      "priceTag": "$7,200 Total",
+      "subline": "Social tradition insists you spend more — even when identical lab crystals cost under $1,000.",
+      "alertText": "Every dollar of that expectation was engineered in a Manhattan conference room.",
+      "narration": "Even that famous guilt trip about spending two months of your paycheck was drafted by ad executives. This is the hidden ledger behind history’s greatest illusion of rarity.",
+      "durationSec": 10.6,
+      "accent": "red",
+      "sfx": "click"
+    },
+    {
+      "id": "a1-00-card",
+      "type": "chapter-card",
+      "chapterNumber": "ACT I",
+      "title": "The Crisis of Too Many Diamonds",
+      "subtitle": "How a South African mining boom nearly turned gems as cheap as glass.",
+      "narration": "Act one: the crisis of too many diamonds, and the syndicate built to trap them underground.",
+      "durationSec": 5,
+      "accent": "blue",
+      "sfx": "whoosh"
+    },
+    {
+      "id": "a1-01-map",
+      "type": "world-map",
+      "title": "Before 1870, Diamonds Truly Were Scarce",
+      "subtitle": "Historic gems came mainly from tiny riverbeds in India and colonial Brazil",
+      "highlightCountries": [
+        "356",
+        "076",
+        "710"
+      ],
+      "marker": {
+        "lon": 24.76,
+        "lat": -28.73,
+        "label": "KIMBERLEY, 1871"
+      },
+      "narration": "For two thousand years, diamonds really were rare—pulled sparingly from Indian riverbeds near Golconda and later Brazilian mines. Only emperors, kings, and Maharanis could afford them.",
+      "durationSec": 10.5,
+      "accent": "blue",
+      "source": "Historical Diamond Geography & Trade Records",
+      "sfx": "whoosh"
+    },
+    {
+      "id": "a1-02-stat",
+      "type": "kinetic-stat",
+      "label": "The Year Abundance Threatened Prices",
+      "value": 1871,
+      "prefix": "",
+      "suffix": "",
+      "decimals": 0,
+      "caption": "Rich volcanic kimberlite pipes discovered at Kimberley, South Africa unleashed millions of carats onto global markets.",
+      "comparisonPct": 90,
+      "comparisonLabel": "De Beers eventual control over South African diamond output",
+      "narration": "Everything shattered in eighteen seventy-one at a barren South African hill called Kimberley. Prospectors struck volcanic pipes packed with millions of carats—threatening to crush diamond prices completely.",
+      "durationSec": 10.7,
+      "accent": "gold",
+      "source": "De Beers Consolidated Mines Historical Archive",
+      "sfx": "sub-boom"
+    },
+    {
+      "id": "a1-03-split",
+      "type": "split-compare",
+      "title": "The Rival Tycoons Who Built the Cartel",
+      "leftTitle": "Cecil Rhodes",
+      "leftValue": "De Beers Mine",
+      "leftDetail": "Bought out small claims backed by Rothschild financing",
+      "rightTitle": "Barney Barnato",
+      "rightValue": "Kimberley Mine",
+      "rightDetail": "Former London boxer who merged rival empires in 1888",
+      "narration": "Two fierce rivals fought for control: imperial financier Cecil Rhodes and flamboyant London trader Barney Barnato. In eighteen eighty-eight, backed by Rothschild money, Rhodes absorbed Barnato’s empire.",
+      "durationSec": 10.6,
+      "accent": "blue",
+      "source": "Historical Biographies of Rhodes & Barnato (1888 Merger)",
+      "sfx": "click"
+    },
+    {
+      "id": "a1-04-quote",
+      "type": "newspaper-quote",
+      "publication": "CAPE COLONY LEDGER · 1888",
+      "dateLabel": "FOUNDING CHARTER",
+      "headline": "A Company Built on Two Brothers’ Farm",
+      "quote": "De Beers Consolidated Mines took its enduring name from Diederik and Johannes de Beer, two Boer farmers who had sold their diamond-rich land years earlier for roughly six thousand pounds.",
+      "highlightText": "sold their diamond-rich land years earlier for roughly six thousand pounds",
+      "narration": "Ironically, the richest monopoly in luxury history borrowed its name from two Boer farmers—the De Beer brothers—who sold that priceless hill for roughly six thousand pounds.",
+      "durationSec": 10.7,
+      "accent": "gold",
+      "source": "South African Mining History Archives",
+      "sfx": "paper"
+    },
+    {
+      "id": "a1-05-chart",
+      "type": "animated-chart",
+      "chartType": "bar",
+      "title": "Natural Supply vs. Price Stability Without a Cartel (Illustrative)",
+      "unitPrefix": "",
+      "unitSuffix": "%",
+      "callout": "Flood Danger",
+      "data": [
+        {
+          "label": "Free Market*",
+          "value": 100,
+          "highlight": false
+        },
+        {
+          "label": "Post-Crash Price*",
+          "value": 28,
+          "highlight": true
+        },
+        {
+          "label": "Vault Rationed*",
+          "value": 42,
+          "highlight": false
+        },
+        {
+          "label": "Defended Price*",
+          "value": 96,
+          "highlight": true
+        }
+      ],
+      "narration": "Rhodes grasped brutal basic economics immediately. Diamonds have almost no everyday utility inside a drawer. If every mine pumped freely at once, glittering stones would crash like cheap quartz.",
+      "durationSec": 10.5,
+      "accent": "red",
+      "source": "Illustrative Cartel Supply-Control Economics Model",
+      "sfx": "whoosh"
+    },
+    {
+      "id": "a1-06-phone",
+      "type": "phone-mockup",
+      "appName": "LONDON SYNDICATE NOTICE",
+      "badge": "SIGHTHOLDER RULES",
+      "headline": "Invitation to Charterhouse Street",
+      "priceTag": "Take It or Leave It",
+      "subline": "Hand-picked buyers attend 10 private sights yearly. Inspect sealed boxes — zero haggling.",
+      "alertText": "Reject your assigned box once, and you risk permanent banishment.",
+      "narration": "After World War One hit demand, Sir Ernest Oppenheimer built London’s Central Selling Organisation. Ten times yearly, buyers inspected sealed boxes without haggling.",
+      "durationSec": 10.8,
+      "accent": "blue",
+      "sfx": "click"
+    },
+    {
+      "id": "a1-07-map",
+      "type": "world-map",
+      "title": "The Single-Channel London Funnel",
+      "subtitle": "Rough diamonds flowed out of southern Africa straight into vaults in London and cutting rooms in Antwerp",
+      "highlightCountries": [
+        "710",
+        "516",
+        "826",
+        "056"
+      ],
+      "marker": {
+        "lon": -0.1,
+        "lat": 51.52,
+        "label": "CHARTERHOUSE ST."
+      },
+      "narration": "Think of it like a global dam. Whether a rough stone surfaced in South Africa or neighboring Namibia, almost every crate funneled through one locked street in central London.",
+      "durationSec": 10.6,
+      "accent": "gold",
+      "source": "Central Selling Organisation Historical Pipeline Records",
+      "sfx": "whoosh"
+    },
+    {
+      "id": "a1-08-stat",
+      "type": "kinetic-stat",
+      "label": "Annual London Diamond \"Sights\"",
+      "value": 10,
+      "prefix": "",
+      "suffix": "/yr",
+      "decimals": 0,
+      "caption": "Every five weeks, roughly 100–125 privileged Sightholders received pre-assorted parcels priced strictly by De Beers.",
+      "comparisonPct": 88,
+      "comparisonLabel": "Control over global wholesale rough-diamond pricing",
+      "narration": "Every five weeks, only about a hundred trusted wholesalers crossed the threshold. De Beers chose the assortment, stamped the non-negotiable price, and pocketed surplus stones back into dark vaults.",
+      "durationSec": 10.7,
+      "accent": "blue",
+      "source": "De Beers Sightholder System Historical Records",
+      "sfx": "whoosh"
+    },
+    {
+      "id": "a1-09-quote",
+      "type": "newspaper-quote",
+      "publication": "SYNDICATE DOCTRINE · 1930S",
+      "dateLabel": "ERNEST OPPENHEIMER",
+      "headline": "Keep Prices Moving in One Direction",
+      "quote": "By absorbing excess global production whenever recessions hit and releasing stones gradually during booms, the syndicate convinced jewelers and consumers alike that diamonds never lose value.",
+      "highlightText": "diamonds never lose value",
+      "narration": "Whenever recession struck, De Beers kept buying rival output anyway—hoarding billions in inventory so retail prices never tumbled. That manufactured stability created the priceless illusion of permanence.",
+      "durationSec": 10.7,
+      "accent": "gold",
+      "source": "Diamond Cartel Economic Histories",
+      "sfx": "paper"
+    },
+    {
+      "id": "a1-10-split",
+      "type": "split-compare",
+      "title": "How the Diamond Illusion Outsmarted Oil Cartels",
+      "leftTitle": "Oil (OPEC)",
+      "leftValue": "Burned Up",
+      "leftDetail": "Every barrel disappears forever once consumed",
+      "rightTitle": "Diamonds",
+      "rightValue": "Never Die",
+      "rightDetail": "Every ring sold since 1900 still sits in someone’s drawer",
+      "narration": "Notice how much harder Oppenheimer’s task was than OPEC’s. Oil burns away in hours. Diamonds endure forever — making yesterday’s buyers tomorrow’s rivals.",
+      "durationSec": 10.6,
+      "accent": "red",
+      "source": "Commodity Economics Comparison (Durable vs. Consumable)",
+      "sfx": "click"
+    },
+    {
+      "id": "a1-11-stat",
+      "type": "kinetic-stat",
+      "label": "The Great Depression Demand Crash",
+      "value": 50,
+      "prefix": "-",
+      "suffix": "%",
+      "decimals": 0,
+      "caption": "During the 1930s downturn, global diamond sales plummeted sharply, leaving London vaults overflowing with unsold stones.",
+      "comparisonPct": 50,
+      "comparisonLabel": "Severe contraction threatening collapse of the syndicate",
+      "narration": "Then the Great Depression nearly blew the vault doors off. Families stopped buying jewelry entirely, prices sagged nearly fifty percent, and unsold rough gems piled high across London.",
+      "durationSec": 10.6,
+      "accent": "red",
+      "source": "Historical Diamond Market Records (1929–1938)",
+      "sfx": "sub-boom"
+    },
+    {
+      "id": "a1-12-chart",
+      "type": "animated-chart",
+      "chartType": "bar",
+      "title": "The Two Halves of a Bulletproof Cartel (Illustrative)",
+      "unitPrefix": "",
+      "unitSuffix": "%",
+      "callout": "Dual Lock",
+      "data": [
+        {
+          "label": "Mine Control",
+          "value": 85,
+          "highlight": false
+        },
+        {
+          "label": "Vault Buffer",
+          "value": 78,
+          "highlight": false
+        },
+        {
+          "label": "Ad Demand*",
+          "value": 92,
+          "highlight": true
+        },
+        {
+          "label": "Resale Taboo*",
+          "value": 95,
+          "highlight": true
+        }
+      ],
+      "narration": "Locking up supply could save a price for a decade—but not forever. To rescue the empire permanently, the Oppenheimers realized they needed to rewire human psychology itself.",
+      "durationSec": 10.5,
+      "accent": "gold",
+      "source": "Illustrative Strategic Cartel Framework",
+      "sfx": "whoosh"
+    },
+    {
+      "id": "a1-13-phone",
+      "type": "phone-mockup",
+      "appName": "1938 BOARDROOM BRIEF",
+      "badge": "URGENT MISSION",
+      "headline": "Sail to New York City",
+      "priceTag": "US Market Rescue",
+      "subline": "American engagement rings have shrunk in size — revive luxury desire without naming De Beers.",
+      "alertText": "Because of US antitrust law, the cartel hired an ad agency as its invisible arm.",
+      "narration": "So in nineteen thirty-eight, Ernest’s son Harry sailed to New York with an extraordinary mission. Barred by antitrust fears from operating directly, he walked into a prestigious ad agency.",
+      "durationSec": 10.7,
+      "accent": "blue",
+      "sfx": "click"
+    },
+    {
+      "id": "a1-14-quote",
+      "type": "newspaper-quote",
+      "publication": "N.W. AYER STRATEGY MEMO · 1938",
+      "dateLabel": "MANHATTAN",
+      "headline": "Do Not Sell a Brand — Sell a Ritual",
+      "quote": "Rather than advertising De Beers directly to American shoppers, the agency proposed strengthening the public association between diamonds, romantic commitment, and social prestige across every class.",
+      "highlightText": "between diamonds, romantic commitment, and social prestige",
+      "narration": "The agency—N.W. Ayer—spotted a breathtaking shortcut. Never mention De Beers. Instead, embed one quiet belief inside American culture: real love is measured by the size of a diamond.",
+      "durationSec": 10.7,
+      "accent": "gold",
+      "source": "Advertising Age / N.W. Ayer Archive (1938)",
+      "sfx": "paper"
+    },
+    {
+      "id": "a2-00-card",
+      "type": "chapter-card",
+      "chapterNumber": "ACT II",
+      "title": "The 1938 Invention of Forever",
+      "subtitle": "How a New York ad agency rewired romance, Hollywood, and your paycheck.",
+      "narration": "Act two: the nineteen thirty-eight invention of forever, and the slogan that killed the resale market.",
+      "durationSec": 5,
+      "accent": "gold",
+      "sfx": "whoosh"
+    },
+    {
+      "id": "a2-01-map",
+      "type": "world-map",
+      "title": "From Madison Avenue to Every American Hometown",
+      "subtitle": "N.W. Ayer deployed cinema, society columns, and high-school lectures to normalize diamond proposals",
+      "highlightCountries": [
+        "840",
+        "826",
+        "250"
+      ],
+      "marker": {
+        "lon": -74,
+        "lat": 40.71,
+        "label": "NEW YORK, 1938"
+      },
+      "narration": "Operating from Manhattan, N.W. Ayer launched invisible marketing decades before influencers existed. Publicists slipped massive stones onto Hollywood actresses and fed glamorous engagement stories straight to newspaper editors.",
+      "durationSec": 10.7,
+      "accent": "blue",
+      "source": "Edward Jay Epstein — The Diamond Invention / N.W. Ayer Archive",
+      "sfx": "whoosh"
+    },
+    {
+      "id": "a2-02-split",
+      "type": "split-compare",
+      "title": "Stealth Influence Before Social Media",
+      "leftTitle": "Movies & Press",
+      "leftValue": "Loaned Gems",
+      "leftDetail": "Hollywood starlets photographed wearing huge solitaires",
+      "rightTitle": "High Schools",
+      "rightValue": "Free Talks",
+      "rightDetail": "Visiting lecturers pitched romance & stone etiquette to teens",
+      "narration": "They even reached teenagers before prom. N.W. Ayer dispatched lecturers into thousands of American high schools—teaching impressionable students how to link future engagements to sparkling stones.",
+      "durationSec": 10.4,
+      "accent": "gold",
+      "source": "Edward Jay Epstein — The Diamond Invention",
+      "sfx": "click"
+    },
+    {
+      "id": "a2-03-chart",
+      "type": "animated-chart",
+      "chartType": "bar",
+      "title": "US Brides Receiving Diamond Engagement Rings (Historical Shift)",
+      "unitPrefix": "",
+      "unitSuffix": "%",
+      "callout": "Cultural Flip",
+      "data": [
+        {
+          "label": "Pre-1938*",
+          "value": 10,
+          "highlight": false
+        },
+        {
+          "label": "1951",
+          "value": 80,
+          "highlight": true
+        },
+        {
+          "label": "Modern US",
+          "value": 75,
+          "highlight": false
+        }
+      ],
+      "narration": "Before nineteen thirty-eight, barely one in ten American brides wore a diamond ring. By nineteen fifty-one, that figure surged toward eighty percent.",
+      "durationSec": 10.7,
+      "accent": "gold",
+      "source": "Historical US Engagement Trends (*Epstein / Industry Estimates)",
+      "sfx": "whoosh"
+    },
+    {
+      "id": "a2-04-quote",
+      "type": "newspaper-quote",
+      "publication": "ADVERTISING AGE · #1 SLOGAN",
+      "dateLabel": "FRANCES GERETY, 1947",
+      "headline": "Four Tired Words Written Late at Night",
+      "quote": "Exhausted after finishing her stack of ads in nineteen forty-seven, young copywriter Frances Gerety scribbled down a line before falling asleep: A Diamond Is Forever.",
+      "highlightText": "A Diamond Is Forever",
+      "narration": "Yet the masterstroke arrived by accident in nineteen forty-seven. Bone-tired after a long night, young copywriter Frances Gerety jotted four simple words on a notepad: A Diamond Is Forever.",
+      "durationSec": 10.7,
+      "accent": "gold",
+      "source": "Advertising Age — Top Slogans of the 20th Century",
+      "sfx": "paper"
+    },
+    {
+      "id": "a2-05-stat",
+      "type": "kinetic-stat",
+      "label": "The Greatest Ad Slogan Length",
+      "value": 4,
+      "prefix": "",
+      "suffix": " words",
+      "decimals": 0,
+      "caption": "De Beers executives initially disliked the line, yet Advertising Age later named it the #1 slogan of the 20th century.",
+      "comparisonPct": 95,
+      "comparisonLabel": "Global cultural recall persisting nearly eight decades",
+      "narration": "Incredible twist: De Beers bosses initially groaned at the phrase. They missed its lethal economic beauty—those four words secretly warned every couple never to resell their stone.",
+      "durationSec": 10.5,
+      "accent": "blue",
+      "source": "Advertising Age / N.W. Ayer Archive",
+      "sfx": "whoosh"
+    },
+    {
+      "id": "a2-06-phone",
+      "type": "phone-mockup",
+      "appName": "THE RESALE DETERRENT",
+      "badge": "PSYCHOLOGICAL LOCK",
+      "headline": "Sell It? That Feels Wrong.",
+      "priceTag": "0% Resale Flow",
+      "subline": "If a diamond equals eternal love, pawning grandma’s ring feels like erasing family history.",
+      "alertText": "De Beers tricked millions into vaulting excess supply in their own bedrooms.",
+      "narration": "Think like a cartel boss. Every ring kept inside a bedroom drawer cannot crash tomorrow’s prices. Romance turned buyers into unpaid vault guards.",
+      "durationSec": 10.6,
+      "accent": "red",
+      "sfx": "click"
+    },
+    {
+      "id": "a2-07-split",
+      "type": "split-compare",
+      "title": "How the Salary Rule Escalated Over Decades",
+      "leftTitle": "1930s Campaign",
+      "leftValue": "1 Month",
+      "leftDetail": "Initial ad guideline anchoring modest Depression budgets",
+      "rightTitle": "1980s Upgrade",
+      "rightValue": "2 Months",
+      "rightDetail": "Famous question: “How else can two months’ salary last forever?”",
+      "narration": "Next came brilliant anchoring. Early ads suggested one month’s pay. By the eighties, De Beers doubled it: how else can two months last forever?",
+      "durationSec": 10.8,
+      "accent": "gold",
+      "source": "N.W. Ayer Historical Ad Copy Archive (1930s–1980s)",
+      "sfx": "click"
+    },
+    {
+      "id": "a2-08-stat",
+      "type": "kinetic-stat",
+      "label": "The Japan Salary Rule Target",
+      "value": 3,
+      "prefix": "",
+      "suffix": " mos",
+      "decimals": 0,
+      "caption": "In Japan, De Beers marketing pushed expectations even higher—framing three months’ salary as the benchmark for engagement.",
+      "comparisonPct": 68,
+      "comparisonLabel": "Peak Japanese bridal adoption after Westernized campaigns",
+      "narration": "And overseas, they turned the dial even higher. In booming postwar Japan—a country with practically zero engagement-ring history—advertising boldly pegged love at three full months of salary.",
+      "durationSec": 10.6,
+      "accent": "red",
+      "source": "Historical De Beers / J. Walter Thompson Japan Campaign Records",
+      "sfx": "sub-boom"
+    },
+    {
+      "id": "a2-09-quote",
+      "type": "newspaper-quote",
+      "publication": "COLOR & PERFECTION STRATEGY",
+      "dateLabel": "GIA 4 CS STANDARD",
+      "headline": "Turning Subjective Sparkle Into Grades",
+      "quote": "Standardized grading across Cut, Color, Clarity, and Carat made loose diamonds globally tradable commodities—while turning microscopic flaws invisible to bare eyes into steep retail price cliffs.",
+      "highlightText": "microscopic flaws invisible to bare eyes into steep retail price cliffs",
+      "narration": "Then came the Four Cs. Grading created vital trust—yet persuaded buyers to pay thousands extra for microscopic flaws invisible without a loupe.",
+      "durationSec": 10.8,
+      "accent": "blue",
+      "source": "GIA 4Cs Historical Documentation & Retail Margin Analyses",
+      "sfx": "paper"
+    },
+    {
+      "id": "a2-10-chart",
+      "type": "animated-chart",
+      "chartType": "bar",
+      "title": "Carat Threshold Pricing Cliffs (Illustrative 1ct Index)",
+      "unitPrefix": "$",
+      "unitSuffix": "",
+      "callout": "Magic Number",
+      "data": [
+        {
+          "label": "0.80 ct",
+          "value": 2700,
+          "highlight": false
+        },
+        {
+          "label": "0.90 ct",
+          "value": 3300,
+          "highlight": false
+        },
+        {
+          "label": "0.95 ct",
+          "value": 3800,
+          "highlight": false
+        },
+        {
+          "label": "1.00 ct",
+          "value": 4900,
+          "highlight": true
+        }
+      ],
+      "narration": "Notice magic round numbers. A point-nine-five carat stone looks identical to one carat—yet prices jump sharply once scales pass one point zero.",
+      "durationSec": 10.7,
+      "accent": "gold",
+      "source": "Illustrative Diamond Carat Price-Jump Curve",
+      "sfx": "whoosh"
+    },
+    {
+      "id": "a2-11-phone",
+      "type": "phone-mockup",
+      "appName": "BEHAVIORAL ECONOMICS NOTE",
+      "badge": "LEFT-DIGIT BIAS",
+      "headline": "0.98ct Looks Identical to 1.00ct",
+      "priceTag": "Save 20%+",
+      "subline": "Human eyes rarely detect 0.1 mm width difference — status anxiety pays the markup.",
+      "alertText": "Round carat milestones capture pure psychological premium.",
+      "narration": "Smart jewelers know nobody measures millimeters across dinner tables. You are not buying brighter sparkle—you are buying permission to say one full carat.",
+      "durationSec": 10.6,
+      "accent": "green",
+      "sfx": "click"
+    },
+    {
+      "id": "a2-12-split",
+      "type": "split-compare",
+      "title": "The Emotional Shield Against Logic",
+      "leftTitle": "Normal Purchase",
+      "leftValue": "Shop Around",
+      "leftDetail": "Compare specs, ask resale value, haggle fiercely",
+      "rightTitle": "Ring Purchase",
+      "rightValue": "Taboo",
+      "rightDetail": "Bargain-hunting framed as questioning your partner’s worth",
+      "narration": "Best of all for retailers, romance paralyzed normal bargaining instincts. Nobody hesitates haggling over a car. Ask for a discount on an engagement ring and society whispers you are cheap.",
+      "durationSec": 10.5,
+      "accent": "red",
+      "source": "Behavioral Economics & Luxury Pricing Commentary",
+      "sfx": "click"
+    },
+    {
+      "id": "a2-13-quote",
+      "type": "newspaper-quote",
+      "publication": "ADVERTISING ECONOMICS",
+      "dateLabel": "NARRATIVE MOAT",
+      "headline": "A Commodity Dressed as an Heirloom",
+      "quote": "Few twentieth-century campaigns demonstrated so clearly that cultural norms are not ancient accidents; with enough repetition across movies and magazines, invented traditions harden into common sense.",
+      "highlightText": "invented traditions harden into common sense",
+      "narration": "By nineteen sixty, most couples thought diamond proposals dated to medieval castles—completely unaware the ritual emerged from Manhattan offices just twenty years earlier.",
+      "durationSec": 10.7,
+      "accent": "gold",
+      "source": "Marketing History Retrospectives",
+      "sfx": "paper"
+    },
+    {
+      "id": "a2-14-stat",
+      "type": "kinetic-stat",
+      "label": "The Myth’s Global Expansion Era",
+      "value": 1966,
+      "prefix": "",
+      "suffix": "",
+      "decimals": 0,
+      "caption": "By the mid-1960s, De Beers began exporting the exact same engagement-ring formula aggressively across Asia.",
+      "comparisonPct": 75,
+      "comparisonLabel": "Export success cloning Western bridal traditions globally",
+      "narration": "With America locked down, De Beers packed up the blueprint and boarded planes for Tokyo, Europe, and later Shanghai. Yet underground, rival discoveries were about to test the syndicate’s nerves.",
+      "durationSec": 10.6,
+      "accent": "blue",
+      "source": "Global Diamond Marketing History",
+      "sfx": "whoosh"
+    },
+    {
+      "id": "a3-00-card",
+      "type": "chapter-card",
+      "chapterNumber": "ACT III",
+      "title": "Exporting a Myth — and Containing Rivals",
+      "subtitle": "Secret Siberian deals, Australian brown stones, and a global cutting empire.",
+      "narration": "Act three: exporting a myth worldwide, while cutting secret deals to contain rival mines.",
+      "durationSec": 5,
+      "accent": "blue",
+      "sfx": "whoosh"
+    },
+    {
+      "id": "a3-01-map",
+      "type": "world-map",
+      "title": "Japan: From Under 5% to Bridal Standard",
+      "subtitle": "Within two decades of De Beers’ marketing blitz, diamond engagements conquered Tokyo and Osaka",
+      "highlightCountries": [
+        "392",
+        "840",
+        "826"
+      ],
+      "marker": {
+        "lon": 139.69,
+        "lat": 35.69,
+        "label": "TOKYO"
+      },
+      "narration": "Japan became marketing’s textbook triumph. Barely five percent of engagements featured diamonds in the sixties; twenty years later, adoption soared past sixty percent.",
+      "durationSec": 10.7,
+      "accent": "gold",
+      "source": "Historical De Beers / Japan Bridal Market Records",
+      "sfx": "whoosh"
+    },
+    {
+      "id": "a3-02-chart",
+      "type": "animated-chart",
+      "chartType": "line",
+      "title": "Japan Diamond Engagement Ring Surge (Historical Shift)",
+      "unitPrefix": "",
+      "unitSuffix": "%",
+      "callout": "Created Market",
+      "data": [
+        {
+          "label": "1965*",
+          "value": 5
+        },
+        {
+          "label": "1972*",
+          "value": 27
+        },
+        {
+          "label": "1978*",
+          "value": 50
+        },
+        {
+          "label": "1981",
+          "value": 60,
+          "highlight": true
+        },
+        {
+          "label": "Peak*",
+          "value": 70,
+          "highlight": true
+        }
+      ],
+      "narration": "Picture the sheer boldness of creating an entire tradition from zero. In less than one generation, foreign ads persuaded millions of disciplined Japanese savers to spend three paychecks on carbon.",
+      "durationSec": 10.6,
+      "accent": "gold",
+      "source": "De Beers / Industry Historical Records (*Illustrative Intermediate Years)",
+      "sfx": "whoosh"
+    },
+    {
+      "id": "a3-03-split",
+      "type": "split-compare",
+      "title": "The Cold War Threat Nobody Expected",
+      "leftTitle": "Political Reality",
+      "leftValue": "Cold War",
+      "leftDetail": "Western bloc vs. Soviet Union publicly at odds",
+      "rightTitle": "Diamond Reality",
+      "rightValue": "Secret Pact",
+      "rightDetail": "Moscow quietly funneled rough Siberian gems to London",
+      "narration": "Meanwhile, geologists struck colossal diamond pipes inside Soviet Siberia. Publicly, Cold War rivals clashed—privately, De Beers cut a secret deal buying Russian stones.",
+      "durationSec": 10.8,
+      "accent": "red",
+      "source": "Edward Jay Epstein / Historical Cold War Trade Accounts",
+      "sfx": "click"
+    },
+    {
+      "id": "a3-04-map",
+      "type": "world-map",
+      "title": "The Siberian Pipe That Tested the Dam",
+      "subtitle": "Mirny in Yakutia forced London to negotiate even across the Iron Curtain",
+      "highlightCountries": [
+        "643",
+        "826",
+        "710"
+      ],
+      "marker": {
+        "lon": 113.99,
+        "lat": 62.53,
+        "label": "MIRNY, SIBERIA"
+      },
+      "narration": "At Mirny, trucks descended into a frozen pit half a kilometer deep. If Moscow dumped those stones freely, London’s dam would shatter. Both sides preferred rich stability over open warfare.",
+      "durationSec": 10.5,
+      "accent": "red",
+      "source": "Historical Soviet & De Beers Single-Channel Agreement Accounts",
+      "sfx": "whoosh"
+    },
+    {
+      "id": "a3-05-quote",
+      "type": "newspaper-quote",
+      "publication": "AUSTRALIAN MARKETING CASE",
+      "dateLabel": "ARGYLE MINE · 1980S",
+      "headline": "When Brown Stones Became \"Champagne\"",
+      "quote": "After discovering vast deposits of brownish diamonds once rejected as industrial grit, marketers at Australia’s Argyle mine successfully rebranded them as fashionable champagne, cognac, and chocolate gems.",
+      "highlightText": "rebranded them as fashionable champagne, cognac, and chocolate gems",
+      "narration": "Australia’s Argyle mine burst with brownish stones once dismissed as grit. Marketers rebranded them champagne and chocolate diamonds — and completely sold out.",
+      "durationSec": 10.8,
+      "accent": "gold",
+      "source": "Argyle Mine Historical Records (Rio Tinto / Closed 2020)",
+      "sfx": "paper"
+    },
+    {
+      "id": "a3-06-stat",
+      "type": "kinetic-stat",
+      "label": "Global Rough Share From Botswana Partnership",
+      "value": 50,
+      "prefix": "",
+      "suffix": "/50",
+      "decimals": 0,
+      "caption": "Formed in 1969, Debswana became a landmark 50/50 joint venture between De Beers and the Government of Botswana.",
+      "comparisonPct": 70,
+      "comparisonLabel": "Botswana’s historic revenue engine funding schools & roads",
+      "narration": "Not every diamond story is pure exploitation. In nineteen sixty-nine, newly independent Botswana struck a fifty-fifty joint venture called Debswana—turning mine revenue into paved roads, hospitals, and rising education.",
+      "durationSec": 10.6,
+      "accent": "green",
+      "source": "Debswana & World Bank Botswana Development Reports",
+      "sfx": "whoosh"
+    },
+    {
+      "id": "a3-07-phone",
+      "type": "phone-mockup",
+      "appName": "GLOBAL PIPELINE REALITY",
+      "badge": "SURAT, INDIA",
+      "headline": "~9 in 10 Stones Cut Here",
+      "priceTag": "Surat Hub",
+      "subline": "Nearly 90% of the world’s diamonds by volume pass through workshops in Gujarat, India.",
+      "alertText": "Behind London’s glamour stood hundreds of thousands of skilled Indian cutters.",
+      "narration": "Follow any rough gem after London: odds say it flies to Surat, India — where nearly ninety percent of diamonds worldwide are cut.",
+      "durationSec": 10.7,
+      "accent": "blue",
+      "sfx": "click"
+    },
+    {
+      "id": "a3-08-map",
+      "type": "world-map",
+      "title": "The Modern Cutting & Trading Triangle",
+      "subtitle": "Raw supply routes diversified through Antwerp, Dubai, Tel Aviv, and Surat cutting floors",
+      "highlightCountries": [
+        "356",
+        "056",
+        "784",
+        "376",
+        "072",
+        "124"
+      ],
+      "marker": {
+        "lon": 72.83,
+        "lat": 21.17,
+        "label": "SURAT, INDIA"
+      },
+      "narration": "By the nineties, the pipeline crisscrossed the globe. Canadian mines opened in frozen tundra, Antwerp remained the historic trading hub, Dubai grew rapidly, and Surat transformed rough rocks into sparkles.",
+      "durationSec": 10.7,
+      "accent": "blue",
+      "source": "Global Diamond Pipeline & Kimberley Trade Data",
+      "sfx": "whoosh"
+    },
+    {
+      "id": "a3-09-quote",
+      "type": "newspaper-quote",
+      "publication": "HUMANITARIAN INVESTIGATION · 1998–2003",
+      "dateLabel": "BLOOD DIAMONDS",
+      "headline": "Reputation Crisis Forces Global Rules",
+      "quote": "Investigations linking illicit rough diamonds to brutal civil wars in Sierra Leone, Angola, and the Congo sparked international outrage—leading governments and industry groups to adopt the Kimberley Process.",
+      "highlightText": "adopt the Kimberley Process",
+      "narration": "Yet romance crashed against brutal reality in the late nineties. Investigations exposed conflict diamonds funding wars in Sierra Leone, Angola, and Congo—threatening the entire dream.",
+      "durationSec": 10.8,
+      "accent": "red",
+      "source": "Global Witness / Kimberley Process Certification Scheme (2003)",
+      "sfx": "paper"
+    },
+    {
+      "id": "a3-10-stat",
+      "type": "kinetic-stat",
+      "label": "Kimberley Process Launch Year",
+      "value": 2003,
+      "prefix": "",
+      "suffix": "",
+      "decimals": 0,
+      "caption": "Created to stem the flow of conflict rough diamonds, though critics note gaps remain around human-rights abuses and smuggling.",
+      "comparisonPct": 80,
+      "comparisonLabel": "Global rough trade formally covered by certification paperwork",
+      "narration": "In two thousand three, governments launched the Kimberley Process certification scheme to track rough shipments. It slashed classic rebel-financed trading, though watchdog groups still warn loopholes remain dangerously wide.",
+      "durationSec": 10.5,
+      "accent": "gold",
+      "source": "Kimberley Process Certification Scheme / NGO Critiques",
+      "sfx": "whoosh"
+    },
+    {
+      "id": "a3-11-split",
+      "type": "split-compare",
+      "title": "China’s Urban Bridal Boom (2000s–2010s)",
+      "leftTitle": "Traditional Gift",
+      "leftValue": "24K Gold",
+      "leftDetail": "Gold jewelry valued for instant melt resale security",
+      "rightTitle": "New Urban Norm",
+      "rightValue": "Diamond Ring",
+      "rightDetail": "Fast-growing middle class embraced Western white-diamond vows",
+      "narration": "For a while, China revived natural diamonds. Millions of urban couples traded traditional gold for Western white-diamond rings—masking deep cracks forming underneath.",
+      "durationSec": 10.6,
+      "accent": "blue",
+      "source": "Historical China Bridal Jewelry Market Reports",
+      "sfx": "click"
+    },
+    {
+      "id": "a3-12-chart",
+      "type": "animated-chart",
+      "chartType": "line",
+      "title": "De Beers Share of World Rough Diamond Supply",
+      "unitPrefix": "",
+      "unitSuffix": "%",
+      "callout": "Monopoly Eroded",
+      "data": [
+        {
+          "label": "1980s",
+          "value": 85,
+          "highlight": true
+        },
+        {
+          "label": "1995",
+          "value": 72
+        },
+        {
+          "label": "2005",
+          "value": 48
+        },
+        {
+          "label": "2015",
+          "value": 34
+        },
+        {
+          "label": "Today",
+          "value": 28,
+          "highlight": true
+        }
+      ],
+      "narration": "By nineteen ninety-eight, rival mines in Canada, Russia, and Australia bypassed London — steadily eroding De Beers’ grip from eighty-five percent below thirty.",
+      "durationSec": 10.5,
+      "accent": "red",
+      "source": "Edahn Golan / Historical Rough Diamond Market Shares (Illustrative Curve)",
+      "sfx": "whoosh"
+    },
+    {
+      "id": "a3-13-quote",
+      "type": "newspaper-quote",
+      "publication": "CANADA MINE DISRUPTION · 1998",
+      "dateLabel": "EKATI & DIAVIK",
+      "headline": "Stable Democracies Break Single-Channel Control",
+      "quote": "Major diamond discoveries in northern Canada introduced reliable, conflict-free supply backed by independent corporate owners unwilling to hand all their stones permanently to De Beers vaults.",
+      "highlightText": "unwilling to hand all their stones permanently to De Beers vaults",
+      "narration": "Canada’s arctic mines changed the chessboard completely. Giant independent miners marketed directly, slapped polar-bear purity branding on Canadian stones, and proved the single-channel dam could finally be bypassed.",
+      "durationSec": 10.7,
+      "accent": "green",
+      "source": "Canadian Diamond Mining History (Ekati / Diavik)",
+      "sfx": "paper"
+    },
+    {
+      "id": "a3-14-phone",
+      "type": "phone-mockup",
+      "appName": "STRATEGIC ALERT · 2000",
+      "badge": "STOCKPILE PIVOT",
+      "headline": "The Vault Stops Hoarding",
+      "priceTag": "$5B+ Liquidated",
+      "subline": "Facing antitrust threats and rising rivals, De Beers ended its role as custodian of supply.",
+      "alertText": "De Beers shifted from guarding everyone’s price to pushing its own brand.",
+      "narration": "By two thousand, supporting prices for rivals stopped paying off. De Beers abandoned its custodian role — liquidating billions from its legendary stockpile.",
+      "durationSec": 10.7,
+      "accent": "gold",
+      "sfx": "click"
+    },
+    {
+      "id": "a3-15-split",
+      "type": "split-compare",
+      "title": "End of the Pure Monopoly Era",
+      "leftTitle": "Old Strategy",
+      "leftValue": "Hoard All",
+      "leftDetail": "Control total global supply regardless of mine owner",
+      "rightTitle": "New Strategy",
+      "rightValue": "Sell Brand",
+      "rightDetail": "Forevermark retail stores & branded luxury positioning",
+      "narration": "That pivot kept the lights on—yet exposed an awkward truth. Once De Beers became just another miner defending its own brand, Washington prosecutors were already waiting at the border.",
+      "durationSec": 10.3,
+      "accent": "red",
+      "source": "De Beers 2000 Supplier of Choice Restructuring",
+      "sfx": "sub-boom"
+    },
+    {
+      "id": "a4-00-card",
+      "type": "chapter-card",
+      "chapterNumber": "ACT IV",
+      "title": "Antitrust, Scandal, and the Cracks",
+      "subtitle": "US prosecutors, a $5.1 billion exit, and the math behind the velvet counter.",
+      "narration": "Act four: US antitrust indictments, a dynasty cash-out, and the real markup inside the counter.",
+      "durationSec": 5,
+      "accent": "red",
+      "sfx": "whoosh"
+    },
+    {
+      "id": "a4-01-quote",
+      "type": "newspaper-quote",
+      "publication": "U.S. DEPARTMENT OF JUSTICE · 2004",
+      "dateLabel": "CRIMINAL PLEA",
+      "headline": "De Beers Pleads Guilty to Price-Fixing",
+      "quote": "After years barred from directly doing business on American soil, De Beers pleaded guilty in two thousand four to conspiring to fix industrial diamond prices and paid a ten-million-dollar fine.",
+      "highlightText": "conspiring to fix industrial diamond prices",
+      "narration": "For decades, top executives avoided entering America over arrest fears. In two thousand four, De Beers finally pleaded guilty to industrial price-fixing.",
+      "durationSec": 10.7,
+      "accent": "red",
+      "source": "U.S. Department of Justice Antitrust Division (July 2004)",
+      "sfx": "paper"
+    },
+    {
+      "id": "a4-02-stat",
+      "type": "kinetic-stat",
+      "label": "The Oppenheimer Family Exit",
+      "value": 5.1,
+      "prefix": "$",
+      "suffix": "B",
+      "decimals": 1,
+      "caption": "In 2011, the Oppenheimer family sold its remaining 40% stake in De Beers to mining giant Anglo American.",
+      "comparisonPct": 85,
+      "comparisonLabel": "Anglo American stake after ending an 80-year family dynasty",
+      "narration": "Seven years later, the ultimate signal flashed. In twenty eleven, the Oppenheimers sold their forty-percent stake to Anglo American for five point one billion dollars.",
+      "durationSec": 10.7,
+      "accent": "gold",
+      "source": "Anglo American Acquisition Filing (Nov 2011)",
+      "sfx": "sub-boom"
+    },
+    {
+      "id": "a4-03-split",
+      "type": "split-compare",
+      "title": "Why Pawnshops Pay Pennies on the Dollar",
+      "leftTitle": "Retail Customer",
+      "leftValue": "Full Markup",
+      "leftDetail": "Pays store rent, branding, ads, sales commissions & loan fees",
+      "rightTitle": "Wholesale Buyer",
+      "rightValue": "Replacement",
+      "rightDetail": "Buys only slightly below wholesale rough/cut market price",
+      "narration": "Now return to that brutal pawnshop shock. A jeweler is not cheating you out of spite—they simply refuse to reimburse retail rent, glittering lighting, commissions, and decades of advertising.",
+      "durationSec": 10.6,
+      "accent": "red",
+      "source": "Secondary Diamond Market Economics Analyses",
+      "sfx": "click"
+    },
+    {
+      "id": "a4-04-chart",
+      "type": "animated-chart",
+      "chartType": "bar",
+      "title": "Illustrative Resale Retention vs. Retail Price",
+      "unitPrefix": "",
+      "unitSuffix": "%",
+      "callout": "Instant Haircut",
+      "data": [
+        {
+          "label": "Gold Bullion",
+          "value": 94,
+          "highlight": true
+        },
+        {
+          "label": "Used Car (Yr1)",
+          "value": 78,
+          "highlight": false
+        },
+        {
+          "label": "Natural Ring*",
+          "value": 40,
+          "highlight": false
+        },
+        {
+          "label": "Branded Mall*",
+          "value": 28,
+          "highlight": true
+        }
+      ],
+      "narration": "Compare diamonds with gold bullion. Walk out of a gold shop and dealers pay near spot price. Leave a mall jeweler and half vanishes.",
+      "durationSec": 10.6,
+      "accent": "gold",
+      "source": "Illustrative Asset Liquidity & Resale Spread Comparison",
+      "sfx": "whoosh"
+    },
+    {
+      "id": "a4-05-phone",
+      "type": "phone-mockup",
+      "appName": "JEWELRY STORE FINANCING",
+      "badge": "MARGIN ENGINE",
+      "headline": "0% APR for 24 Months*",
+      "priceTag": "$189/mo",
+      "subline": "Deferred interest promotions turn luxury markups into predictable monthly installments.",
+      "alertText": "Cheap credit kept ticket prices climbing even as wages stagnated.",
+      "narration": "Retailers mastered another trick borrowed from car lots: monthly financing. Splitting a seven-thousand-dollar ring into bite-sized payments hid the sheer markup until shoppers spent double what they planned.",
+      "durationSec": 10.7,
+      "accent": "blue",
+      "sfx": "click"
+    },
+    {
+      "id": "a4-06-quote",
+      "type": "newspaper-quote",
+      "publication": "GEOLOGICAL REALITY CHECK",
+      "dateLabel": "CARBON LATTICE",
+      "headline": "Are Diamonds Actually Rare in Earth?",
+      "quote": "Compared with genuinely scarce gemstones like fine Burmese rubies, vivid emeralds, or rare colored diamonds, standard gem-quality white diamonds are mined by the tens of millions of carats every year.",
+      "highlightText": "tens of millions of carats every year",
+      "narration": "Ask a gemologist off the record. Top rubies and colored diamonds are rare—yet white bridal diamonds emerge by tens of millions of carats yearly.",
+      "durationSec": 10.7,
+      "accent": "green",
+      "source": "Kimberley Process Global Production Statistics & Gemology Texts",
+      "sfx": "paper"
+    },
+    {
+      "id": "a4-07-stat",
+      "type": "kinetic-stat",
+      "label": "Global Annual Rough Diamond Output",
+      "value": 110,
+      "prefix": "~",
+      "suffix": "M ct",
+      "decimals": 0,
+      "caption": "Over one hundred million carats of rough natural diamonds are still extracted globally each year across industrial and gem grades.",
+      "comparisonPct": 30,
+      "comparisonLabel": "De Beers’ shrunken share of modern global production",
+      "narration": "Even today, mines extract roughly one hundred ten million carats yearly. Supply was never zero—it was rationed, sorted, and brilliantly choreographed.",
+      "durationSec": 10.7,
+      "accent": "gold",
+      "source": "Kimberley Process Annual Global Production Summary Reports",
+      "sfx": "whoosh"
+    },
+    {
+      "id": "a4-08-map",
+      "type": "world-map",
+      "title": "Global Production Became Impossible to Hide",
+      "subtitle": "Mines across Russia, Botswana, Canada, Angola, and South Africa compete openly",
+      "highlightCountries": [
+        "643",
+        "072",
+        "124",
+        "024",
+        "710",
+        "516"
+      ],
+      "marker": {
+        "lon": 24.68,
+        "lat": -24.65,
+        "label": "GABORONE, BOTSWANA"
+      },
+      "narration": "Spread across Siberia, Botswana, Angola, Namibia, South Africa, and northern Canada, modern natural supply belongs to rival nations, state partners, and public mining firms facing constant shareholder pressure.",
+      "durationSec": 10.6,
+      "accent": "blue",
+      "source": "Global Natural Diamond Mining Output Reports",
+      "sfx": "whoosh"
+    },
+    {
+      "id": "a4-09-split",
+      "type": "split-compare",
+      "title": "The Internet Pulled Back the Curtain",
+      "leftTitle": "1985 Buyer",
+      "leftValue": "Blind",
+      "leftDetail": "Relied solely on one local jeweler’s velvet lamp",
+      "rightTitle": "2025 Buyer",
+      "rightValue": "Data-Armed",
+      "rightDetail": "Instant global databases comparing certificates & prices",
+      "narration": "Then the internet exposed the price sheet. Online comparison tools let couples type a certificate number, inspect magnified video spinning in 360 degrees, and instantly spot outrageous mall markups.",
+      "durationSec": 10.5,
+      "accent": "green",
+      "source": "Online Diamond Retail Market Evolution",
+      "sfx": "click"
+    },
+    {
+      "id": "a4-10-quote",
+      "type": "newspaper-quote",
+      "publication": "YOUNGER BUYER SURVEYS",
+      "dateLabel": "GENERATIONAL SHIFT",
+      "headline": "Skeptical Generations Question Old Rules",
+      "quote": "Facing soaring housing and student-debt pressures, millennial and Gen Z couples began rejecting rigid salary guidelines in favor of transparency, ethical sourcing, and dramatically larger value per dollar.",
+      "highlightText": "rejecting rigid salary guidelines in favor of transparency",
+      "narration": "Younger buyers arrived with zero nostalgia for eighties ads. Facing soaring rents and student debt, they looked at five-thousand-dollar rocks—and asked why.",
+      "durationSec": 10.6,
+      "accent": "blue",
+      "source": "Industry Bridal Survey Reports (The Knot / Bain & Co.)",
+      "sfx": "paper"
+    },
+    {
+      "id": "a4-11-chart",
+      "type": "animated-chart",
+      "chartType": "bar",
+      "title": "What Actually Drives Modern Diamond Demand (Illustrative)",
+      "unitPrefix": "",
+      "unitSuffix": "%",
+      "callout": "Priority Shift",
+      "data": [
+        {
+          "label": "Salary Rule",
+          "value": 18,
+          "highlight": false
+        },
+        {
+          "label": "Cartel Prestige",
+          "value": 24,
+          "highlight": false
+        },
+        {
+          "label": "Origin/Ethics",
+          "value": 72,
+          "highlight": true
+        },
+        {
+          "label": "Price/Size Value",
+          "value": 86,
+          "highlight": true
+        }
+      ],
+      "narration": "The old guilt engine stalled. Price transparency and ethical origin quietly leaped ahead of tradition—leaving the entire natural diamond business exposed right when physics labs cracked the code.",
+      "durationSec": 10.5,
+      "accent": "green",
+      "source": "Illustrative Synthesis of Bridal Consumer Preference Surveys",
+      "sfx": "whoosh"
+    },
+    {
+      "id": "a4-12-stat",
+      "type": "kinetic-stat",
+      "label": "The Physics Timeline Begins",
+      "value": 1954,
+      "prefix": "",
+      "suffix": "",
+      "decimals": 0,
+      "caption": "General Electric engineers created the first reproducible synthetic diamonds in 1954 using extreme heat and pressure.",
+      "comparisonPct": 65,
+      "comparisonLabel": "Decades of industrial mastery before flawless gem scaling",
+      "narration": "In nineteen fifty-four, General Electric crushed carbon into real synthetic diamonds — quietly forging the laboratory weapon that would eventually break the cartel.",
+      "durationSec": 10.6,
+      "accent": "blue",
+      "source": "General Electric Research Lab History (1954)",
+      "sfx": "whoosh"
+    },
+    {
+      "id": "a4-13-phone",
+      "type": "phone-mockup",
+      "appName": "LAB REACTOR BREAKTHROUGH",
+      "badge": "CVD & HPHT",
+      "headline": "Diamond Grown in 3 Weeks",
+      "priceTag": "Same Atom Grid",
+      "subline": "Methane gas, microwave plasma, and electricity replicate nature’s carbon crystal lattice.",
+      "alertText": "Not cubic zirconia. Not moissanite. Chemically, physically, optically a real diamond.",
+      "narration": "For decades, lab stones came out tiny or yellowish. Then microwave plasma reactors changed everything—stacking real carbon atoms layer by layer into flawless gem crystals in just three weeks.",
+      "durationSec": 10.6,
+      "accent": "green",
+      "sfx": "click"
+    },
+    {
+      "id": "a4-14-split",
+      "type": "split-compare",
+      "title": "Fake Diamond vs. Real Lab-Grown Diamond",
+      "leftTitle": "Simulant (CZ)",
+      "leftValue": "Fake Carbon",
+      "leftDetail": "Different material, softer, duller sparkle over time",
+      "rightTitle": "Lab-Grown",
+      "rightValue": "Real Diamond",
+      "rightDetail": "100% pure crystallized carbon — hardness 10 on Mohs scale",
+      "narration": "Lab-grown stones are not cubic zirconia impostors. They are pure crystallized carbon — so identical even veteran jewelers need laboratory scanners to tell.",
+      "durationSec": 10.7,
+      "accent": "green",
+      "source": "GIA / Federal Trade Commission Gemological Definitions",
+      "sfx": "click"
+    },
+    {
+      "id": "a4-15-quote",
+      "type": "newspaper-quote",
+      "publication": "CARTEL NIGHTMARE",
+      "dateLabel": "UNLIMITED SUPPLY",
+      "headline": "You Cannot Vault Electricity and Gas",
+      "quote": "A cartel can buy up mines and lock away underground pipes, yet it cannot monopolize factory machines capable of growing flawless diamond crystals using methane gas and grid power.",
+      "highlightText": "cannot monopolize factory machines capable of growing flawless diamond crystals",
+      "narration": "De Beers could buy hills and cut deals with Moscow. Nobody on earth can hoard electricity, steel plasma reactors, and methane gas.",
+      "durationSec": 10.6,
+      "accent": "red",
+      "source": "Global Diamond Economics Analyses",
+      "sfx": "sub-boom"
+    },
+    {
+      "id": "a5-00-card",
+      "type": "chapter-card",
+      "chapterNumber": "ACT V",
+      "title": "The Reactor That Broke the Vault",
+      "subtitle": "How the FTC, Lightbox, and Chinese factories ended a hundred-year illusion.",
+      "narration": "Act five: the reactor that broke the vault, and the stunning unraveling of De Beers.",
+      "durationSec": 5,
+      "accent": "green",
+      "sfx": "whoosh"
+    },
+    {
+      "id": "a5-01-quote",
+      "type": "newspaper-quote",
+      "publication": "FEDERAL TRADE COMMISSION · 2018",
+      "dateLabel": "JEWELRY GUIDES",
+      "headline": "Regulators Rule: A Diamond Is a Diamond",
+      "quote": "Removing the word \"natural\" from its baseline definition of a diamond, the FTC confirmed that lab-grown stones possess the exact same chemical, physical, and optical properties as mined gems.",
+      "highlightText": "exact same chemical, physical, and optical properties",
+      "narration": "In twenty eighteen, Washington handed lab-grown producers a massive victory. Updating its Jewelry Guides, the Federal Trade Commission deleted the word natural—declaring officially that a diamond is a diamond.",
+      "durationSec": 10.8,
+      "accent": "green",
+      "source": "FTC Revised Jewelry Guides (July 2018)",
+      "sfx": "paper"
+    },
+    {
+      "id": "a5-02-split",
+      "type": "split-compare",
+      "title": "De Beers’ Shocking 2018 Gambit: Lightbox",
+      "leftTitle": "Natural Line",
+      "leftValue": "$5,000+ / ct",
+      "leftDetail": "Protect mined diamonds as rare heirloom romance",
+      "rightTitle": "Lightbox Trap",
+      "rightValue": "$800 / ct",
+      "rightDetail": "Flood lab-grown stones cheaply to brand them “fashion”",
+      "narration": "De Beers then launched Lightbox — selling lab-grown stones at eight hundred dollars a carat to deliberately trash their prestige as engagement symbols.",
+      "durationSec": 10.9,
+      "accent": "gold",
+      "source": "De Beers Lightbox Launch Pricing (2018)",
+      "sfx": "click"
+    },
+    {
+      "id": "a5-03-map",
+      "type": "world-map",
+      "title": "China and India Flooded the Reactor Market",
+      "subtitle": "Industrial-scale HPHT plants in Henan and CVD hubs in Surat drove prices off a cliff",
+      "highlightCountries": [
+        "156",
+        "356",
+        "840"
+      ],
+      "marker": {
+        "lon": 113.62,
+        "lat": 34.75,
+        "label": "HENAN, CHINA"
+      },
+      "narration": "The gamble backfired brutally. Factories in China’s Henan province and India’s Surat scaled thousands of reactors—producing dazzling stones far cheaper than Western mines.",
+      "durationSec": 10.6,
+      "accent": "red",
+      "source": "Global Lab-Grown Diamond Manufacturing Reports",
+      "sfx": "whoosh"
+    },
+    {
+      "id": "a5-04-chart",
+      "type": "animated-chart",
+      "chartType": "line",
+      "title": "Lab-Grown 1-Carat Retail Price Collapse (Illustrative)",
+      "unitPrefix": "$",
+      "unitSuffix": "",
+      "callout": "Free Market Crash",
+      "data": [
+        {
+          "label": "2018",
+          "value": 3600
+        },
+        {
+          "label": "2020",
+          "value": 2400
+        },
+        {
+          "label": "2022",
+          "value": 1500
+        },
+        {
+          "label": "2024",
+          "value": 900
+        },
+        {
+          "label": "2025",
+          "value": 650,
+          "highlight": true
+        }
+      ],
+      "narration": "Watch textbook free-market gravity take over. Without a single cartel holding reactors back, average one-carat lab-grown prices plunged over eighty percent in seven years—sliding toward just hundreds of dollars.",
+      "durationSec": 10.8,
+      "accent": "red",
+      "source": "Diamond Retail Price Tracking (Illustrative Trend)",
+      "sfx": "sub-boom"
+    },
+    {
+      "id": "a5-05-stat",
+      "type": "kinetic-stat",
+      "label": "US Lab-Grown Center-Stone Share",
+      "value": 50,
+      "prefix": ">",
+      "suffix": "%",
+      "decimals": 0,
+      "caption": "US bridal surveys show lab-grown stones crossing roughly half of all engagement ring center stones.",
+      "comparisonPct": 52,
+      "comparisonLabel": "Couples choosing identical crystal at dramatic savings",
+      "narration": "Consumers voted overwhelmingly with their wallets. By twenty twenty-four and twenty twenty-five, lab-grown diamonds stormed past half of American engagement center stones—rewriting a century of retail habits.",
+      "durationSec": 10.6,
+      "accent": "green",
+      "source": "The Knot / Tenoris / Industry Bridal Surveys (2024–2025)",
+      "sfx": "whoosh"
+    },
+    {
+      "id": "a5-06-phone",
+      "type": "phone-mockup",
+      "appName": "ANGLO AMERICAN FILING · 2024–25",
+      "badge": "FOR SALE",
+      "headline": "De Beers Up for Divestment",
+      "priceTag": "~$2B Inventory",
+      "subline": "Weak natural demand and stockpiled rough gems prompted restructuring and Lightbox closure.",
+      "alertText": "After nearly a century inside one empire, De Beers is being spun off.",
+      "narration": "Unbought stones swelled near two billion dollars in De Beers vaults, Lightbox announced closure, and Anglo American moved to divest De Beers.",
+      "durationSec": 10.6,
+      "accent": "red",
+      "sfx": "click"
+    },
+    {
+      "id": "a5-07-split",
+      "type": "split-compare",
+      "title": "The Honest Truth About Both Options",
+      "leftTitle": "Natural Mined",
+      "leftValue": "High Markup",
+      "leftDetail": "Steep upfront price, geological origin, partial resale",
+      "rightTitle": "Lab-Grown",
+      "rightValue": "Near-Zero Resale",
+      "rightDetail": "Tiny upfront cost, identical look, infinite factory supply",
+      "narration": "Don’t expect resale profits on lab-grown stones either—unlimited factory supply drives secondary offers near zero. Buy them for beauty, never as an investment.",
+      "durationSec": 10.8,
+      "accent": "gold",
+      "source": "Independent Diamond Retail & Resale Market Guidance",
+      "sfx": "click"
+    },
+    {
+      "id": "a5-08-quote",
+      "type": "newspaper-quote",
+      "publication": "LUXURY ECONOMICS REALITY",
+      "dateLabel": "WATCHES VS. STONES",
+      "headline": "Why Quartz Watches Did Not Kill Rolex",
+      "quote": "Defenders of mined diamonds point to Swiss mechanical watches: cheap battery watches told better time, yet collectors still paid fortunes for scarcity, heritage, and storytelling at the very top.",
+      "highlightText": "collectors still paid fortunes for scarcity, heritage, and storytelling",
+      "narration": "Natural diamonds may well survive like Swiss watches at the collector peak. Still, mass-market scarcity for ordinary white stones has cracked permanently.",
+      "durationSec": 10.8,
+      "accent": "blue",
+      "source": "Luxury Goods Historical Comparison (Quartz Crisis Analogy)",
+      "sfx": "paper"
+    },
+    {
+      "id": "a5-09-stat",
+      "type": "kinetic-stat",
+      "label": "Typical Lab-Grown Savings (1–2 ct)",
+      "value": 75,
+      "prefix": "~",
+      "suffix": "%",
+      "decimals": 0,
+      "caption": "Illustrative savings comparing typical lab-grown retail prices against comparable natural mined engagement stones.",
+      "comparisonPct": 75,
+      "comparisonLabel": "Average cash kept inside a couple’s own pocket",
+      "narration": "Spend seventy-five percent less for identical sparkle — keeping thousands of dollars for a home down payment, travel, or an actual retirement fund.",
+      "durationSec": 10.6,
+      "accent": "green",
+      "source": "Illustrative Retail Comparison (CaratX / Industry Midpoints)",
+      "sfx": "whoosh"
+    },
+    {
+      "id": "a5-10-chart",
+      "type": "animated-chart",
+      "chartType": "bar",
+      "title": "Two-Stone Same-Budget Reality (Illustrative $4,500)",
+      "unitPrefix": "",
+      "unitSuffix": " ct",
+      "callout": "Same Money",
+      "data": [
+        {
+          "label": "Natural 1985*",
+          "value": 0.75,
+          "highlight": false
+        },
+        {
+          "label": "Natural Today*",
+          "value": 0.9,
+          "highlight": false
+        },
+        {
+          "label": "Lab-Grown 2019*",
+          "value": 1.4,
+          "highlight": false
+        },
+        {
+          "label": "Lab-Grown Today*",
+          "value": 3.5,
+          "highlight": true
+        }
+      ],
+      "narration": "Picture the same forty-five hundred dollar budget across time. That money barely bought a modest mined stone forty years ago—today, reactors deliver dazzling multi-carat brilliance without cartel markups.",
+      "durationSec": 10.5,
+      "accent": "green",
+      "source": "Illustrative Purchasing Power Comparison (Lab vs. Natural)",
+      "sfx": "whoosh"
+    },
+    {
+      "id": "a5-11-phone",
+      "type": "phone-mockup",
+      "appName": "THE HIDDEN LEDGER RULE",
+      "badge": "BUYER TAKEAWAY",
+      "headline": "Story ≠ Scarcity",
+      "priceTag": "Check Resale",
+      "subline": "Ask one question before paying luxury prices: is it genuinely rare, or tightly marketed?",
+      "alertText": "Emotional value is priceless. Monopoly markup is optional.",
+      "narration": "Nothing takes away the meaning of a ring given out of real love. Just separate genuine affection from artificial pricing—because love never required propping up a mining conglomerate’s vault.",
+      "durationSec": 10.6,
+      "accent": "gold",
+      "sfx": "click"
+    },
+    {
+      "id": "a5-12-map",
+      "type": "world-map",
+      "title": "How One Story Crossed Six Continents",
+      "subtitle": "From Kimberley to London, Manhattan, Tokyo, Surat, and Henan — supply finally outran control",
+      "highlightCountries": [
+        "710",
+        "826",
+        "840",
+        "392",
+        "356",
+        "156"
+      ],
+      "marker": {
+        "lon": 24.76,
+        "lat": -28.73,
+        "label": "FULL CIRCLE"
+      },
+      "narration": "Zoom out across one hundred fifty years—from Kimberley mud, to London vaults, Manhattan copywriters, Tokyo weddings, Surat cutters, and Chinese plasma reactors. Eventually, chemistry always catches up with storytelling.",
+      "durationSec": 10.7,
+      "accent": "blue",
+      "source": "The Hidden Ledger Historical Pipeline Synthesis",
+      "sfx": "whoosh"
+    },
+    {
+      "id": "a5-13-quote",
+      "type": "newspaper-quote",
+      "publication": "ECONOMIC HISTORY VERDICT",
+      "dateLabel": "1888–2025 ARC",
+      "headline": "Scarcity Requires Both Supply and Silence",
+      "quote": "De Beers built a century of extraordinary margins by mastering two forces at once: rationing stones behind closed doors and convincing buyers never to question the price tag or sell them back.",
+      "highlightText": "rationing stones behind closed doors",
+      "narration": "No monopoly lasts forever, yet De Beers lasted longer than almost all of them. Why? Because it conquered mines with capital, and conquered resale markets with poetry.",
+      "durationSec": 10.4,
+      "accent": "gold",
+      "source": "The Hidden Ledger Editorial Synthesis",
+      "sfx": "paper"
+    },
+    {
+      "id": "a5-14-split",
+      "type": "split-compare",
+      "title": "The Hidden Lesson Inside Your Pocket",
+      "leftTitle": "What They Sold",
+      "leftValue": "“Forever”",
+      "leftDetail": "An heirloom myth locking stones away from resale",
+      "rightTitle": "What It Was",
+      "rightValue": "Cartel Pricing",
+      "rightDetail": "Supply discipline plus genius emotional anchoring",
+      "narration": "Every industry claiming something is rare deserves healthy skepticism—check the warehouse, check the factory, and check what buyers pay on resale.",
+      "durationSec": 10.4,
+      "accent": "green",
+      "source": "The Hidden Ledger — Episode 05 Synthesis",
+      "sfx": "click"
+    },
+    {
+      "id": "ep-01-stat",
+      "type": "kinetic-stat",
+      "label": "Years of Manufactured Diamond Myth",
+      "value": 135,
+      "prefix": "~",
+      "suffix": " yrs",
+      "decimals": 0,
+      "caption": "From De Beers’ founding in 1888 to lab-grown stones crossing 50% of US engagement rings in the 2020s.",
+      "comparisonPct": 100,
+      "comparisonLabel": "One of the longest-running pricing illusions in modern history",
+      "narration": "More than a century and a third. From eighteen eighty-eight until microwave reactors finally broke the dam, one cartel taught the entire planet to treasure compressed carbon like magic.",
+      "durationSec": 10.6,
+      "accent": "gold",
+      "source": "Historical Timeline (1888–2025)",
+      "sfx": "whoosh"
+    },
+    {
+      "id": "ep-02-quote",
+      "type": "newspaper-quote",
+      "publication": "NEXT ON THE HIDDEN LEDGER",
+      "dateLabel": "GENEVA · 1924",
+      "headline": "A Secret Pact to Make Products Fail",
+      "quote": "While De Beers locked glittering stones away forever to keep prices soaring, a rival global cartel meeting in Geneva flipped the playbook—secretly engineering everyday products to break right on schedule.",
+      "highlightText": "secretly engineering everyday products to break right on schedule",
+      "narration": "Yet De Beers was not the only cartel rewiring everyday life in the nineteen-twenties. Over in Geneva, another secret club solved oversupply by making products die right on schedule.",
+      "durationSec": 10.6,
+      "accent": "red",
+      "source": "Historical Preview — Phoebus Cartel (1924)",
+      "sfx": "paper"
+    },
+    {
+      "id": "ep-03-split",
+      "type": "split-compare",
+      "title": "Two Opposite Ways to Protect Profit",
+      "leftTitle": "De Beers (1888)",
+      "leftValue": "Hoard Forever",
+      "leftDetail": "Restrict supply & shame buyers out of ever selling",
+      "rightTitle": "Phoebus (1924)",
+      "rightValue": "Break On Time",
+      "rightDetail": "Cap lightbulb life at 1,000 hours to force repeat buys",
+      "narration": "Diamonds lasted forever so nobody flooded resale markets. Lightbulbs were engineered to burn out after one thousand hours—forcing every home on earth back to the checkout counter.",
+      "durationSec": 10.5,
+      "accent": "red",
+      "source": "The Hidden Ledger Episode Bridge",
+      "sfx": "click"
+    },
+    {
+      "id": "ep-04-phone",
+      "type": "phone-mockup",
+      "appName": "THE HIDDEN LEDGER",
+      "badge": "SUBSCRIBE & SHARE",
+      "headline": "Follow the Money Behind Everyday Things",
+      "priceTag": "Ep. 05 Complete",
+      "subline": "Deep-dive documentaries exposing monopolies, cartels, and hidden economic incentives.",
+      "alertText": "Next episode: Planned Obsolescence & the 1924 lightbulb conspiracy.",
+      "narration": "If you love uncovering hidden ledgers behind ordinary prices, follow us—next episode reveals why appliances seem built to fail after warranties expire.",
+      "durationSec": 10.5,
+      "accent": "blue",
+      "sfx": "whoosh"
+    },
+    {
+      "id": "ep-05-outro",
+      "type": "hook-title",
+      "kicker": "NEXT ON THE HIDDEN LEDGER",
+      "headline": "Forever Was Just a Slogan.",
+      "subheadline": "Up next: The secret 1924 pact that engineered modern products to break.",
+      "narration": "Cartels hoarded diamonds to defend prices. Next, meet the nineteen twenty-four lightbulb pact that taught corporations how to profit by making products break.",
+      "durationSec": 10.2,
+      "accent": "gold",
+      "sfx": "sub-boom"
+    }
+  ]
+}

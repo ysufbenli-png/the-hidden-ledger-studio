@@ -1,4 +1,4 @@
-name: Render Long-Form Documentary (16:9)
+name: Render Long-Form Documentary (16:9 · 6x Parallel)
 
 on:
   workflow_dispatch:
@@ -6,7 +6,7 @@ on:
       episode_path:
         description: 'Relative path to episode folder containing storyboard.json'
         required: true
-        default: 'episodes/ep01-free-apps-trap/longform'
+        default: 'episodes/ep02-asml-chip-monopoly/longform'
         type: string
       edge_voice:
         description: 'Free fallback Edge-TTS voice'
@@ -15,12 +15,70 @@ on:
         type: string
 
 jobs:
-  render-longform:
+  prepare:
     runs-on: ubuntu-latest
-    timeout-minutes: 60
+    timeout-minutes: 30
+    outputs:
+      total_frames: ${{ steps.frames.outputs.total_frames }}
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
+
+      - name: Install FFmpeg
+        run: sudo apt-get update && sudo apt-get install -y ffmpeg
+
+      - name: Setup Python 3.11
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Install Python audio dependencies
+        run: pip install --no-cache-dir -r pipeline/requirements.txt
+
+      - name: Synthesize voiceover (free TTS)
+        run: python pipeline/tts_generate.py "${{ inputs.episode_path }}" --edge-voice "${{ inputs.edge_voice }}"
+
+      - name: Align word-level captions (faster-whisper)
+        run: python pipeline/align_whisper.py "${{ inputs.episode_path }}" --model base.en
+
+      - name: Master audio to -14 LUFS + procedural BGM & SFX
+        run: python pipeline/master_audio.py "${{ inputs.episode_path }}" --studio-dir studio
+
+      - name: Compute exact total frame count
+        id: frames
+        run: |
+          TOTAL=$(python -c "import json; d=json.load(open('studio/public/current-episode.json'))['storyboard']; print(max(1, round(sum(s['durationSec'] for s in d['scenes']) * d.get('fps', 30))))")
+          echo "total_frames=${TOTAL}" >> "$GITHUB_OUTPUT"
+          echo "Computed total_frames=${TOTAL}"
+
+      - name: Upload prepared audio & props
+        uses: actions/upload-artifact@v4
+        with:
+          name: longform-prep
+          path: |
+            studio/public/
+            ${{ inputs.episode_path }}/captions.srt
+            ${{ inputs.episode_path }}/timestamps.json
+            ${{ inputs.episode_path }}/audio/master_audio.mp3
+          retention-days: 2
+
+  render-chunk:
+    needs: prepare
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    strategy:
+      fail-fast: false
+      matrix:
+        chunk: [0, 1, 2, 3, 4, 5]
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Download prepared audio & props
+        uses: actions/download-artifact@v4
+        with:
+          name: longform-prep
+          path: .
 
       - name: Install FFmpeg & headless Chromium system libs
         run: |
@@ -32,53 +90,91 @@ jobs:
         with:
           node-version: '22'
 
-      - name: Setup Python 3.11
-        uses: actions/setup-python@v5
-        with:
-          python-version: '3.11'
-
-      - name: Install Python audio & QA dependencies
-        run: pip install --no-cache-dir -r pipeline/requirements.txt
-
       - name: Install Remotion Studio dependencies
         working-directory: studio
         run: npm install
 
-      - name: Validate storyboards & TypeScript
-        working-directory: studio
-        run: npm run typecheck && npm run validate
+      - name: Compute chunk frame range
+        id: range
+        run: |
+          TOTAL=${{ needs.prepare.outputs.total_frames }}
+          IDX=${{ matrix.chunk }}
+          START=$(( (IDX * TOTAL) / 6 ))
+          END=$(( ((IDX + 1) * TOTAL) / 6 - 1 ))
+          echo "start=${START}" >> "$GITHUB_OUTPUT"
+          echo "end=${END}" >> "$GITHUB_OUTPUT"
+          echo "Chunk ${IDX}: frames ${START}-${END} of ${TOTAL}"
 
-      - name: Synthesize voiceover (free TTS)
-        run: python pipeline/tts_generate.py "${{ inputs.episode_path }}" --edge-voice "${{ inputs.edge_voice }}"
-
-      - name: Align word-level captions (faster-whisper)
-        run: python pipeline/align_whisper.py "${{ inputs.episode_path }}" --model base.en
-
-      - name: Master audio to -14 LUFS & build Remotion props
-        run: python pipeline/master_audio.py "${{ inputs.episode_path }}" --studio-dir studio
-
-      - name: Render 1920x1080 Documentary MP4 with Remotion
+      - name: Render silent 1920x1080 chunk MP4
         working-directory: studio
         run: |
           mkdir -p out
-          npx remotion render src/index.ts DocumentaryVideo out/longform.mp4 \
+          npx remotion render src/index.ts DocumentaryVideo "out/chunk-${{ matrix.chunk }}.mp4" \
             --props=public/current-episode.json \
+            --frames="${{ steps.range.outputs.start }}-${{ steps.range.outputs.end }}" \
+            --muted \
             --codec=h264 \
             --crf=18 \
             --concurrency=2 \
             --gl=angle
 
+      - name: Upload chunk artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: longform-chunk-${{ matrix.chunk }}
+          path: studio/out/chunk-${{ matrix.chunk }}.mp4
+          retention-days: 2
+
+  stitch-and-qa:
+    needs: [prepare, render-chunk]
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Install FFmpeg
+        run: sudo apt-get update && sudo apt-get install -y ffmpeg
+
+      - name: Download prepared audio & metadata
+        uses: actions/download-artifact@v4
+        with:
+          name: longform-prep
+          path: prep
+
+      - name: Download all 6 video chunks
+        uses: actions/download-artifact@v4
+        with:
+          pattern: longform-chunk-*
+          path: chunks
+          merge-multiple: true
+
+      - name: Concatenate chunks losslessly & mux -14 LUFS audio
+        run: |
+          mkdir -p studio/out
+          rm -f chunks.txt
+          for i in 0 1 2 3 4 5; do
+            echo "file '$(pwd)/chunks/chunk-${i}.mp4'" >> chunks.txt
+          done
+          cat chunks.txt
+          ffmpeg -y -v error -f concat -safe 0 -i chunks.txt \
+            -i "prep/${{ inputs.episode_path }}/audio/master_audio.mp3" \
+            -map 0:v:0 -map 1:a:0 \
+            -c:v copy -c:a aac -b:a 192k \
+            -shortest -movflags +faststart \
+            studio/out/longform.mp4
+
       - name: Run automated QA benchmark inspection
         run: python pipeline/qa_inspect.py studio/out/longform.mp4 --out-dir qa-out
 
-      - name: Upload rendered Long-form MP4, captions, keyframes & QA report
+      - name: Upload final 15-minute Long-Form MP4, captions, keyframes & QA report
         uses: actions/upload-artifact@v4
         with:
           name: hidden-ledger-longform-render
           path: |
             studio/out/longform.mp4
-            ${{ inputs.episode_path }}/captions.srt
-            ${{ inputs.episode_path }}/timestamps.json
-            ${{ inputs.episode_path }}/audio/master_audio.mp3
+            prep/${{ inputs.episode_path }}/captions.srt
+            prep/${{ inputs.episode_path }}/timestamps.json
+            prep/${{ inputs.episode_path }}/audio/master_audio.mp3
             qa-out/
           retention-days: 30

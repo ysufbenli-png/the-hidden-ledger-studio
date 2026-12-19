@@ -1,0 +1,1652 @@
+{
+  "id": "ep06-longform",
+  "title": "Why Modern Products Break Right After the Warranty Ends",
+  "format": "longform",
+  "fps": 30,
+  "voice": "am_michael",
+  "showCaptions": true,
+  "seriesLabel": "THE HIDDEN LEDGER",
+  "scenes": [
+    {
+      "id": "cold-01-hook",
+      "type": "hook-title",
+      "kicker": "DOCUMENTARY · EPISODE 06",
+      "headline": "Built to Break Right on Schedule",
+      "subheadline": "Inside the century-old business model that turned durable products into recurring sales.",
+      "narration": "Have you ever noticed how a washing machine, printer, or smartphone dies almost immediately after the warranty expires? Sometimes bad luck is actually deliberate financial engineering.",
+      "durationSec": 10.6,
+      "accent": "red",
+      "sfx": "sub-boom"
+    },
+    {
+      "id": "cold-02-ewaste-stat",
+      "type": "kinetic-stat",
+      "label": "Global E-Waste Generated in 2022",
+      "value": 62,
+      "prefix": "",
+      "suffix": "M tons",
+      "decimals": 0,
+      "caption": "Up 82% since 2010 — roughly 1.55 million forty-ton trucks lined bumper to bumper around the equator.",
+      "comparisonPct": 22,
+      "comparisonLabel": "Formally collected and recycled (22.3%)",
+      "narration": "According to the United Nations, humanity generated sixty-two million metric tons of electronic waste in a single year, and less than one quarter was ever formally recycled.",
+      "durationSec": 10.8,
+      "accent": "red",
+      "source": "UN Global E-waste Monitor 2024 (ITU / UNITAR)",
+      "sfx": "whoosh"
+    },
+    {
+      "id": "cold-03-dilemma",
+      "type": "split-compare",
+      "title": "The Core Manufacturing Paradox",
+      "leftTitle": "Built to Last 30 Years",
+      "leftValue": "1 Sale",
+      "leftDetail": "Satisfied customer leaves the market for decades",
+      "rightTitle": "Replaced Every 5 Years",
+      "rightValue": "6 Sales",
+      "rightDetail": "Predictable upgrade cycles feed quarterly earnings",
+      "narration": "If every appliance lasted thirty years, factories would run out of customers and revenues would stall. Repeat replacements quietly reward shorter lifespans over true mechanical permanence.",
+      "durationSec": 10.7,
+      "accent": "gold",
+      "source": "Illustrative revenue-cycle comparison",
+      "sfx": "click"
+    },
+    {
+      "id": "cold-04-centennial-quote",
+      "type": "newspaper-quote",
+      "publication": "LIVERMORE FIRE ARCHIVE",
+      "dateLabel": "INSTALLED 1901",
+      "headline": "A Hand-Blown Bulb That Never Stopped Burning",
+      "quote": "In a California firehouse, the Centennial Light has glowed nearly continuously since nineteen oh one—quiet proof that long-lived incandescent bulbs were technically possible over a century ago.",
+      "highlightText": "glowed nearly continuously since nineteen oh one",
+      "narration": "In a small California firehouse, a hand-blown bulb from nineteen oh one is still glowing today. It proves durable lighting was never blocked by impossible physics alone.",
+      "durationSec": 11.2,
+      "accent": "blue",
+      "source": "Livermore-Pleasanton Fire Department / Centennial Light Committee",
+      "sfx": "paper"
+    },
+    {
+      "id": "cold-05-lifespan-chart",
+      "type": "animated-chart",
+      "chartType": "bar",
+      "title": "Illustrative Decline in Typical Ownership Cycles (Years)",
+      "unitPrefix": "",
+      "unitSuffix": " yrs",
+      "callout": "Shorter cycles stem from cost cutting, electronics complexity, and upgrade economics.",
+      "data": [
+        {
+          "label": "Washer 1980s",
+          "value": 16
+        },
+        {
+          "label": "Washer Today",
+          "value": 8,
+          "highlight": true
+        },
+        {
+          "label": "Fridge 1980s",
+          "value": 17
+        },
+        {
+          "label": "Fridge Today",
+          "value": 10,
+          "highlight": true
+        },
+        {
+          "label": "Phone 2012",
+          "value": 3.5
+        },
+        {
+          "label": "TV Today",
+          "value": 6,
+          "highlight": true
+        }
+      ],
+      "narration": "Across kitchens and pockets, major goods feel noticeably shorter-lived than their heavy predecessors. Engineers face intense pressure to hit lower retail prices while keeping factories running.",
+      "durationSec": 10.8,
+      "accent": "gold",
+      "source": "Illustrative comparison informed by consumer durability surveys",
+      "sfx": "click"
+    },
+    {
+      "id": "cold-06-warranty-phone",
+      "type": "phone-mockup",
+      "appName": "Warranty Care",
+      "badge": "EXPIRED",
+      "headline": "Coverage Ended Yesterday",
+      "priceTag": "$349 Repair",
+      "subline": "Recommended option: trade in for the newest model ($599)",
+      "alertText": "Service estimate exceeds 55% of replacement value",
+      "narration": "And this morning, that entire economic system sits inside a single notification on your screen: repair the old device for half its price, or buy another.",
+      "durationSec": 10.4,
+      "accent": "red",
+      "source": "Illustrative consumer repair quote scenario",
+      "sfx": "click"
+    },
+    {
+      "id": "act1-00-chapter",
+      "type": "chapter-card",
+      "chapterNumber": "ACT I",
+      "title": "The 1924 Lightbulb Conspiracy",
+      "subtitle": "How the world’s largest manufacturers met in Geneva and fined each other for excellence.",
+      "narration": "Act one: the secret nineteen twenty-four cartel that engineered the first timer.",
+      "durationSec": 5,
+      "accent": "gold",
+      "sfx": "whoosh"
+    },
+    {
+      "id": "act1-01-geneva-map",
+      "type": "world-map",
+      "title": "Birth of the Phoebus Cartel — December 1924",
+      "subtitle": "Rivals from Germany, the Netherlands, the United States, France, the UK, and Japan met in Geneva",
+      "highlightCountries": [
+        "756",
+        "276",
+        "528",
+        "840",
+        "250",
+        "826",
+        "392"
+      ],
+      "marker": {
+        "lon": 6.14,
+        "lat": 46.2,
+        "label": "GENEVA, 1924"
+      },
+      "narration": "Two days before Christmas in nineteen twenty-four, executives from Osram, Philips, General Electric, and global rivals gathered quietly in Geneva to stop competing on bulb longevity.",
+      "durationSec": 11.1,
+      "accent": "blue",
+      "source": "Markus Krajewski — IEEE Spectrum / Phoebus Cartel Archive",
+      "sfx": "whoosh"
+    },
+    {
+      "id": "act1-02-name-origin",
+      "type": "split-compare",
+      "title": "Public Mission vs. Private Reality",
+      "leftTitle": "Official Name",
+      "leftValue": "Phoebus S.A.",
+      "leftDetail": "Named after the Greek god of light; pitched as standardization",
+      "rightTitle": "Internal Mandate",
+      "rightValue": "1,000 hrs",
+      "rightDetail": "Hard ceiling replacing earlier 2,500-hour lamps",
+      "narration": "Registered in Switzerland as Phoebus, the cartel promised uniform safety standards. Behind closed doors, its real job was fixing global market share and capping bulb lifespans.",
+      "durationSec": 10.6,
+      "accent": "gold",
+      "source": "Markus Krajewski — The Great Lightbulb Conspiracy (IEEE Spectrum)",
+      "sfx": "click"
+    },
+    {
+      "id": "act1-03-baseline-stat",
+      "type": "kinetic-stat",
+      "label": "Pre-Cartel Bulb Endurance vs. Cap",
+      "value": 2500,
+      "prefix": "",
+      "suffix": " hrs",
+      "decimals": 0,
+      "caption": "Early 1920s tungsten lamps often lasted up to 2,500 hours — more than double the 1,000-hour target.",
+      "comparisonPct": 40,
+      "comparisonLabel": "New Phoebus target lifespan (1,000 hours)",
+      "narration": "By the early nineteen twenties, tungsten bulbs regularly burned twenty-five hundred hours. For manufacturers, that reliability was a disaster, because every long-lived bulb delayed the next purchase.",
+      "durationSec": 10.9,
+      "accent": "red",
+      "source": "IEEE Spectrum / Historical Lamp Industry Records",
+      "sfx": "sub-boom"
+    },
+    {
+      "id": "act1-04-lifespan-drop",
+      "type": "animated-chart",
+      "chartType": "line",
+      "title": "Average Cartel-Member Bulb Lifespan (1924–1934)",
+      "unitPrefix": "",
+      "unitSuffix": " hrs",
+      "callout": "Cartel testing labs drove average lamp life down from ~1,800 to ~1,200 hours within a decade.",
+      "data": [
+        {
+          "label": "1924",
+          "value": 1800
+        },
+        {
+          "label": "1926",
+          "value": 1550
+        },
+        {
+          "label": "1928",
+          "value": 1380
+        },
+        {
+          "label": "1930",
+          "value": 1290
+        },
+        {
+          "label": "1932",
+          "value": 1240
+        },
+        {
+          "label": "1934",
+          "value": 1200,
+          "highlight": true
+        }
+      ],
+      "narration": "Cartel records show a steady downward march. Within ten years, average lifespans fell from roughly eighteen hundred hours toward twelve hundred, forcing households to replace bulbs faster.",
+      "durationSec": 11,
+      "accent": "red",
+      "source": "Historical Phoebus testing data cited in IEEE Spectrum / Krajewski",
+      "sfx": "click"
+    },
+    {
+      "id": "act1-05-swiss-fines",
+      "type": "newspaper-quote",
+      "publication": "PHOEBUS CARTEL RECORD",
+      "dateLabel": "GENEVA, 1929",
+      "headline": "Swiss Laboratory Audits Member Bulbs for Excess Life",
+      "quote": "Member factories shipped sample lamps to Switzerland; any bulb lasting noticeably beyond the one thousand hour benchmark triggered stiff monetary fines payable directly to the cartel.",
+      "highlightText": "triggered stiff monetary fines payable directly to the cartel",
+      "narration": "Enforcement was chillingly bureaucratic. Factories shipped samples to a central Swiss lab, and companies whose bulbs burned too long were literally fined for making superior engineering.",
+      "durationSec": 11.1,
+      "accent": "red",
+      "source": "Phoebus cartel compliance rules summarized by Markus Krajewski",
+      "sfx": "paper"
+    },
+    {
+      "id": "act1-06-engineering-degrade",
+      "type": "split-compare",
+      "title": "How Engineers Shortened Tungsten Life",
+      "leftTitle": "Durable Filament",
+      "leftValue": "Cooler Burn",
+      "leftDetail": "Thicker wire, lower heat stress, warmer dimmer light",
+      "rightTitle": "Shorter Filament",
+      "rightValue": "Hotter Burn",
+      "rightDetail": "Higher voltage stress, brighter output, faster burnout",
+      "narration": "Engineers were actually ordered to run filaments hotter and thinner. That did not require sabotage inside the factory—just tuning material thickness and voltage tolerances downward.",
+      "durationSec": 10.6,
+      "accent": "blue",
+      "source": "IEEE Spectrum — Tungsten Filament Physics & Cartel History",
+      "sfx": "whoosh"
+    },
+    {
+      "id": "act1-07-honest-physics",
+      "type": "kinetic-stat",
+      "label": "Energy Lost as Heat in Incandescent Bulbs",
+      "value": 90,
+      "prefix": "~",
+      "suffix": "%",
+      "decimals": 0,
+      "caption": "To be fair to physics: incandescent bulbs trade lifespan directly against brightness and electricity cost.",
+      "comparisonPct": 10,
+      "comparisonLabel": "Share converted into visible light (~10%)",
+      "narration": "In fairness, incandescent physics involves a real tradeoff. Cooler filaments last longer but burn dimmer and waste extra electricity, giving cartel executives a polished efficiency excuse.",
+      "durationSec": 10.8,
+      "accent": "blue",
+      "source": "U.S. Department of Energy — Incandescent Efficiency Overview",
+      "sfx": "click"
+    },
+    {
+      "id": "act1-08-efficiency-quote",
+      "type": "newspaper-quote",
+      "publication": "HISTORY OF ECONOMICS REVIEW",
+      "dateLabel": "RETROSPECTIVE ANALYSIS",
+      "headline": "Did Cartel Limits Serve Consumers or Profit Margins?",
+      "quote": "Standardizing near one thousand hours lowered electricity consumed per lumen, yet consumers never voted on that tradeoff because cartel price fixing blocked longer-life alternatives.",
+      "highlightText": "cartel price fixing blocked longer-life alternatives",
+      "narration": "That nuance matters. Standardizing at one thousand hours had technical merit, yet customers never got to choose, because the cartel suppressed competition and kept prices elevated.",
+      "durationSec": 10.7,
+      "accent": "gold",
+      "source": "Historical synthesis of Krajewski & U.S. Antitrust findings",
+      "sfx": "paper"
+    },
+    {
+      "id": "act1-08b-depression-stat",
+      "type": "kinetic-stat",
+      "label": "U.S. Manufacturing Output Drop (1929–1932)",
+      "value": 46,
+      "prefix": "-",
+      "suffix": "%",
+      "decimals": 0,
+      "caption": "Severe Great Depression factory collapses pushed economists to obsess over restarting consumer demand.",
+      "comparisonPct": 46,
+      "comparisonLabel": "Approximate contraction in industrial production by 1932",
+      "narration": "Then the Great Depression shattered consumer demand. With American manufacturing output plunging roughly forty-six percent, panicked executives began viewing lasting products as an economic threat.",
+      "durationSec": 10,
+      "accent": "red",
+      "source": "Federal Reserve / Great Depression Industrial Production Index",
+      "sfx": "sub-boom"
+    },
+    {
+      "id": "act1-09-london-1932",
+      "type": "newspaper-quote",
+      "publication": "BERNARD LONDON PAMPHLET",
+      "dateLabel": "NEW YORK, 1932",
+      "headline": "Ending the Depression Through Planned Obsolescence",
+      "quote": "Real estate broker Bernard London proposed giving every manufactured good a legally stamped expiration date so citizens would return worn items and keep depression-era factories running.",
+      "highlightText": "legally stamped expiration date",
+      "narration": "In nineteen thirty-two, during the Great Depression, New York broker Bernard London coined the phrase planned obsolescence, proposing government-stamped expiration dates on every car, shoe, and home.",
+      "durationSec": 11.2,
+      "accent": "gold",
+      "source": "Bernard London (1932) — Ending the Depression Through Planned Obsolescence",
+      "sfx": "paper"
+    },
+    {
+      "id": "act1-10-cartel-fall",
+      "type": "kinetic-stat",
+      "label": "Year U.S. Filed Antitrust Suit vs. GE",
+      "value": 1942,
+      "prefix": "",
+      "suffix": "",
+      "decimals": 0,
+      "caption": "World War II disrupted Phoebus operations; a federal court later ruled GE had built an unlawful lamp monopoly.",
+      "narration": "World War Two fractured the cartel, and in nineteen forty-two Washington sued General Electric for antitrust violations. Phoebus officially dissolved, yet its economic template quietly survived.",
+      "durationSec": 10.9,
+      "accent": "blue",
+      "source": "United States v. General Electric Co. (1942 / 1949 ruling)",
+      "sfx": "whoosh"
+    },
+    {
+      "id": "act1-11-gm-styling",
+      "type": "split-compare",
+      "title": "Two Flavors of Planned Obsolescence",
+      "leftTitle": "Physical Obsolescence",
+      "leftValue": "Breaks",
+      "leftDetail": "Short-lived components engineered to wear out early",
+      "rightTitle": "Perceived Obsolescence",
+      "rightValue": "Looks Old",
+      "rightDetail": "GM annual model years & Harley Earl tailfins",
+      "narration": "Meanwhile, General Motors perfected a gentler twin: perceived obsolescence. Under Alfred Sloan and designer Harley Earl, annual styling changes made perfectly functioning cars suddenly look dated.",
+      "durationSec": 10.8,
+      "accent": "gold",
+      "source": "Alfred P. Sloan — My Years with General Motors (1963)",
+      "sfx": "click"
+    },
+    {
+      "id": "act1-12-brooks-stevens",
+      "type": "newspaper-quote",
+      "publication": "MINNEAPOLIS ADVERTISING CLUB",
+      "dateLabel": "1954 SPEECH",
+      "headline": "Industrial Designer Redefines Obsolescence as Desire",
+      "quote": "Brooks Stevens defined planned obsolescence as instilling in the buyer the desire to own something a little newer, a little better, a little sooner than is necessary.",
+      "highlightText": "a little newer, a little better, a little sooner",
+      "narration": "In nineteen fifty-four, industrial designer Brooks Stevens stripped away the stigma completely, celebrating obsolescence as convincing buyers to want something newer sooner than they actually needed.",
+      "durationSec": 11,
+      "accent": "gold",
+      "source": "Brooks Stevens Archive / 1954 Minneapolis Speech",
+      "sfx": "paper"
+    },
+    {
+      "id": "act1-13-nylon-lesson",
+      "type": "animated-chart",
+      "chartType": "bar",
+      "title": "Illustrative Shift in Postwar Consumption Drivers",
+      "unitPrefix": "",
+      "unitSuffix": "%",
+      "callout": "Replacement purchases shift revenue from rare capital buys to habitual repeat cycles.",
+      "data": [
+        {
+          "label": "1920s Need",
+          "value": 78
+        },
+        {
+          "label": "1950s Style",
+          "value": 52
+        },
+        {
+          "label": "1980s Cheap",
+          "value": 64
+        },
+        {
+          "label": "2010s Tech",
+          "value": 71,
+          "highlight": true
+        },
+        {
+          "label": "Today Mix",
+          "value": 84,
+          "highlight": true
+        }
+      ],
+      "narration": "Postwar abundance blurred the line between necessity and churn. From sheer nylon stockings to annual car fins, executives realized consumers rarely needed broken products to buy again.",
+      "durationSec": 10.7,
+      "accent": "blue",
+      "source": "Illustrative cultural shift summary — postwar manufacturing history",
+      "sfx": "click"
+    },
+    {
+      "id": "act1-14-transition-map",
+      "type": "world-map",
+      "title": "From Cartels to Global Supply Chains",
+      "subtitle": "After 1950, formal cartels faded — but hyper-competitive global cost cutting produced similar results",
+      "highlightCountries": [
+        "840",
+        "276",
+        "392",
+        "156",
+        "410"
+      ],
+      "marker": {
+        "lon": 121.47,
+        "lat": 31.23,
+        "label": "GLOBAL MANUFACTURING"
+      },
+      "narration": "Today companies rarely sign secret Geneva pacts to shorten lifespans. They do not have to, because global price competition and quarterly earnings create identical engineering pressure.",
+      "durationSec": 10.8,
+      "accent": "gold",
+      "source": "Global consumer electronics manufacturing overview",
+      "sfx": "whoosh"
+    },
+    {
+      "id": "act2-00-chapter",
+      "type": "chapter-card",
+      "chapterNumber": "ACT II",
+      "title": "Engineered Fragility in Everyday Hardware",
+      "subtitle": "How pennies saved inside appliances turn into hundreds of dollars at checkout.",
+      "narration": "Act two: how tiny hardware shortcuts quietly shorten modern everyday appliances.",
+      "durationSec": 4.9,
+      "accent": "red",
+      "sfx": "whoosh"
+    },
+    {
+      "id": "act2-01-bathtub-chart",
+      "type": "animated-chart",
+      "chartType": "line",
+      "title": "Illustrative Reliability \"Bathtub Curve\" & Warranty Window",
+      "unitPrefix": "",
+      "unitSuffix": "%",
+      "callout": "Warranties typically expire before the steep wear-out phase begins.",
+      "data": [
+        {
+          "label": "Mo 1",
+          "value": 18
+        },
+        {
+          "label": "Mo 6",
+          "value": 4
+        },
+        {
+          "label": "Yr 1",
+          "value": 3
+        },
+        {
+          "label": "Yr 2",
+          "value": 4
+        },
+        {
+          "label": "Yr 4",
+          "value": 12
+        },
+        {
+          "label": "Yr 6",
+          "value": 31,
+          "highlight": true
+        },
+        {
+          "label": "Yr 8",
+          "value": 58,
+          "highlight": true
+        }
+      ],
+      "narration": "Reliability engineers model failure rates using a bathtub curve: early factory defects drop quickly, stay flat during warranty years, and spike sharply once wear-out parts fatigue.",
+      "durationSec": 11.1,
+      "accent": "blue",
+      "source": "Illustrative reliability engineering bathtub-curve model",
+      "sfx": "click"
+    },
+    {
+      "id": "act2-02-warranty-gap",
+      "type": "split-compare",
+      "title": "Standard Warranty vs. Typical Component Wear",
+      "leftTitle": "Limited Warranty",
+      "leftValue": "1 Year",
+      "leftDetail": "Covers rare infant-mortality manufacturing flaws",
+      "rightTitle": "Thermal / Flex Fatigue",
+      "rightValue": "3–5 Years",
+      "rightDetail": "Capacitors, bearings, gaskets & batteries degrade here",
+      "narration": "A one-year warranty is rarely a promise of durability. It is calculated to shield the company through early defects while expiring well before chronic heat stress peaks.",
+      "durationSec": 10.6,
+      "accent": "gold",
+      "source": "Illustrative appliance warranty benchmark",
+      "sfx": "click"
+    },
+    {
+      "id": "act2-03-capacitor-tv",
+      "type": "newspaper-quote",
+      "publication": "FEDERAL CLASS-ACTION FILING",
+      "dateLabel": "2010–2012",
+      "headline": "Cheap Capacitors Placed Beside Hot Power Supplies",
+      "quote": "Consumers alleged that certain flat-screen televisions used undersized electrolytic capacitors positioned directly near heat-generating power boards, causing televisions to click and fail after warranty expiration.",
+      "highlightText": "undersized electrolytic capacitors positioned directly near heat-generating power boards",
+      "narration": "Take flat-screen televisions during the late two thousands. Lawsuits revealed manufacturers used cheaper capacitors rated for lower heat, then mounted them millimeters from scorching power boards.",
+      "durationSec": 11.2,
+      "accent": "red",
+      "source": "Samsung Television Capacitor Class-Action Settlement (U.S., 2012)",
+      "sfx": "paper"
+    },
+    {
+      "id": "act2-04-capacitor-cost",
+      "type": "kinetic-stat",
+      "label": "Typical Savings Per Undersized Component",
+      "value": 0.45,
+      "prefix": "$",
+      "suffix": "",
+      "decimals": 2,
+      "caption": "Illustrative unit delta: saving under fifty cents per TV multiplied across millions of units creates instant margin.",
+      "comparisonPct": 12,
+      "comparisonLabel": "Fraction of a full $300+ board replacement cost",
+      "narration": "Upgrading one component to survive extreme heat might cost less than fifty cents on the assembly line. Multiplied across millions of televisions, accountants defend every penny saved.",
+      "durationSec": 10.8,
+      "accent": "gold",
+      "source": "Illustrative bill-of-materials cost comparison",
+      "sfx": "whoosh"
+    },
+    {
+      "id": "act2-05-printer-split",
+      "type": "split-compare",
+      "title": "The Razor-and-Blade Inkjet Model",
+      "leftTitle": "Color Inkjet Printer",
+      "leftValue": "$79",
+      "leftDetail": "Often sold near or below true manufacturing cost",
+      "rightTitle": "Replacement Ink Per Gallon",
+      "rightValue": "$2,500+",
+      "rightDetail": "Microchip-locked cartridges enforce proprietary refills",
+      "narration": "Home printers take the model further. Companies sell hardware almost at cost, then recoup billions through tiny proprietary cartridges that often cost thousands of dollars per gallon.",
+      "durationSec": 10.9,
+      "accent": "red",
+      "source": "Consumer Reports / Printer Ink Cost Comparisons",
+      "sfx": "sub-boom"
+    },
+    {
+      "id": "act2-06-printer-phone",
+      "type": "phone-mockup",
+      "appName": "SmartPrint Monitor",
+      "badge": "LOCKED",
+      "headline": "Cyan Ink Low — Print Blocked",
+      "priceTag": "$38.99",
+      "subline": "Black-and-white document printing paused until all cartridges are replaced",
+      "alertText": "Third-party cartridge chip rejected by latest firmware",
+      "narration": "Embedded microchips police every drop. Some printers halt black-and-white text documents entirely when yellow runs low, or reject cheaper third-party cartridges after a quiet firmware update.",
+      "durationSec": 11,
+      "accent": "red",
+      "source": "EFF & Consumer Reports inkjet DRM documentation",
+      "sfx": "click"
+    },
+    {
+      "id": "act2-07-washer-tub",
+      "type": "kinetic-stat",
+      "label": "Cost of a Sealed Drum vs. Bearing",
+      "value": 450,
+      "prefix": "$",
+      "suffix": "",
+      "decimals": 0,
+      "caption": "Illustrative repair gap: welding plastic tubs shut converts a $15 bearing swap into a whole-assembly replacement.",
+      "comparisonPct": 4,
+      "comparisonLabel": "Cost of the failed bearing itself (~$15–$20)",
+      "narration": "Washing machines show the same structural trap. When factories weld plastic tubs shut instead of bolting them together, one twenty-dollar bearing forces a four-hundred-fifty-dollar drum replacement.",
+      "durationSec": 10.9,
+      "accent": "gold",
+      "source": "Illustrative appliance repair-parts comparison / iFixit & repair guilds",
+      "sfx": "whoosh"
+    },
+    {
+      "id": "act2-08-repair-tipping",
+      "type": "animated-chart",
+      "chartType": "bar",
+      "title": "The \"50% Repair Rule\" Killing Fix-It Culture",
+      "unitPrefix": "$",
+      "unitSuffix": "",
+      "callout": "Once repair labor and proprietary parts approach half the new price, most buyers surrender.",
+      "data": [
+        {
+          "label": "New Unit",
+          "value": 650
+        },
+        {
+          "label": "Part Cost",
+          "value": 195
+        },
+        {
+          "label": "Labor Fee",
+          "value": 150
+        },
+        {
+          "label": "Total Fix",
+          "value": 345,
+          "highlight": true
+        }
+      ],
+      "narration": "Here is the tipping point that empties wallets. Add proprietary parts to a technician visit, and the quote surges past half the sticker price of a brand-new machine.",
+      "durationSec": 10.7,
+      "accent": "red",
+      "source": "Illustrative appliance repair vs. replacement breakdown",
+      "sfx": "click"
+    },
+    {
+      "id": "act2-09-adhesive-shift",
+      "type": "split-compare",
+      "title": "Fasteners vs. Industrial Glue",
+      "leftTitle": "2007 Era Handhelds",
+      "leftValue": "Snap-Off",
+      "leftDetail": "User-removable battery swapped in under 30 seconds",
+      "rightTitle": "Modern Flagships",
+      "rightValue": "Adhesive",
+      "rightDetail": "Heat gun, suction jigs & brittle glass back required",
+      "narration": "Inside smartphones and laptops, screws steadily vanished beneath strong industrial adhesives. Sleek glass sandwiches boosted aesthetics and water ratings while making simple battery swaps perilous for amateurs.",
+      "durationSec": 10.8,
+      "accent": "blue",
+      "source": "iFixit Repairability Scorecards (2010–2024)",
+      "sfx": "whoosh"
+    },
+    {
+      "id": "act2-10-ifixit-quote",
+      "type": "newspaper-quote",
+      "publication": "IFIXIT TEARDOWN ARCHIVE",
+      "dateLabel": "TECHNICAL REVIEW",
+      "headline": "Glued Batteries Turn Consumables Into E-Waste",
+      "quote": "Lithium-ion batteries are guaranteed to chemically degrade within a few hundred charge cycles, yet sealing them behind permanent glue binds the entire device to its weakest component.",
+      "highlightText": "binds the entire device to its weakest component",
+      "narration": "Every lithium-ion battery wears out chemically within a few years. When manufacturers solder or glue that consumable tightly inside a frame, they tie everything else to its death.",
+      "durationSec": 11.1,
+      "accent": "gold",
+      "source": "iFixit Repairability Engineering Essays",
+      "sfx": "paper"
+    },
+    {
+      "id": "act2-11-furniture-fast",
+      "type": "kinetic-stat",
+      "label": "Annual Clothing Units Produced Worldwide",
+      "value": 100,
+      "prefix": "",
+      "suffix": "B+",
+      "decimals": 0,
+      "caption": "Global apparel output roughly doubled between 2000 and 2015 while average garment wear counts plunged.",
+      "comparisonPct": 36,
+      "comparisonLabel": "Drop in average times a garment is worn (Ellen MacArthur Foundation)",
+      "narration": "The same shortcut hit homes and closets. Particleboard replaced solid oak, and global clothing production surged past one hundred billion garments yearly while average wears plunged sharply.",
+      "durationSec": 11,
+      "accent": "red",
+      "source": "Ellen MacArthur Foundation — A New Textiles Economy",
+      "sfx": "whoosh"
+    },
+    {
+      "id": "act2-12-price-illusion",
+      "type": "split-compare",
+      "title": "Sticky Upfront Price vs. Hidden Ownership Cost",
+      "leftTitle": "Cheap Particleboard Desk",
+      "leftValue": "$120 / 3 yrs",
+      "leftDetail": "Costs $40 per year; fails on first apartment move",
+      "rightTitle": "Solid Wood Desk",
+      "rightValue": "$480 / 24 yrs",
+      "rightDetail": "Costs $20 per year; refinishes and resells cleanly",
+      "narration": "Shoppers rationally chase low sticker prices, creating a painful boots-theory trap. Buying the cheaper product repeatedly often costs twice as much per year as paying once for quality.",
+      "durationSec": 10.9,
+      "accent": "green",
+      "source": "Illustrative cost-per-year ownership model",
+      "sfx": "click"
+    },
+    {
+      "id": "act2-13-extended-warranty",
+      "type": "phone-mockup",
+      "appName": "Checkout Upsell",
+      "badge": "RECOMMENDED",
+      "headline": "Add 3-Year Protection Plan",
+      "priceTag": "+$89.99",
+      "subline": "Peace of mind for spills, surges, and unexpected early breakdowns",
+      "alertText": "Retailer margin on extended warranties often exceeds 50%",
+      "narration": "Ironically, weak reliability birthed another profit center: extended warranties. Retailers love selling protection plans precisely because most claims sit safely between low payouts and confusing fine print.",
+      "durationSec": 10.7,
+      "accent": "gold",
+      "source": "Consumer Reports / Retail Warranty Margin Analyses",
+      "sfx": "click"
+    },
+    {
+      "id": "act2-14-corporate-defense",
+      "type": "newspaper-quote",
+      "publication": "MANUFACTURING TRADE DEFENSE",
+      "dateLabel": "INDUSTRY PERSPECTIVE",
+      "headline": "Integration Lowers Retail Prices for Billions",
+      "quote": "Manufacturers argue that automated plastic welding, miniaturized boards, and glued enclosures dramatically cut assembly labor—bringing once-luxury laptops, TVs, and washers within middle-class budgets.",
+      "highlightText": "dramatically cut assembly labor",
+      "narration": "To be accurate, automation genuinely dropped retail prices for billions of families. Modular screws cost more to assemble, so society traded long-term repairability for affordable upfront gadgets.",
+      "durationSec": 10.6,
+      "accent": "blue",
+      "source": "Consumer Technology Association / Manufacturing trade statements",
+      "sfx": "paper"
+    },
+    {
+      "id": "act2-15-repair-guild",
+      "type": "split-compare",
+      "title": "Neighborhood Repair Ecosystem: 1975 vs. Today",
+      "leftTitle": "Local Repair Shop (1975)",
+      "leftValue": "Schematics",
+      "leftDetail": "Printed service manuals, standard screws & stocked tubes",
+      "rightTitle": "Sealed Era (Today)",
+      "rightValue": "Mail-In Swap",
+      "rightDetail": "Proprietary adhesives, scarce parts & depot-only service",
+      "narration": "Along the way, entire neighborhood economies disappeared. Towns once filled with radio, shoe, and appliance repair counters slowly gave way to sealed boxes shipped back to depots.",
+      "durationSec": 9.8,
+      "accent": "gold",
+      "source": "Illustrative historical comparison of local repair infrastructure",
+      "sfx": "click"
+    },
+    {
+      "id": "act3-00-chapter",
+      "type": "chapter-card",
+      "chapterNumber": "ACT III",
+      "title": "Obsolescence Goes Digital",
+      "subtitle": "Why modern companies no longer need parts to break—just code to say no.",
+      "narration": "Act three: how software updates and encryption turned obsolescence digital.",
+      "durationSec": 4.8,
+      "accent": "blue",
+      "sfx": "whoosh"
+    },
+    {
+      "id": "act3-01-batterygate-quote",
+      "type": "newspaper-quote",
+      "publication": "APPLE SUPPORT DISCLOSURE",
+      "dateLabel": "DECEMBER 2017",
+      "headline": "iOS Update Quietly Throttled Older iPhone Processors",
+      "quote": "Apple confirmed that software updates slowed peak performance on older iPhones with chemically aged batteries to prevent unexpected shutdowns—after users noticed steep slowdowns without clear warning.",
+      "highlightText": "slowed peak performance on older iPhones",
+      "narration": "In late twenty seventeen, the debate exploded globally. Apple admitted an iOS update slowed older iPhones with aging batteries—without telling users a cheap battery swap fixed it.",
+      "durationSec": 11.1,
+      "accent": "red",
+      "source": "Apple Statement (Dec 2017) & TechCrunch / The Verge reporting",
+      "sfx": "paper"
+    },
+    {
+      "id": "act3-02-batterygate-stat",
+      "type": "kinetic-stat",
+      "label": "U.S. Batterygate Settlement Ceiling",
+      "value": 500,
+      "prefix": "$",
+      "suffix": "M",
+      "decimals": 0,
+      "caption": "Apple agreed to pay between $310M and $500M to settle U.S. class-action claims while denying intentional wrongdoing.",
+      "comparisonPct": 62,
+      "comparisonLabel": "Minimum guaranteed payout floor ($310M)",
+      "narration": "The fallout cost real money. In twenty twenty, Apple agreed to pay up to five hundred million dollars to settle American claims, though the company denied intentionally forcing upgrades.",
+      "durationSec": 11,
+      "accent": "red",
+      "source": "U.S. District Court N.D. California — Batterygate Settlement (2020)",
+      "sfx": "sub-boom"
+    },
+    {
+      "id": "act3-03-europe-fines-map",
+      "type": "world-map",
+      "title": "Global Regulators Strike Back Over Throttling",
+      "subtitle": "France fined Apple €25M and Italy levied €10M over undisclosed software slowdowns",
+      "highlightCountries": [
+        "840",
+        "250",
+        "380"
+      ],
+      "marker": {
+        "lon": 2.35,
+        "lat": 48.85,
+        "label": "PARIS · €25M FINE"
+      },
+      "narration": "Europe went even harder. France imposed a twenty-five million euro fine for failing to warn consumers, while Italian regulators levied another ten million over undisclosed firmware changes.",
+      "durationSec": 10.6,
+      "accent": "blue",
+      "source": "French DGCCRF (Feb 2020) & Italian AGCM (Oct 2018)",
+      "sfx": "whoosh"
+    },
+    {
+      "id": "act3-04-software-cliff",
+      "type": "animated-chart",
+      "chartType": "bar",
+      "title": "Hardware Capability vs. Official OS Security Support (Years)",
+      "unitPrefix": "",
+      "unitSuffix": " yrs",
+      "callout": "Many devices remain physically healthy years after security patches end.",
+      "data": [
+        {
+          "label": "Budget Phone",
+          "value": 2.5,
+          "highlight": true
+        },
+        {
+          "label": "Typical Laptop",
+          "value": 5
+        },
+        {
+          "label": "2024 Flagship",
+          "value": 7
+        },
+        {
+          "label": "Hardware Life",
+          "value": 10,
+          "highlight": true
+        }
+      ],
+      "narration": "Even without throttling, software creates an artificial expiration cliff. When security patches stop arriving, banking apps refuse to launch on hardware that still works perfectly.",
+      "durationSec": 10.8,
+      "accent": "gold",
+      "source": "Illustrative comparison informed by OEM OS support policies (2024)",
+      "sfx": "click"
+    },
+    {
+      "id": "act3-05-parts-pairing",
+      "type": "phone-mockup",
+      "appName": "Device Settings",
+      "badge": "IMPORTANT MESSAGE",
+      "headline": "Unknown Display Part Detected",
+      "priceTag": "True Tone Off",
+      "subline": "Unable to verify this display is a genuine serialized module paired to this logic board",
+      "alertText": "Swapped using an authentic donor screen from an identical phone",
+      "narration": "Next came parts pairing. Modern devices cryptographically marry screens, cameras, and batteries to one motherboard—triggering scary warning banners even when technicians install identical genuine donor parts.",
+      "durationSec": 11.1,
+      "accent": "red",
+      "source": "iFixit / FTC Nixing the Fix Report (2021)",
+      "sfx": "click"
+    },
+    {
+      "id": "act3-06-pairing-defense",
+      "type": "split-compare",
+      "title": "Parts Pairing: Security Pitch vs. Market Effect",
+      "leftTitle": "Manufacturer Defense",
+      "leftValue": "Anti-Theft",
+      "leftDetail": "Discourages stolen phone chop-shops & protects biometrics",
+      "rightTitle": "Independent Repair Impact",
+      "rightValue": "Lock-In",
+      "rightDetail": "Blocks salvaged parts & forces OEM calibration tools",
+      "narration": "Companies argue serialization deters phone theft and protects biometric calibration. Critics counter that anti-theft locks should stop stolen serial numbers—not honest repairs using clean salvaged hardware.",
+      "durationSec": 10.8,
+      "accent": "blue",
+      "source": "FTC Nixing the Fix Report & OEM Congressional Testimony",
+      "sfx": "click"
+    },
+    {
+      "id": "act3-07-cloud-brick",
+      "type": "newspaper-quote",
+      "publication": "TECH HARDWARE ARCHIVE",
+      "dateLabel": "2016–2024",
+      "headline": "When Cloud Servers Shut Down, Working Hardware Dies",
+      "quote": "From Revolv smart hubs discontinued in twenty sixteen to Spotify retiring its Car Thing dashboard player in twenty twenty-four, cloud-dependent gadgets can lose core function overnight.",
+      "highlightText": "cloud-dependent gadgets can lose core function overnight",
+      "narration": "Connect an appliance to the internet, and a distant server holds its pulse. From smart home hubs to dashboard media players, companies have repeatedly switched working hardware off overnight.",
+      "durationSec": 11.2,
+      "accent": "red",
+      "source": "Revolv / Nest (2016) & Spotify Car Thing sunset notices (2024)",
+      "sfx": "paper"
+    },
+    {
+      "id": "act3-08-subscription-car",
+      "type": "phone-mockup",
+      "appName": "Connected Drive",
+      "badge": "MONTHLY PLAN",
+      "headline": "Activate Heated Front Seats",
+      "priceTag": "$18 / mo",
+      "subline": "Heating hardware is already installed in your vehicle — tap to unlock digitally",
+      "alertText": "Public backlash led BMW to drop this heated-seat subscription test in 2023",
+      "narration": "Cars tried selling permanent hardware back as rentals. When BMW tested eighteen-dollar monthly fees to unlock already-installed heated seats, driver backlash forced a swift retreat.",
+      "durationSec": 10.7,
+      "accent": "gold",
+      "source": "BMW ConnectedDrive heated-seat rollout & reversal (2022–2023)",
+      "sfx": "click"
+    },
+    {
+      "id": "act3-09-john-deere-stat",
+      "type": "kinetic-stat",
+      "label": "Est. Annual U.S. Farm Repair Savings Potential",
+      "value": 3,
+      "prefix": "$",
+      "suffix": "B+",
+      "decimals": 0,
+      "caption": "U.S. PIRG estimates farmers could save over $3 billion yearly in repair bills and downtime with full repair access.",
+      "comparisonPct": 68,
+      "comparisonLabel": "Time-critical planting and harvest breakdown stakes",
+      "narration": "Nowhere are digital locks sharper than on farms. When modern tractors throw sensor codes during narrow harvest windows, software locks can stall independent mechanics and threaten entire crops.",
+      "durationSec": 10.9,
+      "accent": "green",
+      "source": "U.S. PIRG — Right to Repair Farm Equipment Report (2022–2023)",
+      "sfx": "whoosh"
+    },
+    {
+      "id": "act3-10-tractor-quote",
+      "type": "newspaper-quote",
+      "publication": "COPYRIGHT & FARM POLICY",
+      "dateLabel": "U.S. DMCA DEBATE",
+      "headline": "Farmers Own the Steel, Not the Diagnostic Code",
+      "quote": "Modern equipment makers license embedded software rather than selling it outright, arguing diagnostic lockdowns prevent unauthorized emissions tampering and preserve machine safety across fleets.",
+      "highlightText": "license embedded software rather than selling it outright",
+      "narration": "Under modern license agreements, farmers buy millions of dollars of steel yet barely lease the software running it. Manufacturers defend restrictions as emissions and safety safeguards.",
+      "durationSec": 10.6,
+      "accent": "blue",
+      "source": "U.S. Copyright Office DMCA Section 1201 Exemption Proceedings",
+      "sfx": "paper"
+    },
+    {
+      "id": "act3-11-medical-devices",
+      "type": "split-compare",
+      "title": "Hospital Equipment During Peak Demand",
+      "leftTitle": "In-House Biomed Engineer",
+      "leftValue": "Blocked",
+      "leftDetail": "Lacks manufacturer password for routine calibration",
+      "rightTitle": "Factory Service Contract",
+      "rightValue": "Wait Days",
+      "rightDetail": "Higher cost and delayed turnaround on critical gear",
+      "narration": "Hospitals hit the same wall. During shortages, qualified biomedical engineers testified they lacked diagnostic passcodes to calibrate ventilators sitting idle inside their own wards.",
+      "durationSec": 10.4,
+      "accent": "red",
+      "source": "U.S. PIRG / Hospital Biomedical Technician Survey (2020)",
+      "sfx": "click"
+    },
+    {
+      "id": "act3-12-chrome-shift",
+      "type": "animated-chart",
+      "chartType": "line",
+      "title": "Share of Household Devices Requiring Software Updates (Illustrative)",
+      "unitPrefix": "",
+      "unitSuffix": "%",
+      "callout": "Software turns physical ownership into an ongoing relationship with the manufacturer.",
+      "data": [
+        {
+          "label": "1995",
+          "value": 6
+        },
+        {
+          "label": "2005",
+          "value": 22
+        },
+        {
+          "label": "2012",
+          "value": 45
+        },
+        {
+          "label": "2018",
+          "value": 68
+        },
+        {
+          "label": "2024",
+          "value": 86,
+          "highlight": true
+        }
+      ],
+      "narration": "In nineteen ninety-five, almost nothing in your living room downloaded firmware. Today, thermostats, toothbrushes, ovens, and cars all rely on distant code you cannot inspect.",
+      "durationSec": 10.6,
+      "accent": "blue",
+      "source": "Illustrative connected-home penetration trend",
+      "sfx": "click"
+    },
+    {
+      "id": "act3-13-ownership-test",
+      "type": "kinetic-stat",
+      "label": "Year Digital Lock Law Passed (DMCA)",
+      "value": 1998,
+      "prefix": "",
+      "suffix": "",
+      "decimals": 0,
+      "caption": "The Digital Millennium Copyright Act (DMCA) made bypassing digital locks illegal—even to repair things you bought.",
+      "narration": "Back in nineteen ninety-eight, the Digital Millennium Copyright Act forbade circumventing digital locks. Written to stop movie piracy, it quietly turned tinkering with your own possessions legally risky.",
+      "durationSec": 11,
+      "accent": "gold",
+      "source": "Digital Millennium Copyright Act (1998), Section 1201",
+      "sfx": "sub-boom"
+    },
+    {
+      "id": "act3-14-court-gap",
+      "type": "split-compare",
+      "title": "Why Digital Obsolescence Is Harder to Prove",
+      "leftTitle": "Physical Cartel (1924)",
+      "leftValue": "Paper Trail",
+      "leftDetail": "Signed Geneva agreements & explicit lab fines",
+      "rightTitle": "Software Lock (Today)",
+      "rightValue": "Trade Secret",
+      "rightDetail": "Opaque code framed as security or battery protection",
+      "narration": "That makes modern cases far harder to prosecute than Phoebus. Nobody signs a cartoon pact to kill phones—just layered trade secrets framed around security and optimization.",
+      "durationSec": 10.7,
+      "accent": "red",
+      "source": "Legal analysis of planned obsolescence enforcement",
+      "sfx": "whoosh"
+    },
+    {
+      "id": "act4-00-chapter",
+      "type": "chapter-card",
+      "chapterNumber": "ACT IV",
+      "title": "The Global Shadow Ledger",
+      "subtitle": "Where sixty-two million tons of shortened lifespans actually end up.",
+      "narration": "Act four: the massive environmental bill hidden outside the checkout receipt.",
+      "durationSec": 4.8,
+      "accent": "red",
+      "sfx": "whoosh"
+    },
+    {
+      "id": "act4-01-ewaste-curve",
+      "type": "animated-chart",
+      "chartType": "line",
+      "title": "Global E-Waste Generation (Million Metric Tons)",
+      "unitPrefix": "",
+      "unitSuffix": "M t",
+      "callout": "E-waste is rising nearly five times faster than documented recycling capacity.",
+      "data": [
+        {
+          "label": "2010",
+          "value": 34
+        },
+        {
+          "label": "2014",
+          "value": 44
+        },
+        {
+          "label": "2019",
+          "value": 53.6
+        },
+        {
+          "label": "2022",
+          "value": 62,
+          "highlight": true
+        },
+        {
+          "label": "2030 proj",
+          "value": 82,
+          "highlight": true
+        }
+      ],
+      "narration": "The United Nations tracks the aftermath relentlessly. Global e-waste leaped from thirty-four million tons in twenty ten to sixty-two million in twenty twenty-two, heading toward eighty-two million.",
+      "durationSec": 11.2,
+      "accent": "red",
+      "source": "UN Global E-waste Monitor 2024 (ITU / UNITAR)",
+      "sfx": "click"
+    },
+    {
+      "id": "act4-02-metals-value",
+      "type": "kinetic-stat",
+      "label": "Embedded Metals Value in 2022 E-Waste",
+      "value": 91,
+      "prefix": "$",
+      "suffix": "B",
+      "decimals": 0,
+      "caption": "Gold, copper, iron, and rare earths dumped annually — only ~$28B was formally recovered.",
+      "comparisonPct": 31,
+      "comparisonLabel": "Share recovered by documented recycling ($28B of $91B)",
+      "narration": "Inside those discarded piles sits ninety-one billion dollars worth of gold, copper, and critical metals. Yet societies recover less than one-third, digging fresh mines to replace them.",
+      "durationSec": 11,
+      "accent": "gold",
+      "source": "UN Global E-waste Monitor 2024 (ITU / UNITAR)",
+      "sfx": "sub-boom"
+    },
+    {
+      "id": "act4-03-waste-map",
+      "type": "world-map",
+      "title": "Cross-Border Flows of Discarded Electronics",
+      "subtitle": "High-income export hubs and informal processing sites across Africa and Asia",
+      "highlightCountries": [
+        "840",
+        "276",
+        "826",
+        "288",
+        "566",
+        "356",
+        "156"
+      ],
+      "marker": {
+        "lon": -0.22,
+        "lat": 5.55,
+        "label": "ACCRA, GHANA"
+      },
+      "narration": "Unrecycled gadgets rarely stay home. Containers labeled as second-hand donations routinely flow from wealthy nations into informal dismantling hubs across Ghana, Nigeria, India, and parts of Asia.",
+      "durationSec": 10.9,
+      "accent": "red",
+      "source": "Basel Action Network / UN E-waste Transboundary Data",
+      "sfx": "whoosh"
+    },
+    {
+      "id": "act4-04-agbogbloshie-quote",
+      "type": "newspaper-quote",
+      "publication": "ENVIRONMENTAL HEALTH ARCHIVE",
+      "dateLabel": "ACCRA, GHANA",
+      "headline": "Open-Air Burning Recovers Pennies of Copper at Toxic Cost",
+      "quote": "Informal recyclers burn plastic insulation from dumped cables over open fires to reach copper cores, releasing heavy metals and dioxins directly into surrounding air, soil, and waterways.",
+      "highlightText": "burn plastic insulation from dumped cables over open fires",
+      "narration": "Outside Accra, workers strip plastic insulation from cables over open fires to salvage pennies of copper. The smoke blankets nearby neighborhoods in lead, mercury, and toxic dioxins.",
+      "durationSec": 11,
+      "accent": "red",
+      "source": "UNEP / WHO Children and Digital Dumpsites Report (2021)",
+      "sfx": "paper"
+    },
+    {
+      "id": "act4-05-carbon-split",
+      "type": "split-compare",
+      "title": "Where a Smartphone’s Carbon Footprint Lives",
+      "leftTitle": "Manufacturing & Mining",
+      "leftValue": "75–85%",
+      "leftDetail": "Mining lithium, silicon fab energy, global shipping",
+      "rightTitle": "Years of Charging",
+      "rightValue": "15–25%",
+      "rightDetail": "Actual electricity used over the phone’s entire life",
+      "narration": "Most people assume charging electronics causes their climate impact. In reality, mining minerals and fabricating microchips generate roughly eighty percent of a smartphone’s lifetime carbon footprint.",
+      "durationSec": 10.9,
+      "accent": "green",
+      "source": "Apple Environmental Progress Reports / Lifecycle Assessment Averages",
+      "sfx": "click"
+    },
+    {
+      "id": "act4-06-upgrade-carbon",
+      "type": "kinetic-stat",
+      "label": "Extra Year of Use Cuts Annual Emissions By",
+      "value": 25,
+      "prefix": "~",
+      "suffix": "%",
+      "decimals": 0,
+      "caption": "Extending a smartphone from 2–3 years toward 4 years dramatically amortizes its factory emissions.",
+      "comparisonPct": 25,
+      "comparisonLabel": "Annualized manufacturing footprint reduction per extra year",
+      "narration": "That math makes longevity powerful. Simply keeping an existing phone or laptop one extra year slashes its annualized emissions far more than chasing tiny charging-efficiency upgrades.",
+      "durationSec": 10.5,
+      "accent": "green",
+      "source": "European Environmental Bureau — Coolproducts Study",
+      "sfx": "whoosh"
+    },
+    {
+      "id": "act4-07-basel-rule",
+      "type": "newspaper-quote",
+      "publication": "BASEL CONVENTION SECRETARIAT",
+      "dateLabel": "AMENDED 2022–2025",
+      "headline": "Global Treaty Tightens Rules on E-Waste Exports",
+      "quote": "Amendments adopted under the Basel Convention expand prior informed consent controls to non-hazardous electrical waste, aiming to curb disguised dumping in developing countries lacking recycling infrastructure.",
+      "highlightText": "prior informed consent controls to non-hazardous electrical waste",
+      "narration": "Global treaties are trying to close the loophole. Updated Basel Convention rules taking effect require formal consent before shipping mixed electronic waste across borders as reuse.",
+      "durationSec": 10.9,
+      "accent": "blue",
+      "source": "Basel Convention E-waste Amendments (effective Jan 2025)",
+      "sfx": "paper"
+    },
+    {
+      "id": "act4-08-wallet-chart",
+      "type": "animated-chart",
+      "chartType": "bar",
+      "title": "Illustrative 10-Year Household Spend: 2-Year vs. 5-Year Phone Cycle",
+      "unitPrefix": "$",
+      "unitSuffix": "",
+      "callout": "Doubling device lifespan frees thousands of dollars per household across a decade.",
+      "data": [
+        {
+          "label": "2-Yr Flagship",
+          "value": 5000,
+          "highlight": true
+        },
+        {
+          "label": "3-Yr Cycle",
+          "value": 3330
+        },
+        {
+          "label": "5-Yr + Battery",
+          "value": 2180,
+          "highlight": true
+        }
+      ],
+      "narration": "Now look at your own ledger. Replacing a thousand-dollar flagship every two years burns five thousand dollars in a decade—more than double keeping it five years with one battery swap.",
+      "durationSec": 11.1,
+      "accent": "gold",
+      "source": "Illustrative 10-year household spending calculation",
+      "sfx": "click"
+    },
+    {
+      "id": "act4-09-externalized-ledger",
+      "type": "split-compare",
+      "title": "Who Books the Profit vs. Who Pays the Bill",
+      "leftTitle": "Corporate Ledger",
+      "leftValue": "Revenue",
+      "leftDetail": "Records every replacement sale as quarterly growth",
+      "rightTitle": "Public Ledger",
+      "rightValue": "Waste",
+      "rightDetail": "Municipal landfills, mine tailings & lost repair jobs",
+      "narration": "This is the hidden accounting trick powering planned obsolescence. Corporations book every replacement as pure GDP growth, while taxpayers, miners, and landfills absorb the disposal invoice.",
+      "durationSec": 10.8,
+      "accent": "red",
+      "source": "Economic externality framework summary",
+      "sfx": "sub-boom"
+    },
+    {
+      "id": "act4-10-jobs-stat",
+      "type": "kinetic-stat",
+      "label": "Jobs Created Per 10,000 Tons Repaired vs. Landfilled",
+      "value": 200,
+      "prefix": "~",
+      "suffix": "+",
+      "decimals": 0,
+      "caption": "Illustrative EU/ILSR comparison: repair and refurbishment generate vastly more local jobs than incineration or landfilling.",
+      "comparisonPct": 10,
+      "comparisonLabel": "Approximate ratio vs. landfill disposal employment",
+      "narration": "Local economies lose out too. Studies consistently show refurbishing and repairing discarded electronics creates many times more skilled hometown jobs than hauling those same tons to landfill.",
+      "durationSec": 10.7,
+      "accent": "green",
+      "source": "Institute for Local Self-Reliance (ILSR) / European Circular Economy Studies",
+      "sfx": "whoosh"
+    },
+    {
+      "id": "act4-11-small-ewaste",
+      "type": "animated-chart",
+      "chartType": "bar",
+      "title": "Fastest-Growing E-Waste Categories (2022 Volume Share)",
+      "unitPrefix": "",
+      "unitSuffix": "M t",
+      "callout": "Small appliances and gadgets account for the largest chunk of global discards.",
+      "data": [
+        {
+          "label": "Small Equip.",
+          "value": 20.4,
+          "highlight": true
+        },
+        {
+          "label": "Large Equip.",
+          "value": 15.1
+        },
+        {
+          "label": "Temp. Exchange",
+          "value": 13.3
+        },
+        {
+          "label": "Screens",
+          "value": 5.9
+        },
+        {
+          "label": "Small IT",
+          "value": 4.6
+        }
+      ],
+      "narration": "And it is not just massive refrigerators. Small household gadgets—toasters, earbuds, power banks, and cables—account for over twenty million tons of global electronic waste alone.",
+      "durationSec": 10.6,
+      "accent": "blue",
+      "source": "UN Global E-waste Monitor 2024 category breakdown",
+      "sfx": "click"
+    },
+    {
+      "id": "act4-12-earbuds-mockup",
+      "type": "phone-mockup",
+      "appName": "Bluetooth Audio",
+      "badge": "NON-REPAIRABLE",
+      "headline": "Left Earbud Battery Depleted",
+      "priceTag": "$249 New",
+      "subline": "Epoxy-sealed case contains 3 tiny lithium cells with no replaceable path",
+      "alertText": "Recyclers flag sealed earbuds as fire hazards inside shredders",
+      "narration": "Wireless earbuds illustrate the peak absurdity: tiny lithium cells drowned in epoxy, sold for hundreds, nearly impossible to open, and dangerous inside municipal recycling shredders.",
+      "durationSec": 10.6,
+      "accent": "red",
+      "source": "iFixit AirPods & wireless earbud teardowns",
+      "sfx": "click"
+    },
+    {
+      "id": "act4-13-china-ban",
+      "type": "newspaper-quote",
+      "publication": "GLOBAL TRADE SHIFT",
+      "dateLabel": "2018–2024",
+      "headline": "Import Bans Expose Fragile Western Recycling Myths",
+      "quote": "When China stopped accepting most foreign scrap imports under its National Sword policy, wealthy nations were forced to confront how little of their promised recycling actually happened domestically.",
+      "highlightText": "how little of their promised recycling actually happened domestically",
+      "narration": "When China closed its doors to foreign scrap imports, the illusion cracked overnight. Shipping containers piled up at ports, forcing rich nations to confront weak local recycling.",
+      "durationSec": 10.9,
+      "accent": "gold",
+      "source": "China National Sword Policy (2018) / Trade Reporting",
+      "sfx": "paper"
+    },
+    {
+      "id": "act4-14-urban-mining",
+      "type": "split-compare",
+      "title": "Gold Ore vs. Urban Mining Inside E-Waste",
+      "leftTitle": "Typical Gold Mine Ore",
+      "leftValue": "1–5 g / t",
+      "leftDetail": "Massive rock excavation, water demand & chemical runoff",
+      "rightTitle": "Discarded Circuit Boards",
+      "rightValue": "100+ g / t",
+      "rightDetail": "Far richer concentration of recoverable precious metals",
+      "narration": "That waste stream also ignores an extraordinary opportunity. One ton of discarded circuit boards routinely holds dozens of times more gold than a ton of mined ore.",
+      "durationSec": 9.9,
+      "accent": "green",
+      "source": "UN University / UNEP Urban Mining Gold Concentration Benchmarks",
+      "sfx": "click"
+    },
+    {
+      "id": "act5-00-chapter",
+      "type": "chapter-card",
+      "chapterNumber": "ACT V",
+      "title": "The Right to Repair Fights Back",
+      "subtitle": "Laws, scorecards, and modular challengers redrawing the balance of ownership.",
+      "narration": "Act five: the global legal rebellion trying to give back real ownership.",
+      "durationSec": 4.9,
+      "accent": "green",
+      "sfx": "whoosh"
+    },
+    {
+      "id": "act5-01-france-law",
+      "type": "newspaper-quote",
+      "publication": "FRENCH CONSUMER CODE",
+      "dateLabel": "ENACTED 2015",
+      "headline": "Deliberately Shortening Product Life Becomes a Crime",
+      "quote": "France became the first major country to criminalize planned obsolescence, authorizing fines up to five percent of annual turnover alongside potential prison terms for intentional lifespan reduction.",
+      "highlightText": "criminalize planned obsolescence",
+      "narration": "In twenty fifteen, France became the first major economy to outlaw deliberate planned obsolescence outright, threatening violators with fines reaching five percent of annual revenue.",
+      "durationSec": 10.8,
+      "accent": "green",
+      "source": "French Energy Transition Law (2015) / Consumer Code L441-2",
+      "sfx": "paper"
+    },
+    {
+      "id": "act5-02-france-index",
+      "type": "kinetic-stat",
+      "label": "France Mandatory Repairability Score Scale",
+      "value": 10,
+      "prefix": "",
+      "suffix": " pts",
+      "decimals": 0,
+      "caption": "Launched in 2021 for smartphones, laptops, washers, and TVs — forcing transparency right beside the price tag.",
+      "comparisonPct": 80,
+      "comparisonLabel": "Green-tier benchmark requiring strong parts & manual access (8+/10)",
+      "narration": "Then France added sunlight. Starting in twenty twenty-one, retailers had to display a bright score out of ten showing how easily phones, laptops, and washers come apart.",
+      "durationSec": 10.8,
+      "accent": "green",
+      "source": "French Ministry for the Ecological Transition — Repairability Index",
+      "sfx": "whoosh"
+    },
+    {
+      "id": "act5-03-global-laws-map",
+      "type": "world-map",
+      "title": "The Global Right-to-Repair Wave (2022–2025)",
+      "subtitle": "EU Directive, France’s Index, U.S. state statutes, Canada, Australia, and India’s framework",
+      "highlightCountries": [
+        "250",
+        "276",
+        "752",
+        "840",
+        "124",
+        "036",
+        "356"
+      ],
+      "marker": {
+        "lon": 4.35,
+        "lat": 50.85,
+        "label": "BRUSSELS · EU DIRECTIVE"
+      },
+      "narration": "Between twenty twenty-two and twenty twenty-five, Right to Repair went global—from Brussels and Paris to California, New York, Colorado, Canada, Australia, and India.",
+      "durationSec": 10.4,
+      "accent": "green",
+      "source": "EU Directive 2024/1799 & National Right-to-Repair Trackers",
+      "sfx": "whoosh"
+    },
+    {
+      "id": "act5-04-eu-directive",
+      "type": "split-compare",
+      "title": "EU Right to Repair Directive (Adopted 2024)",
+      "leftTitle": "Repair Over Replace",
+      "leftValue": "+12 Mo",
+      "leftDetail": "Extra year added to legal guarantee if buyer chooses repair",
+      "rightTitle": "Spare Parts Rule",
+      "rightValue": "5–10 Yrs",
+      "rightDetail": "Ecodesign rules mandate parts & reasonable pricing",
+      "narration": "Europe’s twenty twenty-four directive directly rewires incentives. Choosing repair over replacement adds a bonus year of warranty coverage, while ecodesign mandates spare parts for up to ten years.",
+      "durationSec": 11.1,
+      "accent": "blue",
+      "source": "European Parliament / EU Right to Repair Directive (2024)",
+      "sfx": "click"
+    },
+    {
+      "id": "act5-05-us-states",
+      "type": "animated-chart",
+      "chartType": "bar",
+      "title": "Major U.S. Right-to-Repair Milestones (Year Enacted)",
+      "unitPrefix": "",
+      "unitSuffix": "",
+      "callout": "State-level wins overcame years of intensive federal lobbying.",
+      "data": [
+        {
+          "label": "MA Auto Law",
+          "value": 2012
+        },
+        {
+          "label": "NY Digital",
+          "value": 2022
+        },
+        {
+          "label": "CO Ag Law",
+          "value": 2023
+        },
+        {
+          "label": "CA SB 244",
+          "value": 2023,
+          "highlight": true
+        },
+        {
+          "label": "OR Pairing",
+          "value": 2024,
+          "highlight": true
+        }
+      ],
+      "narration": "In America, progress happened state by state. Massachusetts unlocked car data first, followed by New York, Colorado’s tractor bill, California’s broad electronics law, and Oregon curbing parts pairing.",
+      "durationSec": 11,
+      "accent": "green",
+      "source": "State Statutes: MA (2012), NY (2022), CO (2023), CA SB 244 (2023), OR SB 1596 (2024)",
+      "sfx": "click"
+    },
+    {
+      "id": "act5-06-sticker-illegal",
+      "type": "newspaper-quote",
+      "publication": "FEDERAL TRADE COMMISSION",
+      "dateLabel": "MAGNUSON-MOSS ACT (1975)",
+      "headline": "‘Warranty Void If Removed’ Stickers Are Often Illegal",
+      "quote": "Under federal law, manufacturers generally cannot condition warranty coverage solely on using branded parts or authorized repair shops unless those parts or services are provided free of charge.",
+      "highlightText": "cannot condition warranty coverage solely on using branded parts",
+      "narration": "Even existing American law was sharper than consumers realized. The FTC repeatedly warned companies that those intimidating warranty-void-if-removed stickers generally violate the nineteen seventy-five Magnuson-Moss Act.",
+      "durationSec": 11.1,
+      "accent": "gold",
+      "source": "FTC Enforcement Warnings & Magnuson-Moss Warranty Act",
+      "sfx": "paper"
+    },
+    {
+      "id": "act5-07-self-repair",
+      "type": "phone-mockup",
+      "appName": "OEM Self-Service Store",
+      "badge": "TOOL RENTAL",
+      "headline": "Screen Repair Kit + Calibration",
+      "priceTag": "$49 Rental",
+      "subline": "79-pound heated press shipped for 7 days — plus parts priced near whole-device service",
+      "alertText": "Critics note high deposit holds & tool shipping discourage casual fixes",
+      "narration": "Faced with legislation, major brands unveiled self-service repair portals. Yet mailing seventy-nine-pound presses with massive deposits led advocates to accuse some firms of strategic friction.",
+      "durationSec": 10.7,
+      "accent": "gold",
+      "source": "Apple Self Service Repair program reviews / iFixit",
+      "sfx": "click"
+    },
+    {
+      "id": "act5-08-modular-split",
+      "type": "split-compare",
+      "title": "Sealed Flagship vs. Modular Challenger",
+      "leftTitle": "Typical Ultrabook",
+      "leftValue": "Soldered",
+      "leftDetail": "Dead RAM or port often means replacing the entire board",
+      "rightTitle": "Framework / Fairphone",
+      "rightValue": "QR-Labeled",
+      "rightDetail": "Standard screwdriver, swappable ports, RAM & battery",
+      "narration": "Meanwhile, startups proved modularity works. Framework laptops label every component with QR guides and standard screws, while Fairphone ships phones built to endure up to eight years.",
+      "durationSec": 10.8,
+      "accent": "green",
+      "source": "Framework Computer & Fairphone Product Specifications (2024)",
+      "sfx": "click"
+    },
+    {
+      "id": "act5-09-eu-battery",
+      "type": "kinetic-stat",
+      "label": "EU User-Replaceable Battery Rule Target",
+      "value": 2027,
+      "prefix": "",
+      "suffix": "",
+      "decimals": 0,
+      "caption": "Under the EU Batteries Regulation, portable device batteries must become replaceable with basic tools by 2027.",
+      "narration": "One landmark rule takes effect soon. By twenty twenty-seven, European regulations require portable electronics sold across the bloc to feature batteries users can replace with ordinary tools.",
+      "durationSec": 10.7,
+      "accent": "green",
+      "source": "EU Batteries Regulation (EU) 2023/1542",
+      "sfx": "whoosh"
+    },
+    {
+      "id": "act5-10-sweden-tax",
+      "type": "world-map",
+      "title": "Sweden Cuts Tax on Repair Services",
+      "subtitle": "Lowering VAT on bicycle, shoe, and appliance repairs makes fixing cheaper relative to buying new",
+      "highlightCountries": [
+        "752",
+        "040",
+        "250"
+      ],
+      "marker": {
+        "lon": 18.06,
+        "lat": 59.33,
+        "label": "STOCKHOLM · TAX INCENTIVE"
+      },
+      "narration": "Other nations used tax carrots instead of fines. Sweden slashed value-added taxes on repairs, and Austria rolled out generous repair vouchers directly reimbursing half of citizens’ bills.",
+      "durationSec": 10.5,
+      "accent": "blue",
+      "source": "Swedish Repair VAT Policy & Austrian Reparaturbonus Program",
+      "sfx": "whoosh"
+    },
+    {
+      "id": "act5-11-innovation-nuance",
+      "type": "split-compare",
+      "title": "Where Genuine Progress Ends & Churn Begins",
+      "leftTitle": "Healthy Replacement",
+      "leftValue": "Big Leap",
+      "leftDetail": "LEDs using 85% less power than incandescent bulbs",
+      "rightTitle": "Wasteful Churn",
+      "rightValue": "Tiny Tweak",
+      "rightDetail": "Same core device locked out over one glue tab or chip",
+      "narration": "Still, not every replacement is sinister. Swapping an old refrigerator or incandescent bulb for a dramatically more efficient modern unit genuinely saves both energy and money.",
+      "durationSec": 10.5,
+      "accent": "blue",
+      "source": "U.S. Department of Energy appliance efficiency gains overview",
+      "sfx": "click"
+    },
+    {
+      "id": "act5-12-led-chart",
+      "type": "animated-chart",
+      "chartType": "bar",
+      "title": "Lighting Comeback: LED vs. Incandescent Lifespan (Hours)",
+      "unitPrefix": "",
+      "unitSuffix": " hrs",
+      "callout": "True technological leaps eventually shattered the century-old 1,000-hour incandescent norm.",
+      "data": [
+        {
+          "label": "Phoebus Cap",
+          "value": 1000,
+          "highlight": true
+        },
+        {
+          "label": "Halogen",
+          "value": 2500
+        },
+        {
+          "label": "CFL",
+          "value": 10000
+        },
+        {
+          "label": "Modern LED",
+          "value": 25000,
+          "highlight": true
+        }
+      ],
+      "narration": "Ironically, the bulb story came full circle. Modern LEDs shatter the old one-thousand-hour cap, burning twenty-five thousand hours while sipping a tiny fraction of the electricity.",
+      "durationSec": 10.6,
+      "accent": "green",
+      "source": "U.S. Department of Energy — LED Lighting Lifecycle Benchmarks",
+      "sfx": "click"
+    },
+    {
+      "id": "act5-13-led-irony",
+      "type": "newspaper-quote",
+      "publication": "CONSUMER LIGHTING REALITY",
+      "dateLabel": "MODERN UPDATE",
+      "headline": "Even 25,000-Hour LEDs Still Die Early From Cheap Drivers",
+      "quote": "While light-emitting diodes themselves can shine for decades, inexpensive power-driver capacitors trapped inside sealed plastic bases often overheat and fail years before the diode ever dims.",
+      "highlightText": "inexpensive power-driver capacitors trapped inside sealed plastic bases",
+      "narration": "Yet even LEDs reveal the enduring habit. Their diodes can glow for decades, yet cheap power drivers trapped inside plastic bases still fail early when pennies get shaved.",
+      "durationSec": 10.7,
+      "accent": "red",
+      "source": "Lighting engineering reliability studies (IEEE / DOE)",
+      "sfx": "paper"
+    },
+    {
+      "id": "act5-14-policy-split",
+      "type": "split-compare",
+      "title": "Two Paths to Longer-Lasting Products",
+      "leftTitle": "Voluntary Pledges",
+      "leftValue": "Weak Pull",
+      "leftDetail": "Companies preach sustainability while sealing batteries shut",
+      "rightTitle": "Binding Rules",
+      "rightValue": "Real Shift",
+      "rightDetail": "Repair scores, spare-part mandates & warranty extensions",
+      "narration": "That proves good intentions rarely outlast quarterly margins. Lasting change arrives only when transparent repair scores and binding laws reward engineers for building things tough.",
+      "durationSec": 9.8,
+      "accent": "green",
+      "source": "Policy synthesis — EU Ecodesign & Right-to-Repair frameworks",
+      "sfx": "click"
+    },
+    {
+      "id": "epi-01-savings-stat",
+      "type": "kinetic-stat",
+      "label": "Illustrative Annual Household Savings From Longer Use",
+      "value": 950,
+      "prefix": "$",
+      "suffix": "/yr",
+      "decimals": 0,
+      "caption": "Illustrative estimate: stretching phones, laptops, appliances, and apparel lifespans reduces recurring replacement drag.",
+      "comparisonPct": 45,
+      "comparisonLabel": "Potential drop in yearly replacement expenditure",
+      "narration": "Keeping major purchases just thirty to fifty percent longer can quietly save an average household nearly one thousand dollars annually—without sacrificing comfort or real capability.",
+      "durationSec": 10.6,
+      "accent": "green",
+      "source": "Illustrative household replacement-cycle calculation",
+      "sfx": "whoosh"
+    },
+    {
+      "id": "epi-02-checklist-phone",
+      "type": "phone-mockup",
+      "appName": "Buyer’s Ledger",
+      "badge": "3 CHECKS",
+      "headline": "Before You Click Buy",
+      "priceTag": "Cost / Year",
+      "subline": "1. Check parts & repair score  2. Verify OS update years  3. Divide price by realistic life",
+      "alertText": "Cheap upfront rarely wins on a 10-year ledger",
+      "narration": "Next time you shop, run three quick checks: look up repairability scores, confirm software support length, and divide sticker price by realistic years of solid use.",
+      "durationSec": 10.8,
+      "accent": "gold",
+      "source": "The Hidden Ledger consumer checklist",
+      "sfx": "click"
+    },
+    {
+      "id": "epi-03-thesis-quote",
+      "type": "newspaper-quote",
+      "publication": "THE HIDDEN LEDGER",
+      "dateLabel": "EPISODE 06 THESIS",
+      "headline": "Ownership Means Having the Key to What You Bought",
+      "quote": "If a single manufacturer controls the parts, the code, and the clock deciding when your device stops working, you never truly owned it—you only financed a rental.",
+      "highlightText": "you never truly owned it—you only financed a rental",
+      "narration": "In the end, planned obsolescence is about power. When one company controls the parts, the software, and the expiration clock, buying something really starts feeling like renting.",
+      "durationSec": 10.9,
+      "accent": "gold",
+      "source": "Original thesis statement — The Hidden Ledger",
+      "sfx": "paper"
+    },
+    {
+      "id": "epi-04-final-compare",
+      "type": "split-compare",
+      "title": "Two Ways to Read Every Price Tag",
+      "leftTitle": "Sticker Price",
+      "leftValue": "Today",
+      "leftDetail": "Hides early replacement, proprietary ink & disposal costs",
+      "rightTitle": "Hidden Ledger",
+      "rightValue": "10 Years",
+      "rightDetail": "Reveals true cost per year of honest ownership",
+      "narration": "Every price tag shows the cost today. The hidden ledger shows what that design quietly charges over ten years—in your wallet, your workshop, and the landfill.",
+      "durationSec": 10.6,
+      "accent": "blue",
+      "source": "Illustrative total-cost-of-ownership framework",
+      "sfx": "click"
+    },
+    {
+      "id": "epi-05-outro-bridge",
+      "type": "hook-title",
+      "kicker": "NEXT ON THE HIDDEN LEDGER · EPISODE 07",
+      "headline": "Who Decided You Would Buy It in the First Place?",
+      "subheadline": "Subscribe to explore the invisible supermarket psychology controlling every aisle you walk.",
+      "narration": "Before a product even reaches your home to break, another billion-dollar blueprint quietly steered your hand toward the shelf. Watch Episode seven on supermarket psychology right next.",
+      "durationSec": 10.8,
+      "accent": "gold",
+      "sfx": "sub-boom"
+    }
+  ]
+}

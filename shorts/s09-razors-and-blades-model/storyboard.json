@@ -1,0 +1,130 @@
+{
+  "id": "s09-razors-and-blades-model",
+  "title": "The 120-Year Trap Behind Cheap Razors",
+  "format": "short",
+  "fps": 30,
+  "voice": "am_michael",
+  "showCaptions": true,
+  "seriesLabel": "THE HIDDEN LEDGER",
+  "scenes": [
+    {
+      "id": "hook",
+      "type": "hook-title",
+      "kicker": "BUSINESS PLAYBOOK",
+      "headline": "The 120-Year Subscription Trap",
+      "subheadline": "Before apps existed, a razor invented recurring lock-in.",
+      "narration": "Over a century before apps locked you into subscriptions, a simple razor invented the trap.",
+      "durationSec": 4.4,
+      "accent": "gold",
+      "sfx": "sub-boom"
+    },
+    {
+      "id": "quote-origin",
+      "type": "newspaper-quote",
+      "publication": "HISTORY MYTHCHECK",
+      "dateLabel": "BOSTON, 1904",
+      "headline": "Did Gillette Really Give Razors Away?",
+      "quote": "Contrary to legend, Gillette sold his early safety razors for five dollars — discounting handles heavily only after key patents expired in the 1920s.",
+      "highlightText": "discounting handles heavily only after key patents expired",
+      "narration": "Fun fact: Gillette didn't give razors away at first. Cheap handles came later, once patents ran out.",
+      "durationSec": 5.2,
+      "accent": "blue",
+      "source": "Historical Economic Analysis (Randal Picker, UChicago)",
+      "sfx": "paper"
+    },
+    {
+      "id": "split-lockin",
+      "type": "split-compare",
+      "title": "The Two-Part Pricing Trap",
+      "leftTitle": "Day 1 Handle",
+      "leftValue": "$12",
+      "leftDetail": "Cheap hook to win your shelf",
+      "rightTitle": "3-Year Refills",
+      "rightValue": "$180+",
+      "rightDetail": "Proprietary blades lock you in",
+      "narration": "Once the handle hits your bathroom shelf, the trap snaps shut: proprietary blades cost way more over time.",
+      "durationSec": 5.2,
+      "accent": "red",
+      "source": "Illustrative 3-Year Grooming Cost",
+      "sfx": "click"
+    },
+    {
+      "id": "chart-3yr",
+      "type": "animated-chart",
+      "chartType": "bar",
+      "title": "3-Year Ownership Cost (Illustrative)",
+      "unitPrefix": "$",
+      "unitSuffix": "",
+      "callout": "15x the Handle Price",
+      "data": [
+        { "label": "Handle", "value": 12, "highlight": false },
+        { "label": "Year 1 Blades", "value": 60, "highlight": false },
+        { "label": "3-Yr Total", "value": 192, "highlight": true }
+      ],
+      "narration": "A twelve-dollar starter kit quietly turns into nearly two hundred dollars once refills keep cycling through.",
+      "durationSec": 5.1,
+      "accent": "gold",
+      "source": "Illustrative Cartridge Subscription Math",
+      "sfx": "whoosh"
+    },
+    {
+      "id": "phone-clones",
+      "type": "phone-mockup",
+      "appName": "MODERN CLONES",
+      "badge": "EVERYWHERE NOW",
+      "headline": "Pods, Ink & Consoles",
+      "priceTag": "REPEAT FEES",
+      "subline": "Sell the base cheap. Tax the refill forever.",
+      "alertText": "Every proprietary connector kills cheap competition.",
+      "narration": "Today the exact same blueprint powers coffee pods, game consoles, and desktop printers across every aisle.",
+      "durationSec": 5.0,
+      "accent": "blue",
+      "sfx": "click"
+    },
+    {
+      "id": "stat-savings",
+      "type": "kinetic-stat",
+      "label": "Typical Double-Edge Blade Cost",
+      "value": 0.15,
+      "prefix": "~$",
+      "suffix": "",
+      "decimals": 2,
+      "caption": "Standard open steel blades avoid proprietary cartridge markups.",
+      "comparisonPct": 10,
+      "comparisonLabel": "Fraction of proprietary cartridge pricing",
+      "narration": "Compare that to a standard steel safety blade: roughly fifteen cents each, with zero brand lock-in.",
+      "durationSec": 5.1,
+      "accent": "green",
+      "source": "Illustrative Retail Blade Comparison",
+      "sfx": "whoosh"
+    },
+    {
+      "id": "map-global",
+      "type": "world-map",
+      "title": "A Century-Old Global Export",
+      "subtitle": "Where the razor-and-blades model dominates retail shelves",
+      "highlightCountries": ["840", "826", "276", "250"],
+      "marker": {
+        "lon": -71.06,
+        "lat": 42.36,
+        "label": "BOSTON, 1904"
+      },
+      "narration": "Born in Boston in 1904, the refill trap now rules drugstores across America and Europe.",
+      "durationSec": 4.8,
+      "accent": "blue",
+      "source": "Consumer Goods Business History",
+      "sfx": "whoosh"
+    },
+    {
+      "id": "closing",
+      "type": "hook-title",
+      "kicker": "THE HIDDEN LEDGER",
+      "headline": "Watch the Refill, Not the Handle.",
+      "subheadline": "Follow The Hidden Ledger for hidden economics daily.",
+      "narration": "Whenever the starter kit looks cheap, check the refill price. Follow The Hidden Ledger for hidden economics daily.",
+      "durationSec": 4.8,
+      "accent": "gold",
+      "sfx": "sub-boom"
+    }
+  ]
+}
