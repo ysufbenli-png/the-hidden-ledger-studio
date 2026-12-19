@@ -97,6 +97,19 @@ export const SplitCompareSceneSchema = BaseSceneSchema.extend({
   rightDetail: z.string().optional(),
 });
 
+export const IronicQuizSceneSchema = BaseSceneSchema.extend({
+  type: z.literal('ironic-quiz'),
+  letter: z.string().min(1).max(2),
+  prompt: z.string().min(1),
+  wrongGuess: z.string().min(1),
+  ironicAnswer: z.string().min(1),
+  realTerm: z.string().optional(),
+  narrationSetup: z.string().min(1).optional(),
+  narrationPunchline: z.string().min(1).optional(),
+  countdownSec: z.number().min(1.0).max(5.0).default(2.2).optional(),
+  setupDurSec: z.number().optional(),
+});
+
 export const SceneSchema = z.discriminatedUnion('type', [
   HookTitleSceneSchema,
   KineticStatSceneSchema,
@@ -106,6 +119,7 @@ export const SceneSchema = z.discriminatedUnion('type', [
   PhoneMockupSceneSchema,
   ChapterCardSceneSchema,
   SplitCompareSceneSchema,
+  IronicQuizSceneSchema,
 ]);
 
 export const WordTimestampSchema = z.object({
@@ -120,6 +134,9 @@ export const EpisodeStoryboardSchema = z.object({
   format: z.enum(['short', 'longform']),
   fps: z.number().int().min(24).max(60).default(30),
   voice: z.string().default('am_michael'),
+  edgeVoice: z.string().optional(),
+  ttsRate: z.string().optional(),
+  ttsPitch: z.string().optional(),
   audioFile: z.string().optional(),
   showCaptions: z.boolean().default(true),
   seriesLabel: z.string().default('THE HIDDEN LEDGER'),

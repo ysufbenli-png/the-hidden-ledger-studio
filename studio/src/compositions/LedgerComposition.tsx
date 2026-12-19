@@ -11,6 +11,7 @@ import { NewspaperHighlight } from '../components/NewspaperHighlight';
 import { PhoneMockup } from '../components/PhoneMockup';
 import { ChapterCard } from '../components/ChapterCard';
 import { SplitCompare } from '../components/SplitCompare';
+import { IronicQuizCard } from '../components/IronicQuizCard';
 import { WordSyncedCaptions } from '../components/WordSyncedCaptions';
 
 function renderScene(scene: Scene, isShort: boolean): React.ReactNode {
@@ -31,6 +32,8 @@ function renderScene(scene: Scene, isShort: boolean): React.ReactNode {
       return <ChapterCard {...scene} isShort={isShort} />;
     case 'split-compare':
       return <SplitCompare {...scene} isShort={isShort} />;
+    case 'ironic-quiz':
+      return <IronicQuizCard {...scene} isShort={isShort} />;
   }
 }
 

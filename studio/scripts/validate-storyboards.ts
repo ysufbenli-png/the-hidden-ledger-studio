@@ -58,12 +58,18 @@ for (const file of files) {
 
   for (let i = 0; i < sb.scenes.length; i++) {
     const scene = sb.scenes[i];
-    if (scene.durationSec > maxSceneSec) {
+    const sceneLimit = scene.type === 'ironic-quiz' ? 14.5 : maxSceneSec;
+    if (scene.durationSec > sceneLimit) {
       warnings.push(
-        `Scene "${scene.id}" duration ${scene.durationSec}s exceeds pacing target (${maxSceneSec}s)`
+        `Scene "${scene.id}" duration ${scene.durationSec}s exceeds pacing target (${sceneLimit}s)`
       );
     }
-    if (i > 0 && sb.scenes[i - 1].type === scene.type && scene.type !== 'chapter-card') {
+    if (
+      i > 0 &&
+      sb.scenes[i - 1].type === scene.type &&
+      scene.type !== 'chapter-card' &&
+      scene.type !== 'ironic-quiz'
+    ) {
       warnings.push(
         `Consecutive duplicate scene type "${scene.type}" at "${sb.scenes[i - 1].id}" -> "${scene.id}"`
       );

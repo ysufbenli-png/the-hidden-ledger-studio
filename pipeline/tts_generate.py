@@ -2,10 +2,13 @@
 """
 Generate documentary voiceover per scene using 100% free open-source engines:
 1. Primary (if installed): Kokoro-82M (MIT/Apache)
-2. Fallback (always available on CI): Microsoft Edge-TTS (en-US-AndrewNeural)
+2. Fallback (always available on CI): Microsoft Edge-TTS (supports per-storyboard
+   edgeVoice, ttsRate, ttsPitch — e.g. deadpan British en-GB-RyanNeural for ironic quizzes!)
 
-Updates each scene's durationSec (+ natural pause) in storyboard.resolved.json
-and writes audio/narration_raw.wav.
+For `ironic-quiz` scenes with `narrationSetup` and `narrationPunchline`, synthesizes:
+  [setup audio] + [exact countdownSec silence] + [punchline audio]
+and records `setupDurSec` & `countdownSec` in storyboard.resolved.json so Remotion
+animations and countdown tick/buzzer/ding SFX sync to the millisecond.
 """
 
 import argparse
@@ -73,6 +76,30 @@ def create_silence_wav(dst: Path, seconds: float) -> None:
     )
 
 
+def concat_wavs(wavs: list[Path], out_wav: Path, list_file: Path) -> None:
+    list_file.write_text(
+        "\n".join(f"file '{p.as_posix()}'" for p in wavs),
+        encoding="utf-8",
+    )
+    subprocess.check_call(
+        [
+            "ffmpeg",
+            "-y",
+            "-v",
+            "error",
+            "-f",
+            "concat",
+            "-safe",
+            "0",
+            "-i",
+            str(list_file),
+            "-c",
+            "copy",
+            str(out_wav),
+        ]
+    )
+
+
 def try_kokoro_synth(text: str, out_wav: Path, voice: str) -> bool:
     try:
         from kokoro import KPipeline  # type: ignore
@@ -96,19 +123,27 @@ def try_kokoro_synth(text: str, out_wav: Path, voice: str) -> bool:
         return False
 
 
-async def edge_synth(text: str, out_mp3: Path, voice: str = EDGE_VOICE_DEFAULT) -> None:
+async def edge_synth(text: str, out_mp3: Path, voice: str, rate: str, pitch: str) -> None:
     import edge_tts  # type: ignore
 
-    communicate = edge_tts.Communicate(text=text, voice=voice, rate="+2%", pitch="-1Hz")
+    communicate = edge_tts.Communicate(text=text, voice=voice, rate=rate, pitch=pitch)
     await communicate.save(str(out_mp3))
 
 
-def generate_scene_audio(text: str, out_wav: Path, kokoro_voice: str, edge_voice: str, force_edge: bool) -> str:
+def generate_segment_audio(
+    text: str,
+    out_wav: Path,
+    kokoro_voice: str,
+    edge_voice: str,
+    rate: str,
+    pitch: str,
+    force_edge: bool,
+) -> str:
     if not force_edge and try_kokoro_synth(text, out_wav, kokoro_voice):
         return f"kokoro:{kokoro_voice}"
 
     tmp_mp3 = out_wav.with_suffix(".mp3")
-    asyncio.run(edge_synth(text, tmp_mp3, voice=edge_voice))
+    asyncio.run(edge_synth(text, tmp_mp3, voice=edge_voice, rate=rate, pitch=pitch))
     convert_to_wav(tmp_mp3, out_wav)
     tmp_mp3.unlink(missing_ok=True)
     return f"edge-tts:{edge_voice}"
@@ -138,50 +173,82 @@ def main() -> None:
     silence_wav = audio_dir / "_pause.wav"
     create_silence_wav(silence_wav, PAUSE_SEC)
 
-    concat_entries = []
+    # Prefer storyboard-specific expressive voice over workflow default
     kokoro_voice = sb.get("voice", "am_michael")
+    edge_voice = sb.get("edgeVoice") or args.edge_voice
+    tts_rate = sb.get("ttsRate", "+2%")
+    tts_pitch = sb.get("ttsPitch", "-1Hz")
+    force_edge = args.force_edge or bool(sb.get("edgeVoice"))
 
-    print(f"Synthesizing {len(sb['scenes'])} scenes for {sb['id']}...")
+    concat_entries: list[Path] = []
+
+    print(f"Synthesizing {len(sb['scenes'])} scenes for {sb['id']} [voice={edge_voice}, rate={tts_rate}, pitch={tts_pitch}]...")
     for idx, scene in enumerate(sb["scenes"]):
         scene_wav = audio_dir / f"scene_{idx:02d}_{scene['id']}.wav"
-        engine = generate_scene_audio(
-            scene["narration"],
-            scene_wav,
-            kokoro_voice=kokoro_voice,
-            edge_voice=args.edge_voice,
-            force_edge=args.force_edge,
-        )
-        raw_dur = probe_duration(scene_wav)
-        scene_dur = round(raw_dur + PAUSE_SEC, 3)
-        scene["durationSec"] = max(2.2, scene_dur)
+
+        if (
+            scene.get("type") == "ironic-quiz"
+            and scene.get("narrationSetup")
+            and scene.get("narrationPunchline")
+        ):
+            countdown_sec = float(scene.get("countdownSec", 2.2))
+            setup_wav = audio_dir / f"scene_{idx:02d}_setup.wav"
+            gap_wav = audio_dir / f"scene_{idx:02d}_gap.wav"
+            punch_wav = audio_dir / f"scene_{idx:02d}_punch.wav"
+
+            eng = generate_segment_audio(
+                scene["narrationSetup"],
+                setup_wav,
+                kokoro_voice=kokoro_voice,
+                edge_voice=edge_voice,
+                rate=tts_rate,
+                pitch=tts_pitch,
+                force_edge=force_edge,
+            )
+            create_silence_wav(gap_wav, countdown_sec)
+            generate_segment_audio(
+                scene["narrationPunchline"],
+                punch_wav,
+                kokoro_voice=kokoro_voice,
+                edge_voice=edge_voice,
+                rate=tts_rate,
+                pitch=tts_pitch,
+                force_edge=force_edge,
+            )
+
+            setup_dur = probe_duration(setup_wav)
+            scene["setupDurSec"] = round(setup_dur, 3)
+            scene["countdownSec"] = round(countdown_sec, 3)
+
+            concat_wavs(
+                [setup_wav, gap_wav, punch_wav],
+                scene_wav,
+                audio_dir / f"scene_{idx:02d}_concat.txt",
+            )
+            raw_dur = probe_duration(scene_wav)
+            scene["durationSec"] = round(raw_dur + PAUSE_SEC, 3)
+            print(
+                f"  [{idx + 1}/{len(sb['scenes'])}] {scene['id']} (quiz) -> setup={setup_dur:.2f}s + gap={countdown_sec:.2f}s + total={raw_dur:.2f}s [{eng}]"
+            )
+        else:
+            eng = generate_segment_audio(
+                scene["narration"],
+                scene_wav,
+                kokoro_voice=kokoro_voice,
+                edge_voice=edge_voice,
+                rate=tts_rate,
+                pitch=tts_pitch,
+                force_edge=force_edge,
+            )
+            raw_dur = probe_duration(scene_wav)
+            scene["durationSec"] = max(2.2, round(raw_dur + PAUSE_SEC, 3))
+            print(f"  [{idx + 1}/{len(sb['scenes'])}] {scene['id']} -> {raw_dur:.2f}s (+{PAUSE_SEC}s) [{eng}]")
+
         concat_entries.append(scene_wav)
         concat_entries.append(silence_wav)
-        print(f"  [{idx + 1}/{len(sb['scenes'])}] {scene['id']} -> {raw_dur:.2f}s (+{PAUSE_SEC}s) [{engine}]")
-
-    list_file = audio_dir / "concat.txt"
-    list_file.write_text(
-        "\n".join(f"file '{p.as_posix()}'" for p in concat_entries),
-        encoding="utf-8",
-    )
 
     narration_raw = audio_dir / "narration_raw.wav"
-    subprocess.check_call(
-        [
-            "ffmpeg",
-            "-y",
-            "-v",
-            "error",
-            "-f",
-            "concat",
-            "-safe",
-            "0",
-            "-i",
-            str(list_file),
-            "-c",
-            "copy",
-            str(narration_raw),
-        ]
-    )
+    concat_wavs(concat_entries, narration_raw, audio_dir / "concat.txt")
 
     resolved_path = ep_dir / "storyboard.resolved.json"
     resolved_path.write_text(json.dumps(sb, indent=2, ensure_ascii=False), encoding="utf-8")

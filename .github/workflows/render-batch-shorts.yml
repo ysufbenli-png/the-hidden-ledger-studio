@@ -13,8 +13,9 @@ on:
           - batch-2
           - batch-3
           - batch-4
+          - batch-quiz
       edge_voice:
-        description: 'Free fallback Edge-TTS voice'
+        description: 'Free fallback Edge-TTS voice (overridden by storyboard.json edgeVoice if set)'
         required: false
         default: 'en-US-AndrewNeural'
         type: string
@@ -40,6 +41,9 @@ jobs:
               ;;
             batch-4)
               PATHS='["shorts/s16-private-label-illusion","shorts/s17-subscription-car-features","shorts/s18-ticket-fee-drip-pricing","shorts/s19-stock-index-trillions","shorts/s20-undersea-internet-cables"]'
+              ;;
+            batch-quiz)
+              PATHS='["shorts/q01-corporate-dictionary-01","shorts/q02-tech-and-apps-irony","shorts/q03-airport-and-travel-irony","shorts/q04-finance-and-wallstreet-irony","shorts/q05-workplace-and-hr-irony"]'
               ;;
             *)
               echo "Unknown batch: ${{ inputs.batch }}"
