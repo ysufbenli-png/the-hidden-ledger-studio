@@ -1,0 +1,43 @@
+{
+  "episode": "ep01-free-apps-trap",
+  "longform": {
+    "primaryTitle": "The $100 Billion Trap Hidden Inside 'Free' Apps",
+    "abTitleVariants": [
+      "Why Every 'Free' App Secretly Costs $519 a Year",
+      "How 'Free' Software Became a $142 Billion Machine"
+    ],
+    "description": "In 2008, paying $0.99 for an app felt normal. Today, almost every top app is 'free' — and makes far more money.\n\nIn this episode of The Hidden Ledger, we break down the behavioral economics, dark patterns, and weekly pricing tricks powering the $142B mobile app economy.\n\nChapters:\n00:00 The $0 Illusion\n00:06 Act I: The Death of the 99-Cent App\n00:24 Act II: Inside the 3-Second Dark Pattern\n00:48 Global Reach of Freemium\n00:54 The Price Isn't on the Tag\n\nSources:\n- data.ai / Sensor Tower State of Mobile reports\n- Federal Trade Commission (FTC) Staff Report on Dark Patterns\n\n#business #technology #economics #documentary #darkpatterns",
+    "tags": [
+      "free apps trap",
+      "hidden economics",
+      "dark patterns",
+      "subscription economy",
+      "how apps make money",
+      "tech documentary",
+      "business stories",
+      "the hidden ledger"
+    ],
+    "thumbnailConcepts": [
+      {
+        "angle": "Trap / Shock",
+        "headline": "NOT FREE",
+        "visual": "Dark navy #0B0F19 background, glowing smartphone with crossed-out $0 button and giant gold $519 receipt exploding behind it."
+      },
+      {
+        "angle": "Data / Curiosity",
+        "headline": "$142B TRAP",
+        "visual": "Clean minimalist mobile icon silhouette attached to a gold fishing hook, crisp red curve rising sharply."
+      },
+      {
+        "angle": "Split Contrast",
+        "headline": "$9 vs $519",
+        "visual": "Vertical split frame: calm blue '$9.99/wk' left side vs glowing red '$519/yr' right side."
+      }
+    ]
+  },
+  "short01": {
+    "title": "The 3-Second Trick Hidden Inside 'Free' Apps #shorts #economics",
+    "relatedVideo": "ep01-longform",
+    "pinnedComment": "Watch the full documentary linked on screen to see how the $142B app playbook actually works."
+  }
+}

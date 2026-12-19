@@ -1,0 +1,137 @@
+import { z } from 'zod';
+
+const AccentSchema = z.enum(['gold', 'blue', 'red', 'green']).default('gold');
+
+const BaseSceneSchema = z.object({
+  id: z.string().min(1),
+  narration: z.string().min(1),
+  durationSec: z.number().min(2).max(12),
+  accent: AccentSchema.optional(),
+  source: z.string().optional(),
+  sfx: z.enum(['none', 'whoosh', 'sub-boom', 'click', 'paper']).default('whoosh').optional(),
+});
+
+export const HookTitleSceneSchema = BaseSceneSchema.extend({
+  type: z.literal('hook-title'),
+  kicker: z.string().optional(),
+  headline: z.string().min(1),
+  subheadline: z.string().optional(),
+});
+
+export const KineticStatSceneSchema = BaseSceneSchema.extend({
+  type: z.literal('kinetic-stat'),
+  label: z.string().min(1),
+  value: z.number(),
+  prefix: z.string().default(''),
+  suffix: z.string().default(''),
+  decimals: z.number().int().min(0).max(2).default(0),
+  caption: z.string().optional(),
+  comparisonPct: z.number().min(0).max(100).optional(),
+  comparisonLabel: z.string().optional(),
+});
+
+export const ChartPointSchema = z.object({
+  label: z.string().min(1),
+  value: z.number(),
+  highlight: z.boolean().optional(),
+});
+
+export const AnimatedChartSceneSchema = BaseSceneSchema.extend({
+  type: z.literal('animated-chart'),
+  chartType: z.enum(['bar', 'line']).default('bar'),
+  title: z.string().min(1),
+  unitPrefix: z.string().default(''),
+  unitSuffix: z.string().default(''),
+  callout: z.string().optional(),
+  data: z.array(ChartPointSchema).min(2).max(8),
+});
+
+export const WorldMapSceneSchema = BaseSceneSchema.extend({
+  type: z.literal('world-map'),
+  title: z.string().min(1),
+  subtitle: z.string().optional(),
+  highlightCountries: z.array(z.string()).min(1),
+  marker: z
+    .object({
+      lon: z.number().min(-180).max(180),
+      lat: z.number().min(-90).max(90),
+      label: z.string().min(1),
+    })
+    .optional(),
+});
+
+export const NewspaperQuoteSceneSchema = BaseSceneSchema.extend({
+  type: z.literal('newspaper-quote'),
+  publication: z.string().min(1),
+  dateLabel: z.string().optional(),
+  headline: z.string().min(1),
+  quote: z.string().min(1),
+  highlightText: z.string().min(1),
+});
+
+export const PhoneMockupSceneSchema = BaseSceneSchema.extend({
+  type: z.literal('phone-mockup'),
+  appName: z.string().min(1),
+  badge: z.string().optional(),
+  headline: z.string().min(1),
+  priceTag: z.string().optional(),
+  subline: z.string().optional(),
+  alertText: z.string().optional(),
+});
+
+export const ChapterCardSceneSchema = BaseSceneSchema.extend({
+  type: z.literal('chapter-card'),
+  chapterNumber: z.string().min(1),
+  title: z.string().min(1),
+  subtitle: z.string().optional(),
+});
+
+export const SplitCompareSceneSchema = BaseSceneSchema.extend({
+  type: z.literal('split-compare'),
+  title: z.string().optional(),
+  leftTitle: z.string().min(1),
+  leftValue: z.string().min(1),
+  leftDetail: z.string().optional(),
+  rightTitle: z.string().min(1),
+  rightValue: z.string().min(1),
+  rightDetail: z.string().optional(),
+});
+
+export const SceneSchema = z.discriminatedUnion('type', [
+  HookTitleSceneSchema,
+  KineticStatSceneSchema,
+  AnimatedChartSceneSchema,
+  WorldMapSceneSchema,
+  NewspaperQuoteSceneSchema,
+  PhoneMockupSceneSchema,
+  ChapterCardSceneSchema,
+  SplitCompareSceneSchema,
+]);
+
+export const WordTimestampSchema = z.object({
+  word: z.string(),
+  start: z.number(),
+  end: z.number(),
+});
+
+export const EpisodeStoryboardSchema = z.object({
+  id: z.string().min(1),
+  title: z.string().min(1),
+  format: z.enum(['short', 'longform']),
+  fps: z.number().int().min(24).max(60).default(30),
+  voice: z.string().default('am_michael'),
+  audioFile: z.string().optional(),
+  showCaptions: z.boolean().default(true),
+  seriesLabel: z.string().default('THE HIDDEN LEDGER'),
+  scenes: z.array(SceneSchema).min(1),
+  wordTimestamps: z.array(WordTimestampSchema).optional(),
+});
+
+export type Scene = z.infer<typeof SceneSchema>;
+export type EpisodeStoryboard = z.infer<typeof EpisodeStoryboardSchema>;
+export type WordTimestamp = z.infer<typeof WordTimestampSchema>;
+
+export function getTotalDurationFrames(storyboard: EpisodeStoryboard): number {
+  const totalSec = storyboard.scenes.reduce((sum, s) => sum + s.durationSec, 0);
+  return Math.max(1, Math.round(totalSec * storyboard.fps));
+}

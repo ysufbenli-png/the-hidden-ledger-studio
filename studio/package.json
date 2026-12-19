@@ -1,0 +1,35 @@
+{
+  "name": "the-hidden-ledger-studio",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Remotion documentary motion graphics engine for The Hidden Ledger",
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "validate": "tsx scripts/validate-storyboards.ts",
+    "studio": "remotion studio src/index.ts",
+    "still:short": "remotion still src/index.ts ViralShort out/check-short.png --frame=45",
+    "still:longform": "remotion still src/index.ts DocumentaryVideo out/check-long.png --frame=45",
+    "render:short": "remotion render src/index.ts ViralShort out/short.mp4 --codec=h264 --crf=18",
+    "render:longform": "remotion render src/index.ts DocumentaryVideo out/longform.mp4 --codec=h264 --crf=18"
+  },
+  "dependencies": {
+    "@remotion/cli": "4.0.290",
+    "@remotion/renderer": "4.0.290",
+    "d3-geo": "^3.1.0",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "remotion": "4.0.290",
+    "topojson-client": "^3.1.0",
+    "world-atlas": "^2.0.2",
+    "zod": "^3.24.2"
+  },
+  "devDependencies": {
+    "@types/d3-geo": "^3.1.0",
+    "@types/node": "^22.10.0",
+    "@types/react": "^18.3.18",
+    "@types/react-dom": "^18.3.5",
+    "@types/topojson-client": "^3.1.5",
+    "tsx": "^4.19.3",
+    "typescript": "^5.7.3"
+  }
+}

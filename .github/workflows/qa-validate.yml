@@ -1,0 +1,41 @@
+name: QA Validate
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: 'npm'
+          cache-dependency-path: studio/package.json
+
+      - name: Install studio dependencies
+        working-directory: studio
+        run: npm install
+
+      - name: TypeScript typecheck
+        working-directory: studio
+        run: npm run typecheck
+
+      - name: Validate all storyboards & pacing rules
+        working-directory: studio
+        run: npm run validate
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Syntax check Python pipeline
+        run: python -m py_compile pipeline/*.py

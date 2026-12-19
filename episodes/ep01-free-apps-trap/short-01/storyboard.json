@@ -1,0 +1,127 @@
+{
+  "id": "ep01-short-01",
+  "title": "The 3-Second Trick Hidden Inside 'Free' Apps",
+  "format": "short",
+  "fps": 30,
+  "voice": "am_michael",
+  "showCaptions": true,
+  "seriesLabel": "THE HIDDEN LEDGER",
+  "scenes": [
+    {
+      "id": "hook",
+      "type": "hook-title",
+      "kicker": "HIDDEN ECONOMICS",
+      "headline": "Why 'Free' Apps Make $142 Billion",
+      "subheadline": "You didn't pay to download it. That's the trap.",
+      "narration": "You didn't pay a single cent for that free app — and that is exactly how it makes a fortune.",
+      "durationSec": 4.8,
+      "accent": "gold",
+      "sfx": "sub-boom"
+    },
+    {
+      "id": "stat-market",
+      "type": "kinetic-stat",
+      "label": "Annual Global In-App Spend",
+      "value": 142,
+      "prefix": "$",
+      "suffix": "B",
+      "decimals": 0,
+      "caption": "Users spend over $142 billion a year inside mobile apps — mostly free downloads.",
+      "comparisonPct": 86,
+      "comparisonLabel": "Share from free-to-download apps",
+      "narration": "Every year, people spend over 142 billion dollars inside mobile apps. Most of it starts with a free download.",
+      "durationSec": 5.2,
+      "accent": "gold",
+      "source": "data.ai / Sensor Tower State of Mobile",
+      "sfx": "whoosh"
+    },
+    {
+      "id": "phone-paywall",
+      "type": "phone-mockup",
+      "appName": "DAILY FOCUS APP",
+      "badge": "3-DAY FREE TRIAL",
+      "headline": "Unlock Everything",
+      "priceTag": "$9.99 / wk",
+      "subline": "Auto-renews unless canceled 24 hours before trial ends.",
+      "alertText": "Weekly pricing hides a $519 annual bill behind a tiny line of text.",
+      "narration": "First comes the free trial paywall. A tiny line turns nine ninety-nine a week into five hundred nineteen dollars a year.",
+      "durationSec": 5.2,
+      "accent": "red",
+      "sfx": "click"
+    },
+    {
+      "id": "split-illusion",
+      "type": "split-compare",
+      "title": "What You Think vs. What You Pay",
+      "leftTitle": "Sticker Price",
+      "leftValue": "$9.99",
+      "leftDetail": "Per week — feels cheap",
+      "rightTitle": "Real Annual Cost",
+      "rightValue": "$519",
+      "rightDetail": "52x silent renewals",
+      "narration": "Your brain reads ten dollars as harmless. The billing cycle reads five hundred nineteen dollars.",
+      "durationSec": 4.8,
+      "sfx": "whoosh"
+    },
+    {
+      "id": "chart-growth",
+      "type": "animated-chart",
+      "chartType": "bar",
+      "title": "Why Free Beats Paid Apps",
+      "unitPrefix": "$",
+      "unitSuffix": "B",
+      "callout": "5x Higher Revenue",
+      "data": [
+        { "label": "Paid Only", "value": 18, "highlight": false },
+        { "label": "Ads Only", "value": 54, "highlight": false },
+        { "label": "Freemium", "value": 106, "highlight": true }
+      ],
+      "narration": "Paid-upfront apps barely scratch the surface. Freemium and subscription traps generate nearly five times more revenue.",
+      "durationSec": 5.0,
+      "accent": "gold",
+      "source": "Industry App Store Estimates",
+      "sfx": "whoosh"
+    },
+    {
+      "id": "ftc-quote",
+      "type": "newspaper-quote",
+      "publication": "FEDERAL TRADE COMMISSION",
+      "dateLabel": "REGULATORY BRIEF",
+      "headline": "Dark Patterns Cost Consumers Billions",
+      "quote": "Companies deliberately design digital interfaces to trick users into recurring subscriptions they never intended to keep.",
+      "highlightText": "trick users into recurring subscriptions",
+      "narration": "Regulators even gave it a name: dark patterns — interfaces built to keep you paying long after you forget.",
+      "durationSec": 5.0,
+      "source": "FTC Staff Report on Dark Patterns",
+      "sfx": "paper"
+    },
+    {
+      "id": "map-global",
+      "type": "world-map",
+      "title": "A Global Playbook",
+      "subtitle": "Top markets driving subscription app revenue",
+      "highlightCountries": ["840", "826", "124", "036", "392", "276"],
+      "marker": {
+        "lon": -122.4,
+        "lat": 37.7,
+        "label": "SILICON VALLEY"
+      },
+      "narration": "Built in Silicon Valley and scaled across the US, UK, Canada, and Europe, this single trick powers the modern app economy.",
+      "durationSec": 5.0,
+      "accent": "blue",
+      "source": "Global App Economy Reports",
+      "sfx": "whoosh"
+    },
+    {
+      "id": "closing-loop",
+      "type": "hook-title",
+      "kicker": "FULL BREAKDOWN LINKED BELOW",
+      "headline": "Free Was Never Free.",
+      "subheadline": "Check the related documentary for the full $100B playbook.",
+      "narration": "So next time an app screams free, check the fine print — because free was never free.",
+      "durationSec": 4.2,
+      "accent": "gold",
+      "sfx": "sub-boom"
+    }
+  ]
+}
