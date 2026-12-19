@@ -1,11 +1,14 @@
+import { FONT_FAMILIES } from './fonts';
+
 export const COLORS = {
   bg: '#0B0F19',
-  bgDeep: '#060911',
+  bgDeep: '#050810',
   surface: '#111827',
   surfaceElevated: '#161F33',
-  border: 'rgba(248, 250, 252, 0.10)',
-  borderGold: 'rgba(245, 158, 11, 0.40)',
+  border: 'rgba(248, 250, 252, 0.12)',
+  borderGold: 'rgba(245, 158, 11, 0.45)',
   gold: '#F59E0B',
+  goldLight: '#FCD34D',
   goldSoft: 'rgba(245, 158, 11, 0.16)',
   blue: '#38BDF8',
   blueSoft: 'rgba(56, 189, 248, 0.16)',
@@ -18,11 +21,7 @@ export const COLORS = {
   textDim: '#64748B',
 } as const;
 
-export const FONTS = {
-  sans: '"Inter", "Segoe UI", "Helvetica Neue", Arial, sans-serif',
-  serif: '"Georgia", "Times New Roman", serif',
-  mono: '"JetBrains Mono", "Consolas", "Courier New", monospace',
-} as const;
+export const FONTS = FONT_FAMILIES;
 
 export const SPRINGS = {
   crisp: { damping: 16, stiffness: 150, mass: 0.8 },

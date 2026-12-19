@@ -1,6 +1,6 @@
 import React from 'react';
-import { AbsoluteFill, interpolate, useCurrentFrame, useVideoConfig } from 'remotion';
-import { COLORS, FONTS, SAFE_ZONES } from '../theme/tokens';
+import { AbsoluteFill, interpolate, spring, useCurrentFrame, useVideoConfig } from 'remotion';
+import { COLORS, FONTS, SAFE_ZONES, SPRINGS } from '../theme/tokens';
 
 interface SceneWrapperProps {
   children: React.ReactNode;
@@ -8,6 +8,8 @@ interface SceneWrapperProps {
   isShort: boolean;
   seriesLabel: string;
   source?: string;
+  sceneIndex: number;
+  totalScenes: number;
 }
 
 export const SceneWrapper: React.FC<SceneWrapperProps> = ({
@@ -16,37 +18,55 @@ export const SceneWrapper: React.FC<SceneWrapperProps> = ({
   isShort,
   seriesLabel,
   source,
+  sceneIndex,
+  totalScenes,
 }) => {
   const frame = useCurrentFrame();
-  const { width } = useVideoConfig();
+  const { width, fps } = useVideoConfig();
 
-  const fadeIn = interpolate(frame, [0, 8], [0, 1], {
+  // Snappy spring zoom-in entrance (no sluggish dark dip)
+  const enterSpring = spring({ frame, fps, config: SPRINGS.crisp });
+  const fadeIn = interpolate(frame, [0, 5], [0, 1], {
     extrapolateLeft: 'clamp',
     extrapolateRight: 'clamp',
   });
   const fadeOut = interpolate(
     frame,
-    [Math.max(8, durationInFrames - 8), durationInFrames],
+    [Math.max(6, durationInFrames - 6), durationInFrames],
     [1, 0],
     {
       extrapolateLeft: 'clamp',
       extrapolateRight: 'clamp',
     }
   );
-  const cameraScale = interpolate(frame, [0, Math.max(1, durationInFrames)], [1.0, 1.032], {
+  const cameraScale = interpolate(frame, [0, Math.max(1, durationInFrames)], [0.99, 1.038], {
+    extrapolateLeft: 'clamp',
+    extrapolateRight: 'clamp',
+  });
+  const enterLift = (1 - enterSpring) * 18;
+  const flashOpacity = interpolate(frame, [0, 4], [0.10, 0], {
     extrapolateLeft: 'clamp',
     extrapolateRight: 'clamp',
   });
 
   const safe = isShort ? SAFE_ZONES.short : SAFE_ZONES.longform;
+  const counterLabel = `${String(sceneIndex + 1).padStart(2, '0')} / ${String(totalScenes).padStart(2, '0')}`;
 
   return (
     <AbsoluteFill style={{ opacity: fadeIn * fadeOut }}>
+      {/* Subtle cut-hit light sheen */}
+      <AbsoluteFill
+        style={{
+          background: `radial-gradient(circle at center, rgba(245,158,11,${flashOpacity}) 0%, transparent 65%)`,
+          pointerEvents: 'none',
+        }}
+      />
+
       {/* Top editorial brand bar */}
       <div
         style={{
           position: 'absolute',
-          top: isShort ? 62 : 40,
+          top: isShort ? 58 : 38,
           left: safe.horizontal,
           right: safe.horizontal,
           display: 'flex',
@@ -58,11 +78,11 @@ export const SceneWrapper: React.FC<SceneWrapperProps> = ({
         <div style={{ display: 'flex', alignItems: 'center', gap: 12 }}>
           <div
             style={{
-              width: 10,
-              height: 10,
+              width: 11,
+              height: 11,
               backgroundColor: COLORS.gold,
               transform: 'rotate(45deg)',
-              boxShadow: `0 0 12px ${COLORS.gold}`,
+              boxShadow: `0 0 14px ${COLORS.gold}`,
             }}
           />
           <span
@@ -78,19 +98,43 @@ export const SceneWrapper: React.FC<SceneWrapperProps> = ({
             {seriesLabel}
           </span>
         </div>
+
         <div
           style={{
-            height: 2,
-            width: isShort ? 90 : 140,
-            background: `linear-gradient(90deg, ${COLORS.gold}, transparent)`,
+            display: 'flex',
+            alignItems: 'center',
+            gap: 14,
           }}
-        />
+        >
+          <div
+            style={{
+              height: 2,
+              width: isShort ? 52 : 90,
+              background: `linear-gradient(90deg, transparent, ${COLORS.gold})`,
+            }}
+          />
+          <span
+            style={{
+              fontFamily: FONTS.mono,
+              fontSize: isShort ? 20 : 16,
+              fontWeight: 700,
+              color: COLORS.gold,
+              letterSpacing: 1.5,
+              padding: '4px 12px',
+              borderRadius: 999,
+              border: `1px solid ${COLORS.borderGold}`,
+              backgroundColor: 'rgba(11,15,25,0.65)',
+            }}
+          >
+            {counterLabel}
+          </span>
+        </div>
       </div>
 
-      {/* Main content with subtle documentary camera drift */}
+      {/* Main content with continuous cinema camera drift */}
       <AbsoluteFill
         style={{
-          transform: `scale(${cameraScale})`,
+          transform: `translateY(${enterLift}px) scale(${cameraScale})`,
           paddingTop: safe.top,
           paddingBottom: safe.bottom,
           paddingLeft: safe.horizontal,
@@ -104,22 +148,31 @@ export const SceneWrapper: React.FC<SceneWrapperProps> = ({
         {children}
       </AbsoluteFill>
 
-      {/* Source citation footer */}
+      {/* Source citation badge */}
       {source && (
         <div
           style={{
             position: 'absolute',
-            bottom: isShort ? 285 : 34,
+            bottom: isShort ? 286 : 34,
             left: safe.horizontal,
             maxWidth: width - safe.horizontal * 2,
-            fontFamily: FONTS.mono,
-            fontSize: isShort ? 19 : 16,
-            color: COLORS.textDim,
-            letterSpacing: 0.6,
+            display: 'flex',
+            alignItems: 'center',
+            gap: 10,
             zIndex: 20,
           }}
         >
-          SOURCE: {source}
+          <div style={{ width: 6, height: 6, borderRadius: '50%', backgroundColor: COLORS.gold }} />
+          <span
+            style={{
+              fontFamily: FONTS.mono,
+              fontSize: isShort ? 18 : 15,
+              color: COLORS.textMuted,
+              letterSpacing: 0.7,
+            }}
+          >
+            SOURCE: {source}
+          </span>
         </div>
       )}
     </AbsoluteFill>

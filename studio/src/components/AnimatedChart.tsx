@@ -21,14 +21,15 @@ export const AnimatedChart: React.FC<ChartProps> = ({
   const maxVal = Math.max(...data.map((d) => d.value), 1);
 
   const cardEnter = spring({ frame, fps, config: SPRINGS.crisp });
+  const badgeEnter = spring({ frame: frame - 14, fps, config: SPRINGS.punch });
   const chartW = isShort ? 820 : 1080;
-  const chartH = isShort ? 440 : 380;
+  const chartH = isShort ? 450 : 390;
   const padX = 56;
   const padY = 48;
   const innerW = chartW - padX * 2;
   const innerH = chartH - padY * 2;
 
-  const lineProgress = interpolate(frame, [8, 48], [0, 1], {
+  const lineProgress = interpolate(frame, [6, 46], [0, 1], {
     extrapolateLeft: 'clamp',
     extrapolateRight: 'clamp',
   });
@@ -40,24 +41,25 @@ export const AnimatedChart: React.FC<ChartProps> = ({
   });
 
   const pathD = points.map((p, i) => `${i === 0 ? 'M' : 'L'} ${p.x} ${p.y}`).join(' ');
+  const areaD = `${pathD} L ${points[points.length - 1].x} ${padY + innerH} L ${points[0].x} ${padY + innerH} Z`;
   const barSlotW = innerW / data.length;
-  const barW = Math.min(110, barSlotW * 0.56);
+  const barW = Math.min(118, barSlotW * 0.56);
 
   return (
     <div
       style={{
         width: '100%',
         maxWidth: isShort ? 940 : 1240,
-        padding: isShort ? '48px 36px' : '46px 56px',
+        padding: isShort ? '50px 38px' : '48px 56px',
         borderRadius: 28,
-        backgroundColor: 'rgba(17,24,39,0.88)',
+        background: 'linear-gradient(160deg, rgba(17,24,39,0.92) 0%, rgba(11,15,25,0.95) 100%)',
         border: `1.5px solid ${COLORS.border}`,
-        boxShadow: '0 24px 80px rgba(0,0,0,0.55)',
+        boxShadow: '0 28px 90px rgba(0,0,0,0.62)',
         transform: `translateY(${(1 - cardEnter) * 32}px)`,
         opacity: cardEnter,
         display: 'flex',
         flexDirection: 'column',
-        gap: 24,
+        gap: 26,
       }}
     >
       <div
@@ -72,7 +74,7 @@ export const AnimatedChart: React.FC<ChartProps> = ({
         <div
           style={{
             fontFamily: FONTS.serif,
-            fontSize: isShort ? 42 : 44,
+            fontSize: isShort ? 44 : 46,
             fontWeight: 700,
             color: COLORS.text,
           }}
@@ -82,14 +84,16 @@ export const AnimatedChart: React.FC<ChartProps> = ({
         {callout && (
           <div
             style={{
-              padding: '8px 18px',
+              transform: `scale(${badgeEnter})`,
+              padding: '9px 20px',
               borderRadius: 999,
               backgroundColor: ACCENT_MAP[accent].soft,
-              border: `1px solid ${accentColor}`,
+              border: `1.5px solid ${accentColor}`,
               color: accentColor,
               fontFamily: FONTS.mono,
               fontSize: isShort ? 22 : 18,
               fontWeight: 700,
+              boxShadow: `0 0 24px ${ACCENT_MAP[accent].soft}`,
             }}
           >
             {callout}
@@ -98,7 +102,22 @@ export const AnimatedChart: React.FC<ChartProps> = ({
       </div>
 
       <svg width="100%" viewBox={`0 0 ${chartW} ${chartH}`} style={{ overflow: 'visible' }}>
-        {/* Horizontal gridlines */}
+        <defs>
+          <linearGradient id="ledger-bar-highlight" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0%" stopColor={COLORS.goldLight} />
+            <stop offset="100%" stopColor={accentColor} />
+          </linearGradient>
+          <linearGradient id="ledger-bar-dim" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0%" stopColor="#475569" />
+            <stop offset="100%" stopColor="#1E293B" />
+          </linearGradient>
+          <linearGradient id="ledger-area-grad" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0%" stopColor={accentColor} stopOpacity="0.34" />
+            <stop offset="100%" stopColor={accentColor} stopOpacity="0.0" />
+          </linearGradient>
+        </defs>
+
+        {/* Gridlines */}
         {[0, 0.25, 0.5, 0.75, 1].map((t) => {
           const y = padY + innerH * (1 - t);
           return (
@@ -116,11 +135,10 @@ export const AnimatedChart: React.FC<ChartProps> = ({
 
         {chartType === 'bar' ? (
           data.map((d, i) => {
-            const p = spring({ frame: frame - i * 5 - 4, fps, config: SPRINGS.crisp });
+            const p = spring({ frame: frame - i * 5 - 3, fps, config: SPRINGS.crisp });
             const h = (d.value / maxVal) * innerH * Math.max(0, p);
             const x = padX + i * barSlotW + (barSlotW - barW) / 2;
             const y = padY + innerH - h;
-            const fill = d.highlight ? accentColor : '#334155';
             return (
               <g key={d.label}>
                 <rect
@@ -128,19 +146,19 @@ export const AnimatedChart: React.FC<ChartProps> = ({
                   y={y}
                   width={barW}
                   height={h}
-                  rx={10}
-                  fill={fill}
+                  rx={12}
+                  fill={d.highlight ? 'url(#ledger-bar-highlight)' : 'url(#ledger-bar-dim)'}
                   style={{
-                    filter: d.highlight ? `drop-shadow(0 0 18px ${accentColor})` : undefined,
+                    filter: d.highlight ? `drop-shadow(0 0 22px ${accentColor})` : undefined,
                   }}
                 />
                 <text
                   x={x + barW / 2}
-                  y={y - 14}
+                  y={y - 16}
                   textAnchor="middle"
-                  fill={d.highlight ? accentColor : COLORS.text}
+                  fill={d.highlight ? COLORS.goldLight : COLORS.text}
                   fontFamily={FONTS.mono}
-                  fontSize={isShort ? 24 : 22}
+                  fontSize={isShort ? 26 : 24}
                   fontWeight={700}
                   opacity={p}
                 >
@@ -150,11 +168,12 @@ export const AnimatedChart: React.FC<ChartProps> = ({
                 </text>
                 <text
                   x={x + barW / 2}
-                  y={chartH - 8}
+                  y={chartH - 6}
                   textAnchor="middle"
-                  fill={COLORS.textMuted}
+                  fill={d.highlight ? COLORS.text : COLORS.textMuted}
                   fontFamily={FONTS.sans}
-                  fontSize={isShort ? 22 : 20}
+                  fontSize={isShort ? 24 : 21}
+                  fontWeight={d.highlight ? 700 : 500}
                 >
                   {d.label}
                 </text>
@@ -163,6 +182,7 @@ export const AnimatedChart: React.FC<ChartProps> = ({
           })
         ) : (
           <g>
+            <path d={areaD} fill="url(#ledger-area-grad)" opacity={lineProgress} />
             <path
               d={pathD}
               fill="none"
@@ -173,7 +193,7 @@ export const AnimatedChart: React.FC<ChartProps> = ({
               pathLength={1}
               strokeDasharray={1}
               strokeDashoffset={1 - lineProgress}
-              style={{ filter: `drop-shadow(0 0 12px ${accentColor})` }}
+              style={{ filter: `drop-shadow(0 0 14px ${accentColor})` }}
             />
             {points.map((pt, i) => {
               const show = lineProgress >= i / Math.max(1, points.length - 1) - 0.05;
@@ -182,16 +202,16 @@ export const AnimatedChart: React.FC<ChartProps> = ({
                   <circle
                     cx={pt.x}
                     cy={pt.y}
-                    r={pt.highlight ? 11 : 7}
+                    r={pt.highlight ? 12 : 8}
                     fill={pt.highlight ? accentColor : COLORS.text}
                     stroke={COLORS.bg}
                     strokeWidth={3}
                   />
                   <text
                     x={pt.x}
-                    y={pt.y - 20}
+                    y={pt.y - 22}
                     textAnchor="middle"
-                    fill={pt.highlight ? accentColor : COLORS.text}
+                    fill={pt.highlight ? COLORS.goldLight : COLORS.text}
                     fontFamily={FONTS.mono}
                     fontSize={22}
                     fontWeight={700}
@@ -202,11 +222,11 @@ export const AnimatedChart: React.FC<ChartProps> = ({
                   </text>
                   <text
                     x={pt.x}
-                    y={chartH - 8}
+                    y={chartH - 6}
                     textAnchor="middle"
                     fill={COLORS.textMuted}
                     fontFamily={FONTS.sans}
-                    fontSize={20}
+                    fontSize={21}
                   >
                     {pt.label}
                   </text>

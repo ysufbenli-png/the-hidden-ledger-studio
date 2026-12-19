@@ -19,6 +19,7 @@ export const SplitCompare: React.FC<SplitProps> = ({
   const { fps } = useVideoConfig();
 
   const leftIn = spring({ frame, fps, config: SPRINGS.crisp });
+  const vsIn = spring({ frame: frame - 6, fps, config: SPRINGS.punch });
   const rightIn = spring({ frame: frame - 10, fps, config: SPRINGS.punch });
 
   return (
@@ -28,7 +29,7 @@ export const SplitCompare: React.FC<SplitProps> = ({
         maxWidth: isShort ? 920 : 1220,
         display: 'flex',
         flexDirection: 'column',
-        gap: 32,
+        gap: isShort ? 26 : 34,
         alignItems: 'center',
       }}
     >
@@ -36,8 +37,8 @@ export const SplitCompare: React.FC<SplitProps> = ({
         <div
           style={{
             fontFamily: FONTS.serif,
-            fontSize: isShort ? 48 : 52,
-            fontWeight: 700,
+            fontSize: isShort ? 50 : 54,
+            fontWeight: 800,
             color: COLORS.text,
             textAlign: 'center',
           }}
@@ -48,17 +49,20 @@ export const SplitCompare: React.FC<SplitProps> = ({
 
       <div
         style={{
+          position: 'relative',
           width: '100%',
           display: 'grid',
           gridTemplateColumns: isShort ? '1fr' : '1fr 1fr',
-          gap: 28,
+          gap: isShort ? 34 : 36,
+          alignItems: 'center',
         }}
       >
+        {/* Left illusion card */}
         <div
           style={{
-            padding: isShort ? '46px 40px' : '56px 46px',
-            borderRadius: 24,
-            backgroundColor: 'rgba(17,24,39,0.82)',
+            padding: isShort ? '48px 40px' : '58px 46px',
+            borderRadius: 26,
+            background: 'linear-gradient(160deg, rgba(30,41,59,0.82) 0%, rgba(15,23,42,0.88) 100%)',
             border: `1.5px solid ${COLORS.border}`,
             transform: `translateX(${(1 - leftIn) * -36}px)`,
             opacity: leftIn,
@@ -72,7 +76,7 @@ export const SplitCompare: React.FC<SplitProps> = ({
               color: COLORS.textMuted,
               letterSpacing: 3,
               textTransform: 'uppercase',
-              marginBottom: 16,
+              marginBottom: 14,
             }}
           >
             {leftTitle}
@@ -80,10 +84,10 @@ export const SplitCompare: React.FC<SplitProps> = ({
           <div
             style={{
               fontFamily: FONTS.sans,
-              fontSize: isShort ? 78 : 82,
+              fontSize: isShort ? 84 : 88,
               fontWeight: 800,
               color: COLORS.textMuted,
-              marginBottom: 14,
+              marginBottom: 12,
             }}
           >
             {leftValue}
@@ -95,13 +99,40 @@ export const SplitCompare: React.FC<SplitProps> = ({
           )}
         </div>
 
+        {/* Floating VS divider badge */}
         <div
           style={{
-            padding: isShort ? '46px 40px' : '56px 46px',
-            borderRadius: 24,
-            backgroundColor: 'rgba(245,158,11,0.10)',
+            position: 'absolute',
+            left: '50%',
+            top: '50%',
+            transform: `translate(-50%, -50%) scale(${vsIn})`,
+            width: isShort ? 74 : 78,
+            height: isShort ? 74 : 78,
+            borderRadius: '50%',
+            backgroundColor: COLORS.bgDeep,
+            border: `2.5px solid ${COLORS.gold}`,
+            boxShadow: `0 0 32px rgba(245,158,11,0.55)`,
+            display: 'flex',
+            alignItems: 'center',
+            justifyContent: 'center',
+            fontFamily: FONTS.mono,
+            fontSize: 24,
+            fontWeight: 800,
+            color: COLORS.goldLight,
+            zIndex: 10,
+          }}
+        >
+          VS
+        </div>
+
+        {/* Right reality card */}
+        <div
+          style={{
+            padding: isShort ? '48px 40px' : '58px 46px',
+            borderRadius: 26,
+            background: 'linear-gradient(160deg, rgba(245,158,11,0.16) 0%, rgba(15,23,42,0.92) 100%)',
             border: `2px solid ${COLORS.gold}`,
-            boxShadow: `0 0 48px rgba(245,158,11,0.22)`,
+            boxShadow: `0 0 60px rgba(245,158,11,0.28)`,
             transform: `translateX(${(1 - rightIn) * 36}px) scale(${0.96 + rightIn * 0.04})`,
             opacity: rightIn,
             textAlign: 'center',
@@ -111,10 +142,11 @@ export const SplitCompare: React.FC<SplitProps> = ({
             style={{
               fontFamily: FONTS.mono,
               fontSize: 22,
-              color: COLORS.gold,
+              color: COLORS.goldLight,
               letterSpacing: 3,
               textTransform: 'uppercase',
-              marginBottom: 16,
+              marginBottom: 14,
+              fontWeight: 700,
             }}
           >
             {rightTitle}
@@ -122,16 +154,17 @@ export const SplitCompare: React.FC<SplitProps> = ({
           <div
             style={{
               fontFamily: FONTS.sans,
-              fontSize: isShort ? 78 : 82,
+              fontSize: isShort ? 88 : 92,
               fontWeight: 800,
               color: COLORS.gold,
-              marginBottom: 14,
+              textShadow: `0 0 32px rgba(245,158,11,0.45)`,
+              marginBottom: 12,
             }}
           >
             {rightValue}
           </div>
           {rightDetail && (
-            <div style={{ fontFamily: FONTS.sans, fontSize: 26, color: COLORS.text }}>
+            <div style={{ fontFamily: FONTS.sans, fontSize: 26, color: COLORS.text, fontWeight: 500 }}>
               {rightDetail}
             </div>
           )}

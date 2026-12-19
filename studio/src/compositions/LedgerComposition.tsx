@@ -41,24 +41,26 @@ export const LedgerComposition: React.FC<{ storyboard: EpisodeStoryboard; isShor
   const { fps } = useVideoConfig();
 
   let cursorFrame = 0;
-  const scheduled = storyboard.scenes.map((scene) => {
+  const scheduled = storyboard.scenes.map((scene, index) => {
     const durationInFrames = Math.max(1, Math.round(scene.durationSec * fps));
     const from = cursorFrame;
     cursorFrame += durationInFrames;
-    return { scene, from, durationInFrames };
+    return { scene, index, from, durationInFrames };
   });
 
   return (
     <AbsoluteFill>
       <FilmBackdrop isShort={isShort} />
 
-      {scheduled.map(({ scene, from, durationInFrames }) => (
+      {scheduled.map(({ scene, index, from, durationInFrames }) => (
         <Sequence key={scene.id} from={from} durationInFrames={durationInFrames}>
           <SceneWrapper
             durationInFrames={durationInFrames}
             isShort={isShort}
             seriesLabel={storyboard.seriesLabel}
             source={scene.source}
+            sceneIndex={index}
+            totalScenes={storyboard.scenes.length}
           >
             {renderScene(scene, isShort)}
           </SceneWrapper>

@@ -1,5 +1,5 @@
 import React from 'react';
-import { spring, useCurrentFrame, useVideoConfig } from 'remotion';
+import { interpolate, spring, useCurrentFrame, useVideoConfig } from 'remotion';
 import { ACCENT_MAP, COLORS, FONTS, SPRINGS } from '../theme/tokens';
 import type { Scene } from '../schemas/storyboard';
 
@@ -21,7 +21,13 @@ export const PhoneMockup: React.FC<PhoneProps> = ({
   const soft = ACCENT_MAP[accent].soft;
 
   const phoneEnter = spring({ frame, fps, config: SPRINGS.crisp });
-  const alertEnter = spring({ frame: frame - 18, fps, config: SPRINGS.punch });
+  const alertEnter = spring({ frame: frame - 16, fps, config: SPRINGS.punch });
+  const tapPulse = interpolate(frame % 36, [0, 36], [0.9, 2.1]);
+  const tapOpacity = interpolate(frame % 36, [0, 18, 36], [0.85, 0.35, 0]);
+  const lineGrow = interpolate(frame, [14, 30], [0, 1], {
+    extrapolateLeft: 'clamp',
+    extrapolateRight: 'clamp',
+  });
 
   return (
     <div
@@ -30,39 +36,71 @@ export const PhoneMockup: React.FC<PhoneProps> = ({
         flexDirection: isShort ? 'column' : 'row',
         alignItems: 'center',
         justifyContent: 'center',
-        gap: isShort ? 36 : 72,
+        gap: isShort ? 18 : 68,
         width: '100%',
         maxWidth: 1180,
       }}
     >
-      {/* Phone chassis */}
+      {/* Realistic dark-mode smartphone chassis */}
       <div
         style={{
-          width: isShort ? 460 : 380,
-          height: isShort ? 760 : 650,
-          borderRadius: 52,
-          backgroundColor: '#0F172A',
-          border: '6px solid #334155',
-          boxShadow: `0 30px 90px rgba(0,0,0,0.72), 0 0 60px ${soft}`,
-          padding: '28px 26px',
+          width: isShort ? 470 : 390,
+          height: isShort ? 780 : 660,
+          borderRadius: 56,
+          background: 'linear-gradient(165deg, #172033 0%, #0C1220 55%, #070B14 100%)',
+          border: '6px solid #3B4961',
+          boxShadow: `0 34px 100px rgba(0,0,0,0.78), 0 0 70px ${soft}, inset 0 1px 1px rgba(255,255,255,0.16)`,
+          padding: '22px 26px 28px 26px',
           display: 'flex',
           flexDirection: 'column',
           justifyContent: 'space-between',
-          transform: `translateY(${(1 - phoneEnter) * 50}px) scale(${0.92 + phoneEnter * 0.08})`,
+          transform: `translateY(${(1 - phoneEnter) * 44}px) scale(${0.93 + phoneEnter * 0.07})`,
           opacity: phoneEnter,
           position: 'relative',
         }}
       >
-        {/* Notch */}
+        {/* Top status bar + Dynamic Island */}
         <div
           style={{
-            width: 120,
-            height: 22,
-            borderRadius: 99,
-            backgroundColor: '#020617',
-            margin: '0 auto 12px auto',
+            display: 'flex',
+            alignItems: 'center',
+            justifyContent: 'space-between',
+            padding: '0 8px',
+            marginBottom: 8,
+            fontFamily: FONTS.sans,
+            fontSize: 16,
+            fontWeight: 700,
+            color: COLORS.textMuted,
           }}
-        />
+        >
+          <span>9:41</span>
+          <div
+            style={{
+              width: 116,
+              height: 24,
+              borderRadius: 99,
+              backgroundColor: '#020617',
+              border: '1px solid rgba(255,255,255,0.08)',
+            }}
+          />
+          <div style={{ display: 'flex', alignItems: 'center', gap: 5 }}>
+            <div style={{ width: 4, height: 8, backgroundColor: COLORS.textMuted, borderRadius: 2 }} />
+            <div style={{ width: 4, height: 11, backgroundColor: COLORS.textMuted, borderRadius: 2 }} />
+            <div style={{ width: 4, height: 14, backgroundColor: COLORS.text, borderRadius: 2 }} />
+            <div
+              style={{
+                width: 22,
+                height: 11,
+                borderRadius: 3,
+                border: `1.5px solid ${COLORS.textMuted}`,
+                marginLeft: 4,
+                padding: 1.5,
+              }}
+            >
+              <div style={{ width: '78%', height: '100%', backgroundColor: COLORS.green, borderRadius: 1 }} />
+            </div>
+          </div>
+        </div>
 
         <div
           style={{
@@ -90,14 +128,15 @@ export const PhoneMockup: React.FC<PhoneProps> = ({
           {badge && (
             <div
               style={{
-                padding: '8px 20px',
+                padding: '9px 22px',
                 borderRadius: 99,
                 backgroundColor: soft,
                 border: `1.5px solid ${color}`,
                 color,
                 fontFamily: FONTS.mono,
-                fontSize: 20,
+                fontSize: 19,
                 fontWeight: 700,
+                boxShadow: `0 0 22px ${soft}`,
               }}
             >
               {badge}
@@ -120,9 +159,10 @@ export const PhoneMockup: React.FC<PhoneProps> = ({
             <div
               style={{
                 fontFamily: FONTS.sans,
-                fontSize: isShort ? 64 : 54,
+                fontSize: isShort ? 66 : 56,
                 fontWeight: 800,
                 color,
+                textShadow: `0 0 32px ${soft}`,
               }}
             >
               {priceTag}
@@ -135,7 +175,11 @@ export const PhoneMockup: React.FC<PhoneProps> = ({
                 fontFamily: FONTS.sans,
                 fontSize: 21,
                 color: COLORS.textMuted,
-                lineHeight: 1.35,
+                lineHeight: 1.38,
+                padding: '8px 14px',
+                borderRadius: 10,
+                border: `1px dashed rgba(239,68,68,0.45)`,
+                backgroundColor: 'rgba(239,68,68,0.06)',
               }}
             >
               {subline}
@@ -143,35 +187,80 @@ export const PhoneMockup: React.FC<PhoneProps> = ({
           )}
         </div>
 
-        {/* Fake CTA button */}
-        <div
-          style={{
-            width: '100%',
-            padding: '18px 0',
-            borderRadius: 18,
-            backgroundColor: color,
-            color: '#0B0F19',
-            textAlign: 'center',
-            fontFamily: FONTS.sans,
-            fontSize: 24,
-            fontWeight: 800,
-            letterSpacing: 0.5,
-          }}
-        >
-          CONTINUE
+        {/* Fake CTA button with animated pulsing tap ring */}
+        <div style={{ position: 'relative', width: '100%' }}>
+          <div
+            style={{
+              width: '100%',
+              padding: '19px 0',
+              borderRadius: 18,
+              background: `linear-gradient(135deg, ${color}, #DC2626)`,
+              color: '#FFFFFF',
+              textAlign: 'center',
+              fontFamily: FONTS.sans,
+              fontSize: 24,
+              fontWeight: 800,
+              letterSpacing: 1,
+              boxShadow: `0 10px 28px ${soft}`,
+            }}
+          >
+            CONTINUE
+          </div>
+          {/* Pulsing finger-tap indicator */}
+          <div
+            style={{
+              position: 'absolute',
+              right: 48,
+              top: '50%',
+              width: 34,
+              height: 34,
+              borderRadius: '50%',
+              border: '3px solid #FFFFFF',
+              transform: `translateY(-50%) scale(${tapPulse})`,
+              opacity: tapOpacity,
+              pointerEvents: 'none',
+            }}
+          />
+          <div
+            style={{
+              position: 'absolute',
+              right: 56,
+              top: '50%',
+              width: 18,
+              height: 18,
+              borderRadius: '50%',
+              backgroundColor: 'rgba(255,255,255,0.85)',
+              transform: 'translateY(-50%)',
+              boxShadow: '0 0 12px rgba(255,255,255,0.8)',
+              pointerEvents: 'none',
+            }}
+          />
         </div>
       </div>
+
+      {/* Connecting callout beam on Short vertical layout */}
+      {isShort && alertText && (
+        <div
+          style={{
+            width: 3,
+            height: 38 * lineGrow,
+            background: `linear-gradient(180deg, ${color}, transparent)`,
+            boxShadow: `0 0 12px ${color}`,
+          }}
+        />
+      )}
 
       {/* Floating side callout */}
       {alertText && (
         <div
           style={{
-            maxWidth: isShort ? 760 : 500,
+            maxWidth: isShort ? 780 : 500,
             padding: '28px 34px',
             borderRadius: 20,
-            backgroundColor: 'rgba(17,24,39,0.92)',
+            backgroundColor: 'rgba(15,23,42,0.92)',
+            border: `1px solid rgba(239,68,68,0.28)`,
             borderLeft: `6px solid ${color}`,
-            boxShadow: '0 20px 60px rgba(0,0,0,0.6)',
+            boxShadow: `0 22px 64px rgba(0,0,0,0.68), 0 0 40px ${soft}`,
             transform: `scale(${alertEnter})`,
             opacity: alertEnter,
           }}
@@ -181,18 +270,19 @@ export const PhoneMockup: React.FC<PhoneProps> = ({
               fontFamily: FONTS.mono,
               fontSize: 18,
               color,
-              letterSpacing: 2,
-              marginBottom: 8,
+              letterSpacing: 2.5,
+              marginBottom: 10,
+              fontWeight: 700,
             }}
           >
-            DARK PATTERN DETECTED
+            ⚠ DARK PATTERN DETECTED
           </div>
           <div
             style={{
               fontFamily: FONTS.sans,
-              fontSize: isShort ? 32 : 34,
+              fontSize: isShort ? 33 : 34,
               fontWeight: 600,
-              lineHeight: 1.3,
+              lineHeight: 1.32,
               color: COLORS.text,
             }}
           >

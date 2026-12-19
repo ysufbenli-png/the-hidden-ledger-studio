@@ -1,6 +1,6 @@
-import React from 'react';
-import { useCurrentFrame, useVideoConfig } from 'remotion';
-import { COLORS, FONTS } from '../theme/tokens';
+import React, { useMemo } from 'react';
+import { spring, useCurrentFrame, useVideoConfig } from 'remotion';
+import { COLORS, FONTS, SPRINGS } from '../theme/tokens';
 import type { WordTimestamp } from '../schemas/storyboard';
 
 interface CaptionsProps {
@@ -8,24 +8,69 @@ interface CaptionsProps {
   isShort: boolean;
 }
 
+const END_PUNCT = /[.!?—:;]$/;
+
+/**
+ * Group words into natural broadcast phrases so sentences never bleed awkwardly
+ * (e.g. prevents "$519 a year. Your" inside the same caption card).
+ */
+function buildPhrases(words: WordTimestamp[], maxWords: number): { words: WordTimestamp[]; start: number; end: number }[] {
+  const phrases: { words: WordTimestamp[]; start: number; end: number }[] = [];
+  let bucket: WordTimestamp[] = [];
+
+  for (let i = 0; i < words.length; i++) {
+    const w = words[i];
+    bucket.push(w);
+    const hitPunct = END_PUNCT.test(w.word.trim());
+    const nextGap = i < words.length - 1 ? words[i + 1].start - w.end : 0;
+    const hitPause = nextGap > 0.35;
+
+    if (bucket.length >= maxWords || hitPunct || hitPause) {
+      phrases.push({
+        words: bucket,
+        start: bucket[0].start,
+        end: bucket[bucket.length - 1].end,
+      });
+      bucket = [];
+    }
+  }
+
+  if (bucket.length > 0) {
+    phrases.push({
+      words: bucket,
+      start: bucket[0].start,
+      end: bucket[bucket.length - 1].end,
+    });
+  }
+
+  return phrases;
+}
+
 export const WordSyncedCaptions: React.FC<CaptionsProps> = ({ words, isShort }) => {
   const frame = useCurrentFrame();
   const { fps } = useVideoConfig();
-  if (!words || words.length === 0) return null;
+
+  const phrases = useMemo(() => {
+    if (!words || words.length === 0) return [];
+    return buildPhrases(words, isShort ? 4 : 7);
+  }, [words, isShort]);
+
+  if (phrases.length === 0) return null;
 
   const currentTime = frame / fps;
-  const activeIdx = words.findIndex((w) => currentTime >= w.start && currentTime <= w.end + 0.12);
-  if (activeIdx === -1) return null;
+  const activePhrase = phrases.find(
+    (p) => currentTime >= p.start - 0.04 && currentTime <= p.end + 0.22
+  );
+  if (!activePhrase) return null;
 
-  const groupSize = isShort ? 4 : 7;
-  const chunkStart = Math.floor(activeIdx / groupSize) * groupSize;
-  const chunk = words.slice(chunkStart, chunkStart + groupSize);
+  const phraseFrame = Math.max(0, Math.round((currentTime - activePhrase.start) * fps));
+  const pillEnter = spring({ frame: phraseFrame, fps, config: SPRINGS.punch });
 
   return (
     <div
       style={{
         position: 'absolute',
-        bottom: isShort ? 175 : 58,
+        bottom: isShort ? 168 : 54,
         left: isShort ? 48 : 120,
         right: isShort ? 48 : 120,
         display: 'flex',
@@ -36,32 +81,34 @@ export const WordSyncedCaptions: React.FC<CaptionsProps> = ({ words, isShort }) 
     >
       <div
         style={{
-          padding: isShort ? '16px 28px' : '12px 26px',
-          borderRadius: 16,
-          backgroundColor: 'rgba(6, 9, 17, 0.84)',
-          border: `1px solid ${COLORS.border}`,
-          backdropFilter: 'blur(8px)',
+          padding: isShort ? '16px 30px' : '12px 26px',
+          borderRadius: 18,
+          backgroundColor: 'rgba(5, 8, 16, 0.88)',
+          border: `1.5px solid rgba(248, 250, 252, 0.14)`,
+          boxShadow: '0 14px 44px rgba(0,0,0,0.68)',
           display: 'flex',
           flexWrap: 'wrap',
           justifyContent: 'center',
+          alignItems: 'center',
           gap: isShort ? '8px 14px' : '6px 12px',
-          boxShadow: '0 12px 40px rgba(0,0,0,0.55)',
+          transform: `translateY(${(1 - pillEnter) * 8}px) scale(${0.96 + pillEnter * 0.04})`,
         }}
       >
-        {chunk.map((w, i) => {
-          const globalIdx = chunkStart + i;
-          const isCurrent = globalIdx === activeIdx;
+        {activePhrase.words.map((w, i) => {
+          const isCurrent = currentTime >= w.start - 0.03 && currentTime <= w.end + 0.08;
+          const isPast = currentTime > w.end + 0.08;
           return (
             <span
-              key={`${w.start}-${globalIdx}`}
+              key={`${w.start}-${i}`}
               style={{
                 fontFamily: FONTS.sans,
-                fontSize: isShort ? 44 : 30,
+                fontSize: isShort ? 46 : 30,
                 fontWeight: isCurrent ? 800 : 600,
-                color: isCurrent ? COLORS.gold : COLORS.text,
-                transform: isCurrent ? 'scale(1.06)' : 'scale(1)',
+                color: isCurrent ? COLORS.goldLight : isPast ? COLORS.text : 'rgba(248,250,252,0.62)',
+                transform: isCurrent ? 'scale(1.09)' : 'scale(1)',
                 display: 'inline-block',
-                textShadow: isCurrent ? `0 0 18px ${COLORS.goldSoft}` : undefined,
+                textShadow: isCurrent ? `0 0 22px rgba(245,158,11,0.65)` : undefined,
+                padding: isCurrent ? '0 3px' : 0,
               }}
             >
               {w.word}
