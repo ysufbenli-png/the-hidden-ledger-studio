@@ -8,7 +8,7 @@
   "ttsRate": "+4%",
   "ttsPitch": "-2Hz",
   "showCaptions": true,
-  "seriesLabel": "THE HIDDEN LEDGER",
+  "seriesLabel": "OFF-SCRIPT",
   "scenes": [
     {
       "id": "hook",
@@ -74,8 +74,8 @@
       "type": "hook-title",
       "kicker": "FINAL VERDICT",
       "headline": "Language Is the Best Shield",
-      "subheadline": "Follow The Hidden Ledger daily.",
-      "narration": "Follow The Hidden Ledger so polite words never fool you again.",
+      "subheadline": "Follow Off-Script daily.",
+      "narration": "Follow Off-Script so polite words never fool you again.",
       "durationSec": 4.4,
       "accent": "gold",
       "sfx": "sub-boom"

@@ -8,7 +8,7 @@
   "ttsRate": "+4%",
   "ttsPitch": "-2Hz",
   "showCaptions": true,
-  "seriesLabel": "THE HIDDEN LEDGER",
+  "seriesLabel": "OFF-SCRIPT",
   "scenes": [
     {
       "id": "hook",
@@ -74,7 +74,7 @@
       "type": "hook-title",
       "kicker": "BOARDING COMPLETE",
       "headline": "Comment Your Airline Fee Horror Story",
-      "subheadline": "Follow The Hidden Ledger for more.",
+      "subheadline": "Follow Off-Script for more.",
       "narration": "Which fee hit you hardest? Drop it in the comments below.",
       "durationSec": 4.2,
       "accent": "gold",

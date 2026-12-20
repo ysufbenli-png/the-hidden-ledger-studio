@@ -8,7 +8,7 @@
   "ttsRate": "+4%",
   "ttsPitch": "-2Hz",
   "showCaptions": true,
-  "seriesLabel": "THE HIDDEN LEDGER",
+  "seriesLabel": "OFF-SCRIPT",
   "scenes": [
     {
       "id": "hook",
@@ -74,7 +74,7 @@
       "type": "hook-title",
       "kicker": "QUIZ COMPLETE",
       "headline": "Add Your Worst Job Posting Line",
-      "subheadline": "Follow The Hidden Ledger daily.",
+      "subheadline": "Follow Off-Script daily.",
       "narration": "Add the funniest lie from a job posting in the comments below.",
       "durationSec": 4.4,
       "accent": "gold",

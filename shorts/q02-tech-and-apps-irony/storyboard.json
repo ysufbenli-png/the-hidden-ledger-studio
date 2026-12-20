@@ -8,7 +8,7 @@
   "ttsRate": "+4%",
   "ttsPitch": "-2Hz",
   "showCaptions": true,
-  "seriesLabel": "THE HIDDEN LEDGER",
+  "seriesLabel": "OFF-SCRIPT",
   "scenes": [
     {
       "id": "hook",
@@ -74,7 +74,7 @@
       "type": "hook-title",
       "kicker": "SCORE CHECK",
       "headline": "What Did Big Tech Rename Next?",
-      "subheadline": "Follow The Hidden Ledger daily.",
+      "subheadline": "Follow Off-Script daily.",
       "narration": "Got three out of three? Tell me what Big Tech should rename next.",
       "durationSec": 4.4,
       "accent": "gold",

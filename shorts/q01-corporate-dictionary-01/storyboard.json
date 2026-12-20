@@ -8,7 +8,7 @@
   "ttsRate": "+4%",
   "ttsPitch": "-2Hz",
   "showCaptions": true,
-  "seriesLabel": "THE HIDDEN LEDGER",
+  "seriesLabel": "OFF-SCRIPT",
   "scenes": [
     {
       "id": "hook",
@@ -74,7 +74,7 @@
       "type": "hook-title",
       "kicker": "YOUR SCORE?",
       "headline": "Drop Your Own Word Below",
-      "subheadline": "Follow The Hidden Ledger for Volume 2.",
+      "subheadline": "Follow Off-Script for Volume 2.",
       "narration": "How many did you get right? Drop your own corporate translation in the comments.",
       "durationSec": 4.6,
       "accent": "gold",
