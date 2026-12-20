@@ -19,7 +19,6 @@ export const PassaparolaWheel: React.FC<WheelSceneProps> = ({
   guessedAnswer,
   correctAnswer,
   outcome,
-  category = 'PASSAPAROLA',
   countdownSec = 1.8,
   setupDurSec,
   isShort,
@@ -374,72 +373,57 @@ export const PassaparolaWheel: React.FC<WheelSceneProps> = ({
     </div>
   );
 
-  // Render helper for Score & Category Bar
+  // Render helper for compact centered Live Score Pill (no category text clutter)
   const renderScoreBar = () => (
     <div
       style={{
         display: 'flex',
         alignItems: 'center',
-        justifyContent: 'space-between',
-        gap: 18,
-        width: isShort ? 952 : '100%',
-        padding: isShort ? '10px 22px' : '12px 26px',
+        justifyContent: 'center',
+        gap: 16,
+        width: 'auto',
+        padding: '10px 20px',
         borderRadius: 999,
         backgroundColor: 'rgba(30, 27, 75, 0.72)',
         border: '3px solid rgba(255,255,255,0.65)',
         boxShadow: '0 10px 24px rgba(30,27,75,0.28)',
       }}
     >
-      <span
+      <div
         style={{
+          display: 'flex',
+          alignItems: 'center',
+          gap: 8,
+          padding: '6px 20px',
+          borderRadius: 999,
+          backgroundColor: '#22C55E',
+          border: '2px solid #FFFFFF',
+          color: '#FFFFFF',
           fontFamily: FONTS.display,
-          fontSize: isShort ? 26 : 24,
+          fontSize: isShort ? 30 : 26,
           fontWeight: 700,
-          letterSpacing: 2,
-          color: '#FDE047',
-          textTransform: 'uppercase',
         }}
       >
-        {category}
-      </span>
-
-      <div style={{ display: 'flex', alignItems: 'center', gap: 14 }}>
-        <div
-          style={{
-            display: 'flex',
-            alignItems: 'center',
-            gap: 8,
-            padding: '4px 16px',
-            borderRadius: 999,
-            backgroundColor: '#22C55E',
-            border: '2px solid #FFFFFF',
-            color: '#FFFFFF',
-            fontFamily: FONTS.display,
-            fontSize: isShort ? 26 : 24,
-            fontWeight: 700,
-          }}
-        >
-          <span>✓</span>
-          <span>{greenCount}</span>
-        </div>
-        <div
-          style={{
-            display: 'flex',
-            alignItems: 'center',
-            gap: 8,
-            padding: '4px 16px',
-            borderRadius: 999,
-            backgroundColor: '#EF4444',
-            border: '2px solid #FFFFFF',
-            color: '#FFFFFF',
-            fontFamily: FONTS.display,
-            fontSize: isShort ? 26 : 24,
-            fontWeight: 700,
-          }}
-        >
-          <span>✗</span>
-          <span>{redCount}</span>
-        </div>
+        <span>✓</span>
+        <span>{greenCount}</span>
+      </div>
+      <div
+        style={{
+          display: 'flex',
+          alignItems: 'center',
+          gap: 8,
+          padding: '6px 20px',
+          borderRadius: 999,
+          backgroundColor: '#EF4444',
+          border: '2px solid #FFFFFF',
+          color: '#FFFFFF',
+          fontFamily: FONTS.display,
+          fontSize: isShort ? 30 : 26,
+          fontWeight: 700,
+        }}
+      >
+        <span>✗</span>
+        <span>{redCount}</span>
       </div>
     </div>
   );
@@ -558,11 +542,21 @@ export const PassaparolaWheel: React.FC<WheelSceneProps> = ({
               fontFamily: FONTS.display,
               fontSize: isShort ? 34 : 36,
               fontWeight: 700,
-              textDecoration: 'line-through',
-              textDecorationThickness: 4,
+              display: 'flex',
+              alignItems: 'center',
+              justifyContent: 'center',
+              gap: 12,
             }}
           >
-            ✗  {guessedAnswer}
+            <span>✗</span>
+            <span
+              style={{
+                textDecoration: 'line-through',
+                textDecorationThickness: 4,
+              }}
+            >
+              {guessedAnswer}
+            </span>
           </div>
           <div
             style={{
@@ -593,11 +587,11 @@ export const PassaparolaWheel: React.FC<WheelSceneProps> = ({
           height: 1920,
         }}
       >
-        {/* Top Score & Category Pill */}
+        {/* Top Compact Score Pill */}
         <div
           style={{
             position: 'absolute',
-            top: 126,
+            top: 66,
             left: 64,
             right: 64,
             display: 'flex',
@@ -611,7 +605,7 @@ export const PassaparolaWheel: React.FC<WheelSceneProps> = ({
         <div
           style={{
             position: 'absolute',
-            top: 562 - wheelBox / 2,
+            top: 520 - wheelBox / 2,
             left: 540 - wheelBox / 2,
           }}
         >
@@ -622,7 +616,7 @@ export const PassaparolaWheel: React.FC<WheelSceneProps> = ({
         <div
           style={{
             position: 'absolute',
-            top: 948,
+            top: 912,
             left: 64,
             right: 64,
             display: 'flex',

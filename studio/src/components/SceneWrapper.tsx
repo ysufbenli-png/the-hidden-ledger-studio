@@ -82,55 +82,20 @@ export const SceneWrapper: React.FC<SceneWrapperProps> = ({
         />
       )}
 
-      {/* Top brand bar */}
-      <div
-        style={{
-          position: 'absolute',
-          top: isShort ? 44 : 34,
-          left: safe.horizontal,
-          right: safe.horizontal,
-          display: 'flex',
-          alignItems: 'center',
-          justifyContent: 'space-between',
-          zIndex: 20,
-        }}
-      >
-        {isFun ? (
-          <div
-            style={{
-              display: 'flex',
-              alignItems: 'center',
-              gap: 12,
-              padding: isShort ? '10px 22px' : '8px 18px',
-              borderRadius: 999,
-              backgroundColor: 'rgba(255,255,255,0.16)',
-              border: '2px solid rgba(255,255,255,0.65)',
-              boxShadow: '0 6px 20px rgba(30,27,75,0.22)',
-            }}
-          >
-            <div
-              style={{
-                width: 14,
-                height: 14,
-                borderRadius: '50%',
-                backgroundColor: '#FDE047',
-                boxShadow: '0 0 12px #FDE047',
-              }}
-            />
-            <span
-              style={{
-                fontFamily: FONTS.display,
-                fontSize: isShort ? 26 : 20,
-                fontWeight: 700,
-                letterSpacing: 3,
-                color: '#FFFFFF',
-                textTransform: 'uppercase',
-              }}
-            >
-              {seriesLabel}
-            </span>
-          </div>
-        ) : (
+      {/* Top brand bar (omitted for fun-gameshow for a clean, distraction-free TV stage) */}
+      {!isFun && (
+        <div
+          style={{
+            position: 'absolute',
+            top: isShort ? 44 : 34,
+            left: safe.horizontal,
+            right: safe.horizontal,
+            display: 'flex',
+            alignItems: 'center',
+            justifyContent: 'space-between',
+            zIndex: 20,
+          }}
+        >
           <div style={{ display: 'flex', alignItems: 'center', gap: 12 }}>
             <div
               style={{
@@ -154,17 +119,15 @@ export const SceneWrapper: React.FC<SceneWrapperProps> = ({
               {seriesLabel}
             </span>
           </div>
-        )}
 
-        {isShort && (
-          <div
-            style={{
-              display: 'flex',
-              alignItems: 'center',
-              gap: 14,
-            }}
-          >
-            {!isFun && (
+          {isShort && (
+            <div
+              style={{
+                display: 'flex',
+                alignItems: 'center',
+                gap: 14,
+              }}
+            >
               <div
                 style={{
                   height: 2,
@@ -172,26 +135,25 @@ export const SceneWrapper: React.FC<SceneWrapperProps> = ({
                   background: `linear-gradient(90deg, transparent, ${COLORS.gold})`,
                 }}
               />
-            )}
-            <span
-              style={{
-                fontFamily: isFun ? FONTS.display : FONTS.mono,
-                fontSize: isFun ? 22 : 20,
-                fontWeight: 700,
-                color: isFun ? '#1E1B4B' : COLORS.gold,
-                letterSpacing: 1.5,
-                padding: isFun ? '6px 16px' : '4px 12px',
-                borderRadius: 999,
-                border: isFun ? '2px solid #FFFFFF' : `1px solid ${COLORS.borderGold}`,
-                backgroundColor: isFun ? '#FDE047' : 'rgba(11,15,25,0.65)',
-                boxShadow: isFun ? '0 4px 14px rgba(30,27,75,0.25)' : undefined,
-              }}
-            >
-              {counterLabel}
-            </span>
-          </div>
-        )}
-      </div>
+              <span
+                style={{
+                  fontFamily: FONTS.mono,
+                  fontSize: 20,
+                  fontWeight: 700,
+                  color: COLORS.gold,
+                  letterSpacing: 1.5,
+                  padding: '4px 12px',
+                  borderRadius: 999,
+                  border: `1px solid ${COLORS.borderGold}`,
+                  backgroundColor: 'rgba(11,15,25,0.65)',
+                }}
+              >
+                {counterLabel}
+              </span>
+            </div>
+          )}
+        </div>
+      )}
 
       {/* Main content with continuous cinema camera drift */}
       <AbsoluteFill
