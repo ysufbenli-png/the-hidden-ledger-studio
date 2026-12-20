@@ -188,11 +188,21 @@ def main() -> None:
 
         reveal_text = scene.get("narrationPunchline") or scene.get("narrationReveal")
         if (
-            scene.get("type") in ("ironic-quiz", "kelime-oyunu", "missing-vowels", "lingo-word", "passaparola-wheel")
+            scene.get("type")
+            in (
+                "ironic-quiz",
+                "kelime-oyunu",
+                "missing-vowels",
+                "lingo-word",
+                "passaparola-wheel",
+                "deal-or-trap",
+                "split-or-steal",
+                "press-one-button",
+            )
             and scene.get("narrationSetup")
             and reveal_text
         ):
-            if scene.get("type") == "passaparola-wheel":
+            if scene.get("type") in ("passaparola-wheel", "deal-or-trap", "split-or-steal", "press-one-button"):
                 default_cd = 1.8
             elif scene.get("type") == "ironic-quiz":
                 default_cd = 2.2

@@ -1,0 +1,131 @@
+{
+  "id": "nq01-deal-or-trap-01",
+  "title": "You Picked Box #4... Deal or NO Deal? ($1,000,000!) #shorts",
+  "format": "short",
+  "fps": 30,
+  "voice": "am_michael",
+  "edgeVoice": "en-US-GuyNeural",
+  "ttsRate": "+8%",
+  "ttsPitch": "+4Hz",
+  "bgmStyle": "fun-gameshow",
+  "showCaptions": true,
+  "seriesLabel": "OFFSCRIPT",
+  "scenes": [
+    {
+      "id": "deal-open-1",
+      "type": "deal-or-trap",
+      "stage": "open-boxes",
+      "durationSec": 5.0,
+      "playerBox": 4,
+      "boxes": [
+        { "num": 1, "value": "$10", "opened": true, "isNewOpen": true },
+        { "num": 2, "value": "$500", "opened": false },
+        { "num": 3, "value": "$25K", "opened": false },
+        { "num": 4, "value": "$1M", "opened": false },
+        { "num": 5, "value": "$1", "opened": true, "isNewOpen": true },
+        { "num": 6, "value": "$100K", "opened": false }
+      ],
+      "ladder": [
+        { "value": "$1", "eliminated": true },
+        { "value": "$10", "eliminated": true },
+        { "value": "$500", "eliminated": false },
+        { "value": "$25K", "eliminated": false },
+        { "value": "$100K", "eliminated": false },
+        { "value": "$1M", "eliminated": false, "isTop": true }
+      ],
+      "headline": "You locked in Box #4!",
+      "subline": "Let's knock out the tiny prizes first.",
+      "countdownSec": 1.6,
+      "narrationSetup": "You picked Box four! Let's open two cases.",
+      "narrationReveal": "Boom! Ten bucks and one dollar are gone!",
+      "narration": "You picked Box four! Let's open two cases. Boom! Ten bucks and one dollar are gone!"
+    },
+    {
+      "id": "deal-open-2",
+      "type": "deal-or-trap",
+      "stage": "open-boxes",
+      "durationSec": 5.0,
+      "playerBox": 4,
+      "boxes": [
+        { "num": 1, "value": "$10", "opened": true },
+        { "num": 2, "value": "$500", "opened": true, "isNewOpen": true },
+        { "num": 3, "value": "$25K", "opened": true, "isNewOpen": true },
+        { "num": 4, "value": "$1M", "opened": false },
+        { "num": 5, "value": "$1", "opened": true },
+        { "num": 6, "value": "$100K", "opened": false }
+      ],
+      "ladder": [
+        { "value": "$1", "eliminated": true },
+        { "value": "$10", "eliminated": true },
+        { "value": "$500", "eliminated": true },
+        { "value": "$25K", "eliminated": true },
+        { "value": "$100K", "eliminated": false },
+        { "value": "$1M", "eliminated": false, "isTop": true }
+      ],
+      "headline": "Two boxes left!",
+      "subline": "$100K or $1 MILLION is inside YOUR box.",
+      "countdownSec": 1.6,
+      "narrationSetup": "Now let's wipe out two more!",
+      "narrationReveal": "Five hundred and twenty-five grand gone! One hundred K or a million is left!",
+      "narration": "Now let's wipe out two more! Five hundred and twenty-five grand gone! One hundred K or a million is left!"
+    },
+    {
+      "id": "deal-banker",
+      "type": "deal-or-trap",
+      "stage": "banker-offer",
+      "durationSec": 5.8,
+      "playerBox": 4,
+      "offerAmount": "$220,000",
+      "boxes": [
+        { "num": 1, "value": "$10", "opened": true },
+        { "num": 2, "value": "$500", "opened": true },
+        { "num": 3, "value": "$25K", "opened": true },
+        { "num": 4, "value": "$1M", "opened": false },
+        { "num": 5, "value": "$1", "opened": true },
+        { "num": 6, "value": "$100K", "opened": false }
+      ],
+      "ladder": [
+        { "value": "$1", "eliminated": true },
+        { "value": "$10", "eliminated": true },
+        { "value": "$500", "eliminated": true },
+        { "value": "$25K", "eliminated": true },
+        { "value": "$100K", "eliminated": false },
+        { "value": "$1M", "eliminated": false, "isTop": true }
+      ],
+      "headline": "Take the cash or risk it all?",
+      "countdownSec": 2.0,
+      "narrationSetup": "Hold on, the Banker is calling! Two hundred twenty thousand cash! Deal or no deal?",
+      "narrationReveal": "We said NO DEAL!",
+      "narration": "Hold on, the Banker is calling! Two hundred twenty thousand cash! Deal or no deal? We said NO DEAL!"
+    },
+    {
+      "id": "deal-final",
+      "type": "deal-or-trap",
+      "stage": "final-reveal",
+      "durationSec": 5.6,
+      "playerBox": 4,
+      "boxes": [
+        { "num": 1, "value": "$10", "opened": true },
+        { "num": 2, "value": "$500", "opened": true },
+        { "num": 3, "value": "$25K", "opened": true },
+        { "num": 4, "value": "$1M!", "opened": true, "isNewOpen": true },
+        { "num": 5, "value": "$1", "opened": true },
+        { "num": 6, "value": "$100K", "opened": true }
+      ],
+      "ladder": [
+        { "value": "$1", "eliminated": true },
+        { "value": "$10", "eliminated": true },
+        { "value": "$500", "eliminated": true },
+        { "value": "$25K", "eliminated": true },
+        { "value": "$100K", "eliminated": true },
+        { "value": "$1M", "eliminated": false, "isTop": true }
+      ],
+      "headline": "Box #4 had $1,000,000!",
+      "subline": "Would you have taken $220K? Comment below!",
+      "countdownSec": 1.8,
+      "narrationSetup": "Open Box four right now!",
+      "narrationReveal": "One million dollars! Would you have taken the deal? Comment below!",
+      "narration": "Open Box four right now! One million dollars! Would you have taken the deal? Comment below!"
+    }
+  ]
+}

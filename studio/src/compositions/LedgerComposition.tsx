@@ -16,7 +16,17 @@ import { KelimeOyunuCard } from '../components/KelimeOyunuCard';
 import { MissingVowelsCard } from '../components/MissingVowelsCard';
 import { LingoWordCard } from '../components/LingoWordCard';
 import { PassaparolaWheel } from '../components/PassaparolaWheel';
+import { DealOrTrapCard } from '../components/DealOrTrapCard';
+import { SplitOrStealCard } from '../components/SplitOrStealCard';
+import { PressOneButtonCard } from '../components/PressOneButtonCard';
 import { WordSyncedCaptions } from '../components/WordSyncedCaptions';
+
+const SEAMLESS_STAGE_TYPES = new Set([
+  'passaparola-wheel',
+  'deal-or-trap',
+  'split-or-steal',
+  'press-one-button',
+]);
 
 function renderScene(
   scene: Scene,
@@ -57,6 +67,12 @@ function renderScene(
           computedPriorStates={computedPriorStates}
         />
       );
+    case 'deal-or-trap':
+      return <DealOrTrapCard {...scene} isShort={isShort} />;
+    case 'split-or-steal':
+      return <SplitOrStealCard {...scene} isShort={isShort} />;
+    case 'press-one-button':
+      return <PressOneButtonCard {...scene} isShort={isShort} />;
   }
 }
 
@@ -90,10 +106,10 @@ export const LedgerComposition: React.FC<{ storyboard: EpisodeStoryboard; isShor
       <FilmBackdrop isShort={isShort} bgmStyle={storyboard.bgmStyle} />
 
       {scheduled.map(({ scene, index, from, durationInFrames, priorStatesSnapshot }) => {
-        const isWheel = scene.type === 'passaparola-wheel';
-        const prevIsWheel = index > 0 && scheduled[index - 1].scene.type === 'passaparola-wheel';
-        const nextIsWheel =
-          index < scheduled.length - 1 && scheduled[index + 1].scene.type === 'passaparola-wheel';
+        const isSeamless = SEAMLESS_STAGE_TYPES.has(scene.type);
+        const prevIsSame = index > 0 && scheduled[index - 1].scene.type === scene.type;
+        const nextIsSame =
+          index < scheduled.length - 1 && scheduled[index + 1].scene.type === scene.type;
         return (
           <Sequence key={scene.id} from={from} durationInFrames={durationInFrames}>
             <SceneWrapper
@@ -104,9 +120,9 @@ export const LedgerComposition: React.FC<{ storyboard: EpisodeStoryboard; isShor
               sceneIndex={index}
               totalScenes={storyboard.scenes.length}
               bgmStyle={storyboard.bgmStyle}
-              noFadeIn={isWheel && prevIsWheel}
-              noFadeOut={isWheel && nextIsWheel}
-              staticCamera={isWheel}
+              noFadeIn={isSeamless && prevIsSame}
+              noFadeOut={isSeamless && nextIsSame}
+              staticCamera={isSeamless}
             >
               {renderScene(scene, isShort, storyboard.bgmStyle, priorStatesSnapshot)}
             </SceneWrapper>

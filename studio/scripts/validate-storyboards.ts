@@ -63,6 +63,9 @@ for (const file of files) {
     'missing-vowels',
     'lingo-word',
     'passaparola-wheel',
+    'deal-or-trap',
+    'split-or-steal',
+    'press-one-button',
   ]);
   const QUIZ_TYPES = new Set([
     'ironic-quiz',
@@ -70,6 +73,9 @@ for (const file of files) {
     'missing-vowels',
     'lingo-word',
     'passaparola-wheel',
+    'deal-or-trap',
+    'split-or-steal',
+    'press-one-button',
   ]);
 
   for (let i = 0; i < sb.scenes.length; i++) {

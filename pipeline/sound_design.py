@@ -316,6 +316,23 @@ def sfx_wrong_funny() -> np.ndarray:
     return (sig / peak * 0.68).astype(np.float32)
 
 
+def sfx_phone_ring() -> np.ndarray:
+    """Classic double-bell metallic Banker phone ring."""
+    dur = 0.92
+    n = int(dur * SR)
+    t = np.linspace(0, dur, n, endpoint=False, dtype=np.float32)
+    sig = np.zeros(n, dtype=np.float32)
+    for start, rdur in [(0.0, 0.36), (0.46, 0.40)]:
+        dt = np.maximum(0.0, t - start)
+        active = ((t >= start) & (t < start + rdur)).astype(np.float32)
+        tremolo = 0.55 + 0.45 * np.sin(2.0 * np.pi * 24.0 * dt)
+        bell = np.sin(2.0 * np.pi * 1560.0 * dt) + 0.6 * np.sin(2.0 * np.pi * 2340.0 * dt)
+        env = active * tremolo * np.clip(dt / 0.01, 0.0, 1.0) * np.exp(-dt * 2.2)
+        sig += bell * env
+    peak = float(np.max(np.abs(sig))) or 1.0
+    return (sig / peak * 0.62).astype(np.float32)
+
+
 def place(track: np.ndarray, clip: np.ndarray, start_sec: float, gain: float = 1.0) -> None:
     start_idx = max(0, int(round(start_sec * SR)))
     if start_idx >= len(track):
@@ -384,6 +401,48 @@ def main() -> None:
             for k in range(3):
                 place(sfx_track, sfx_tick(), cursor + setup_dur + (k * countdown_sec / 3.0), gain=0.85)
             place(sfx_track, sfx_fanfare(), cursor + setup_dur + countdown_sec, gain=0.80)
+        elif stype == "deal-or-trap":
+            stage = scene.get("stage", "open-boxes")
+            if stage == "banker-offer":
+                place(sfx_track, sfx_phone_ring(), cursor + 0.04, gain=0.80)
+            else:
+                place(sfx_track, sfx_pop(), cursor + 0.02, gain=0.76)
+            if scene.get("narrationSetup"):
+                setup_dur = float(scene.get("setupDurSec", scene_dur * 0.42))
+                countdown_sec = float(scene.get("countdownSec", 1.8))
+                for k in range(3):
+                    place(sfx_track, sfx_tick(), cursor + setup_dur + (k * countdown_sec / 3.0), gain=0.80)
+                reveal_t = cursor + setup_dur + countdown_sec
+                if stage == "final-reveal":
+                    place(sfx_track, sfx_fanfare(), reveal_t, gain=0.88)
+                    place(sfx_track, sfx_ding(), reveal_t + 0.14, gain=0.62)
+                else:
+                    place(sfx_track, sfx_tile_flip(), reveal_t, gain=0.82)
+            elif stage == "final-reveal":
+                place(sfx_track, sfx_fanfare(), cursor + 0.4, gain=0.86)
+        elif stype == "split-or-steal":
+            stage = scene.get("stage", "promise")
+            place(sfx_track, sfx_pop(), cursor + 0.02, gain=0.78)
+            if scene.get("narrationSetup"):
+                setup_dur = float(scene.get("setupDurSec", scene_dur * 0.44))
+                countdown_sec = float(scene.get("countdownSec", 1.8))
+                for k in range(3):
+                    place(sfx_track, sfx_tick(), cursor + setup_dur + (k * countdown_sec / 3.0), gain=0.84)
+                reveal_t = cursor + setup_dur + countdown_sec
+                if stage == "reveal-a":
+                    place(sfx_track, sfx_ding(), reveal_t, gain=0.84)
+                elif stage == "reveal-b":
+                    place(sfx_track, sfx_wrong_funny(), reveal_t, gain=0.88)
+                    place(sfx_track, sfx_sub_boom(), reveal_t, gain=0.78)
+        elif stype == "press-one-button":
+            place(sfx_track, sfx_pop(), cursor + 0.02, gain=0.80)
+            if scene.get("narrationSetup"):
+                setup_dur = float(scene.get("setupDurSec", scene_dur * 0.44))
+                countdown_sec = float(scene.get("countdownSec", 1.8))
+                for k in range(3):
+                    place(sfx_track, sfx_tick(), cursor + setup_dur + (k * countdown_sec / 3.0), gain=0.82)
+                reveal_t = cursor + setup_dur + countdown_sec
+                place(sfx_track, sfx_fanfare(), reveal_t, gain=0.80)
         elif stype == "passaparola-wheel":
             setup_dur = float(scene.get("setupDurSec", scene_dur * 0.42))
             countdown_sec = float(scene.get("countdownSec", 1.8))

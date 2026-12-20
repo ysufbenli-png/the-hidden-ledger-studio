@@ -1,0 +1,57 @@
+{
+  "id": "nq03-press-one-button-01",
+  "title": "Press Only ONE Button! (62% Picked Red!) #shorts",
+  "format": "short",
+  "fps": 30,
+  "voice": "am_michael",
+  "edgeVoice": "en-US-GuyNeural",
+  "ttsRate": "+8%",
+  "ttsPitch": "+4Hz",
+  "bgmStyle": "fun-gameshow",
+  "showCaptions": true,
+  "seriesLabel": "OFFSCRIPT",
+  "scenes": [
+    {
+      "id": "btn-r1",
+      "type": "press-one-button",
+      "roundLabel": "ROUND 1",
+      "durationSec": 6.5,
+      "redText": "INSTANT\n$50,000",
+      "blueText": "50% CHANCE AT\n$1,000,000",
+      "redPct": 62,
+      "bluePct": 38,
+      "countdownSec": 1.8,
+      "narrationSetup": "Round one! Guaranteed fifty grand, or a coin flip for one million?",
+      "narrationReveal": "Sixty-two percent played it safe!",
+      "narration": "Round one! Guaranteed fifty grand, or a coin flip for one million? Sixty-two percent played it safe!"
+    },
+    {
+      "id": "btn-r2",
+      "type": "press-one-button",
+      "roundLabel": "ROUND 2",
+      "durationSec": 6.5,
+      "redText": "NO WIFI\nFOR 1 YEAR",
+      "blueText": "NO MUSIC\nFOR 1 YEAR",
+      "redPct": 24,
+      "bluePct": 76,
+      "countdownSec": 1.8,
+      "narrationSetup": "Round two! Zero WiFi for a year, or zero music for a year?",
+      "narrationReveal": "Seventy-six percent gave up music! Brutal!",
+      "narration": "Round two! Zero WiFi for a year, or zero music for a year? Seventy-six percent gave up music! Brutal!"
+    },
+    {
+      "id": "btn-r3",
+      "type": "press-one-button",
+      "roundLabel": "FINAL ROUND",
+      "durationSec": 6.8,
+      "redText": "PAUSE\nTIME",
+      "blueText": "REWIND\n10 MINUTES",
+      "redPct": 41,
+      "bluePct": 59,
+      "countdownSec": 1.8,
+      "narrationSetup": "Final round! Pause time whenever, or rewind ten minutes? Pick one!",
+      "narrationReveal": "Fifty-nine percent picked rewind! Comment your three picks!",
+      "narration": "Final round! Pause time whenever, or rewind ten minutes? Pick one! Fifty-nine percent picked rewind! Comment your three picks!"
+    }
+  ]
+}

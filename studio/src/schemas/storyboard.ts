@@ -164,6 +164,70 @@ export const PassaparolaWheelSceneSchema = BaseSceneSchema.extend({
   setupDurSec: z.number().optional(),
 });
 
+export const DealOrTrapSceneSchema = BaseSceneSchema.extend({
+  type: z.literal('deal-or-trap'),
+  stage: z.enum(['open-boxes', 'banker-offer', 'final-reveal']),
+  playerBox: z.number().int().min(1).max(6).default(4),
+  boxes: z
+    .array(
+      z.object({
+        num: z.number().int(),
+        value: z.string(),
+        opened: z.boolean().default(false),
+        isNewOpen: z.boolean().optional(),
+      })
+    )
+    .length(6),
+  ladder: z
+    .array(
+      z.object({
+        value: z.string(),
+        eliminated: z.boolean().default(false),
+        isTop: z.boolean().optional(),
+      })
+    )
+    .min(4)
+    .max(8),
+  offerAmount: z.string().optional(),
+  headline: z.string().min(1),
+  subline: z.string().optional(),
+  narrationSetup: z.string().optional(),
+  narrationReveal: z.string().optional(),
+  countdownSec: z.number().min(1.0).max(4.5).default(2.0).optional(),
+  setupDurSec: z.number().optional(),
+});
+
+export const SplitOrStealSceneSchema = BaseSceneSchema.extend({
+  type: z.literal('split-or-steal'),
+  potAmount: z.string().default('$100,000'),
+  stage: z.enum(['promise', 'reveal-a', 'reveal-b']),
+  playerALabel: z.string().default('PLAYER A'),
+  playerBLabel: z.string().default('PLAYER B'),
+  choiceA: z.enum(['SPLIT', 'STEAL']),
+  choiceB: z.enum(['SPLIT', 'STEAL']),
+  payoutA: z.string().optional(),
+  payoutB: z.string().optional(),
+  headline: z.string().min(1),
+  subline: z.string().optional(),
+  narrationSetup: z.string().optional(),
+  narrationReveal: z.string().optional(),
+  countdownSec: z.number().min(1.0).max(4.5).default(1.8).optional(),
+  setupDurSec: z.number().optional(),
+});
+
+export const PressOneButtonSceneSchema = BaseSceneSchema.extend({
+  type: z.literal('press-one-button'),
+  roundLabel: z.string().optional(),
+  redText: z.string().min(1),
+  blueText: z.string().min(1),
+  redPct: z.number().int().min(1).max(99),
+  bluePct: z.number().int().min(1).max(99),
+  narrationSetup: z.string().optional(),
+  narrationReveal: z.string().optional(),
+  countdownSec: z.number().min(1.0).max(4.5).default(2.0).optional(),
+  setupDurSec: z.number().optional(),
+});
+
 export const SceneSchema = z.discriminatedUnion('type', [
   HookTitleSceneSchema,
   KineticStatSceneSchema,
@@ -178,6 +242,9 @@ export const SceneSchema = z.discriminatedUnion('type', [
   MissingVowelsSceneSchema,
   LingoWordSceneSchema,
   PassaparolaWheelSceneSchema,
+  DealOrTrapSceneSchema,
+  SplitOrStealSceneSchema,
+  PressOneButtonSceneSchema,
 ]);
 
 export const WordTimestampSchema = z.object({
