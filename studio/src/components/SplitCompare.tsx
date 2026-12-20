@@ -3,7 +3,10 @@ import { spring, useCurrentFrame, useVideoConfig } from 'remotion';
 import { COLORS, FONTS, SPRINGS } from '../theme/tokens';
 import type { Scene } from '../schemas/storyboard';
 
-type SplitProps = Extract<Scene, { type: 'split-compare' }> & { isShort: boolean };
+type SplitProps = Extract<Scene, { type: 'split-compare' }> & {
+  isShort: boolean;
+  visualTheme?: 'dark' | 'warm-editorial';
+};
 
 export const SplitCompare: React.FC<SplitProps> = ({
   title,
@@ -14,7 +17,9 @@ export const SplitCompare: React.FC<SplitProps> = ({
   rightValue,
   rightDetail,
   isShort,
+  visualTheme = 'dark',
 }) => {
+  const isWarm = visualTheme === 'warm-editorial';
   const frame = useCurrentFrame();
   const { fps } = useVideoConfig();
 
@@ -39,7 +44,7 @@ export const SplitCompare: React.FC<SplitProps> = ({
             fontFamily: FONTS.serif,
             fontSize: isShort ? 50 : 54,
             fontWeight: 800,
-            color: COLORS.text,
+            color: isWarm ? '#1E293B' : COLORS.text,
             textAlign: 'center',
           }}
         >
@@ -57,13 +62,16 @@ export const SplitCompare: React.FC<SplitProps> = ({
           alignItems: 'center',
         }}
       >
-        {/* Left illusion card */}
+        {/* Left card */}
         <div
           style={{
             padding: isShort ? '48px 40px' : '58px 46px',
             borderRadius: 26,
-            background: 'linear-gradient(160deg, rgba(30,41,59,0.82) 0%, rgba(15,23,42,0.88) 100%)',
-            border: `1.5px solid ${COLORS.border}`,
+            background: isWarm
+              ? '#FFFFFF'
+              : 'linear-gradient(160deg, rgba(30,41,59,0.82) 0%, rgba(15,23,42,0.88) 100%)',
+            border: isWarm ? '2px solid #D6CCC0' : `1.5px solid ${COLORS.border}`,
+            boxShadow: isWarm ? '0 16px 38px rgba(30,41,59,0.09)' : undefined,
             transform: `translateX(${(1 - leftIn) * -36}px)`,
             opacity: leftIn,
             textAlign: 'center',
@@ -73,10 +81,11 @@ export const SplitCompare: React.FC<SplitProps> = ({
             style={{
               fontFamily: FONTS.mono,
               fontSize: 22,
-              color: COLORS.textMuted,
+              color: isWarm ? '#64748B' : COLORS.textMuted,
               letterSpacing: 3,
               textTransform: 'uppercase',
               marginBottom: 14,
+              fontWeight: 700,
             }}
           >
             {leftTitle}
@@ -86,14 +95,14 @@ export const SplitCompare: React.FC<SplitProps> = ({
               fontFamily: FONTS.sans,
               fontSize: isShort ? 84 : 88,
               fontWeight: 800,
-              color: COLORS.textMuted,
+              color: isWarm ? '#1E293B' : COLORS.textMuted,
               marginBottom: 12,
             }}
           >
             {leftValue}
           </div>
           {leftDetail && (
-            <div style={{ fontFamily: FONTS.sans, fontSize: 26, color: COLORS.textDim }}>
+            <div style={{ fontFamily: FONTS.sans, fontSize: 26, color: isWarm ? '#475569' : COLORS.textDim }}>
               {leftDetail}
             </div>
           )}
@@ -109,9 +118,9 @@ export const SplitCompare: React.FC<SplitProps> = ({
             width: isShort ? 74 : 78,
             height: isShort ? 74 : 78,
             borderRadius: '50%',
-            backgroundColor: COLORS.bgDeep,
-            border: `2.5px solid ${COLORS.gold}`,
-            boxShadow: `0 0 32px rgba(245,158,11,0.55)`,
+            backgroundColor: isWarm ? '#1E293B' : COLORS.bgDeep,
+            border: `2.5px solid ${isWarm ? '#D97706' : COLORS.gold}`,
+            boxShadow: isWarm ? '0 10px 24px rgba(30,41,59,0.22)' : `0 0 32px rgba(245,158,11,0.55)`,
             display: 'flex',
             alignItems: 'center',
             justifyContent: 'center',
@@ -130,9 +139,13 @@ export const SplitCompare: React.FC<SplitProps> = ({
           style={{
             padding: isShort ? '48px 40px' : '58px 46px',
             borderRadius: 26,
-            background: 'linear-gradient(160deg, rgba(245,158,11,0.16) 0%, rgba(15,23,42,0.92) 100%)',
-            border: `2px solid ${COLORS.gold}`,
-            boxShadow: `0 0 60px rgba(245,158,11,0.28)`,
+            background: isWarm
+              ? '#FFFFFF'
+              : 'linear-gradient(160deg, rgba(245,158,11,0.16) 0%, rgba(15,23,42,0.92) 100%)',
+            border: `2.5px solid ${isWarm ? '#059669' : COLORS.gold}`,
+            boxShadow: isWarm
+              ? '0 20px 44px rgba(5,150,105,0.16)'
+              : `0 0 60px rgba(245,158,11,0.28)`,
             transform: `translateX(${(1 - rightIn) * 36}px) scale(${0.96 + rightIn * 0.04})`,
             opacity: rightIn,
             textAlign: 'center',
@@ -142,7 +155,7 @@ export const SplitCompare: React.FC<SplitProps> = ({
             style={{
               fontFamily: FONTS.mono,
               fontSize: 22,
-              color: COLORS.goldLight,
+              color: isWarm ? '#059669' : COLORS.goldLight,
               letterSpacing: 3,
               textTransform: 'uppercase',
               marginBottom: 14,
@@ -156,15 +169,15 @@ export const SplitCompare: React.FC<SplitProps> = ({
               fontFamily: FONTS.sans,
               fontSize: isShort ? 88 : 92,
               fontWeight: 800,
-              color: COLORS.gold,
-              textShadow: `0 0 32px rgba(245,158,11,0.45)`,
+              color: isWarm ? '#065F46' : COLORS.gold,
+              textShadow: isWarm ? undefined : `0 0 32px rgba(245,158,11,0.45)`,
               marginBottom: 12,
             }}
           >
             {rightValue}
           </div>
           {rightDetail && (
-            <div style={{ fontFamily: FONTS.sans, fontSize: 26, color: COLORS.text, fontWeight: 500 }}>
+            <div style={{ fontFamily: FONTS.sans, fontSize: 26, color: isWarm ? '#334155' : COLORS.text, fontWeight: 500 }}>
               {rightDetail}
             </div>
           )}

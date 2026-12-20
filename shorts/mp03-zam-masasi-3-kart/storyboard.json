@@ -1,0 +1,71 @@
+{
+  "id": "mp03-zam-masasi-3-kart",
+  "title": "Zam Masasındaki 3 Cümlenin Gerçek Anlamı #shorts",
+  "format": "short",
+  "language": "tr",
+  "visualTheme": "warm-editorial",
+  "fps": 30,
+  "voice": "am_michael",
+  "edgeVoice": "tr-TR-AhmetNeural",
+  "ttsRate": "+8%",
+  "ttsPitch": "-1Hz",
+  "bgmStyle": "documentary",
+  "showCaptions": true,
+  "seriesLabel": "MERAK PAYI",
+  "scenes": [
+    {
+      "id": "mp3-hook",
+      "type": "editorial-image",
+      "durationSec": 5.2,
+      "sfx": "sub-boom",
+      "imageFile": "assets/merak-ep01/flow_03_uc_kart.jpg",
+      "kicker": "ARALIK TİYATROSU",
+      "headline": "Zam masasındaki 3 klasik kart",
+      "subheadline": "Gerçek Türkçe çevirisi aşağıda.",
+      "zoomDirection": "in",
+      "narration": "Yıl sonu zam masasına oturduğunda duyacağın üç klasik cümlenin gerçek çevirisi!"
+    },
+    {
+      "id": "mp3-cards",
+      "type": "editorial-card-flip",
+      "durationSec": 12.0,
+      "sfx": "click",
+      "title": "Kurumsal Çeviri",
+      "cards": [
+        {
+          "label": "KART 01",
+          "frontText": "“Biz bir aileyiz.”",
+          "backText": "MESAİ ÜCRETSİZ",
+          "note": "Pazar akşamı bile çalış",
+          "accent": "red"
+        },
+        {
+          "label": "KART 02",
+          "frontText": "“Bütçe sıkışık.”",
+          "backText": "YENİ ALIMA AÇIK",
+          "note": "Sadece sana dar",
+          "accent": "gold"
+        },
+        {
+          "label": "KART 03",
+          "frontText": "“Sen ne beklersin?”",
+          "backText": "UCUZ KAPAN",
+          "note": "İlk rakamı söyleme",
+          "accent": "slate"
+        }
+      ],
+      "narration": "Biz bir aileyiz demek mesai ücretsiz demektir. Bütçe sıkışık demek yeni alıma açık demektir. Sen ne bekliyorsun demek ise ucuza kapatma tuzağıdır!"
+    },
+    {
+      "id": "mp3-cta",
+      "type": "hook-title",
+      "durationSec": 5.0,
+      "accent": "red",
+      "sfx": "click",
+      "kicker": "SIRA SENDE",
+      "headline": "En komik bahane hangisiydi?",
+      "subheadline": "Yorumlarda paylaş, tam bölüm kanalda!",
+      "narration": "Senin duyduğun en komik zam bahanesi neydi? Yorumlarda buluşalım!"
+    }
+  ]
+}

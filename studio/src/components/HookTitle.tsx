@@ -6,6 +6,7 @@ import type { Scene } from '../schemas/storyboard';
 type HookProps = Extract<Scene, { type: 'hook-title' }> & {
   isShort: boolean;
   bgmStyle?: 'documentary' | 'gameshow' | 'fun-gameshow';
+  visualTheme?: 'dark' | 'warm-editorial';
 };
 
 export const HookTitle: React.FC<HookProps> = ({
@@ -15,12 +16,14 @@ export const HookTitle: React.FC<HookProps> = ({
   accent = 'gold',
   isShort,
   bgmStyle = 'documentary',
+  visualTheme = 'dark',
 }) => {
   const frame = useCurrentFrame();
   const { fps } = useVideoConfig();
   const isFun = bgmStyle === 'fun-gameshow';
-  const color = ACCENT_MAP[accent].hex;
-  const soft = ACCENT_MAP[accent].soft;
+  const isWarm = visualTheme === 'warm-editorial' && !isFun;
+  const color = isWarm ? (accent === 'red' ? '#991B1B' : accent === 'green' ? '#065F46' : '#B45309') : ACCENT_MAP[accent].hex;
+  const soft = isWarm ? 'rgba(180,83,9,0.12)' : ACCENT_MAP[accent].soft;
 
   const badgeProgress = spring({ frame, fps, config: SPRINGS.punch });
   const titleProgress = spring({ frame: frame - 3, fps, config: SPRINGS.crisp });
@@ -217,10 +220,10 @@ export const HookTitle: React.FC<HookProps> = ({
           fontSize: isShort ? 88 : 96,
           fontWeight: 800,
           lineHeight: 1.05,
-          color: COLORS.text,
+          color: isWarm ? '#1E293B' : COLORS.text,
           transform: `translateY(${(1 - titleProgress) * 34}px)`,
           opacity: titleProgress,
-          textShadow: '0 14px 48px rgba(0,0,0,0.72)',
+          textShadow: isWarm ? undefined : '0 14px 48px rgba(0,0,0,0.72)',
           letterSpacing: -1,
         }}
       >
@@ -231,8 +234,10 @@ export const HookTitle: React.FC<HookProps> = ({
         style={{
           width: `${lineWidth * (isShort ? 0.62 : 0.4)}%`,
           height: 5,
-          background: `linear-gradient(90deg, transparent, ${color}, ${COLORS.goldLight}, ${color}, transparent)`,
-          boxShadow: `0 0 28px ${color}`,
+          background: isWarm
+            ? `linear-gradient(90deg, transparent, ${color}, #D97706, ${color}, transparent)`
+            : `linear-gradient(90deg, transparent, ${color}, ${COLORS.goldLight}, ${color}, transparent)`,
+          boxShadow: isWarm ? undefined : `0 0 28px ${color}`,
           borderRadius: 4,
         }}
       />
@@ -246,7 +251,7 @@ export const HookTitle: React.FC<HookProps> = ({
             fontSize: isShort ? 36 : 31,
             fontWeight: 500,
             lineHeight: 1.38,
-            color: COLORS.textMuted,
+            color: isWarm ? '#475569' : COLORS.textMuted,
             opacity: subOpacity,
           }}
         >

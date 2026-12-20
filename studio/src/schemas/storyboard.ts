@@ -237,6 +237,23 @@ export const EditorialImageSceneSchema = BaseSceneSchema.extend({
   zoomDirection: z.enum(['in', 'out']).default('in').optional(),
 });
 
+export const EditorialCardFlipSceneSchema = BaseSceneSchema.extend({
+  type: z.literal('editorial-card-flip'),
+  title: z.string().min(1),
+  cards: z
+    .array(
+      z.object({
+        label: z.string().min(1),
+        frontText: z.string().min(1),
+        backText: z.string().min(1),
+        note: z.string().optional(),
+        accent: z.enum(['red', 'gold', 'slate', 'green']).default('red').optional(),
+      })
+    )
+    .min(2)
+    .max(3),
+});
+
 export const SceneSchema = z.discriminatedUnion('type', [
   HookTitleSceneSchema,
   KineticStatSceneSchema,
@@ -255,6 +272,7 @@ export const SceneSchema = z.discriminatedUnion('type', [
   SplitOrStealSceneSchema,
   PressOneButtonSceneSchema,
   EditorialImageSceneSchema,
+  EditorialCardFlipSceneSchema,
 ]);
 
 export const WordTimestampSchema = z.object({
@@ -274,6 +292,7 @@ export const EpisodeStoryboardSchema = z.object({
   ttsRate: z.string().optional(),
   ttsPitch: z.string().optional(),
   bgmStyle: z.enum(['documentary', 'gameshow', 'fun-gameshow']).default('documentary').optional(),
+  visualTheme: z.enum(['dark', 'warm-editorial']).default('dark').optional(),
   audioFile: z.string().optional(),
   showCaptions: z.boolean().default(true),
   seriesLabel: z.string().default('THE HIDDEN LEDGER'),

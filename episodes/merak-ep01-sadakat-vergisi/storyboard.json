@@ -1,0 +1,643 @@
+{
+  "id": "merak-ep01-sadakat-vergisi",
+  "title": "Çalışkan Olan Neden Daha Az Kazanır? Patronların Söylemediği 5 Hin Maaş Gerçeği",
+  "format": "longform",
+  "language": "tr",
+  "visualTheme": "warm-editorial",
+  "fps": 30,
+  "voice": "am_michael",
+  "edgeVoice": "tr-TR-AhmetNeural",
+  "ttsRate": "+4%",
+  "ttsPitch": "-1Hz",
+  "bgmStyle": "documentary",
+  "showCaptions": true,
+  "seriesLabel": "MERAK PAYI",
+  "scenes": [
+    {
+      "id": "s01-evening-hook",
+      "type": "editorial-image",
+      "durationSec": 10.0,
+      "sfx": "sub-boom",
+      "imageFile": "assets/merak-ep01/flow_05_evening_phone.jpg",
+      "kicker": "23:14 · MESAİ DIŞI",
+      "headline": "Görüldü atmaya korkanlar, toplanın.",
+      "subheadline": "Bu yıl sonu zam masasına oturmadan önce bilmen gereken acı ama kurtarıcı gerçekler.",
+      "zoomDirection": "in",
+      "narration": "Gece on birde patronun acil bakar mısın mesajına görüldü atmaya korkup bilgisayarı açanlar... bir saniye durun, toplanın. Bu akşam seninle biraz dertleşip biraz da işin arka mutfağını açacağız."
+    },
+    {
+      "id": "s02-boss-phone",
+      "type": "phone-mockup",
+      "durationSec": 8.0,
+      "accent": "red",
+      "sfx": "click",
+      "appName": "PATRON · 23:14",
+      "badge": "ACİL MESAJ",
+      "headline": "“Müsait misin, hemen bakar mısın?”",
+      "priceTag": "0 TL",
+      "subline": "Ek mesai ücreti: Yok. Ama iyi niyet bol.",
+      "alertText": "YIL SONU DOSYASI",
+      "narration": "O ekrana bakan yorgun gözlerin için canını biraz sıkacak ama bu Aralık ayında cebini kurtaracak bir şey söyleyeyim mi? Dinle."
+    },
+    {
+      "id": "s03-newcomer-split",
+      "type": "split-compare",
+      "durationSec": 10.0,
+      "sfx": "whoosh",
+      "title": "AYNI OFİS · AYNI İŞ · FARKLI MAAŞ",
+      "leftTitle": "3 YILDIR BURADA",
+      "leftValue": "SEN",
+      "leftDetail": "Yazıcı şifresini bile hâlâ sen veriyorsun",
+      "rightTitle": "YENİ GELDİ",
+      "rightValue": "+%30",
+      "rightDetail": "Piyasa fiyatından açık bütçeyle girdi",
+      "narration": "Şu an çalıştığın yerde, senden iki yıl sonra işe giren ve hâlâ yazıcının şifresini sana soran o yeni arkadaş var ya... senden daha fazla maaş alıyor olabilir. Üstelik bu bir tesadüf değil."
+    },
+    {
+      "id": "s04-loyalty-title",
+      "type": "hook-title",
+      "durationSec": 9.0,
+      "accent": "red",
+      "sfx": "sub-boom",
+      "kicker": "KURUMSAL SIR",
+      "headline": "SADAKAT VERGİSİ",
+      "subheadline": "Seni sevmedikleri için değil. Nasıl olsa gitmez diye düşündükleri için.",
+      "narration": "Hayır, seni sevmedikleri için değil. Tam tersine, seni çok sevdikleri için! Çünkü şirketlerin yazılı olmayan, kimsenin masada ağzına almadığı beş tane çok hin kuralı var."
+    },
+    {
+      "id": "s05-intro-promise",
+      "type": "kinetic-stat",
+      "durationSec": 9.0,
+      "accent": "gold",
+      "sfx": "whoosh",
+      "label": "BU BÖLÜMDE AÇILACAK",
+      "value": 5,
+      "suffix": " KURAL",
+      "caption": "Artı sonunda kavga etmeden masayı çeviren 3 zeki hamle.",
+      "comparisonPct": 100,
+      "comparisonLabel": "Tamamı gerçek piyasa pratiği",
+      "narration": "Yıl sonu zam görüşmesine oturmadan önce, gel bu beş sırrı birlikte açalım. Üstelik finalde kavga etmeden elini güçlendirecek üç zeki hamleyle."
+    },
+    {
+      "id": "s06-ch1",
+      "type": "chapter-card",
+      "durationSec": 4.5,
+      "sfx": "sub-boom",
+      "chapterNumber": "BÖLÜM 01",
+      "title": "Sadakat Vergisi",
+      "subtitle": "Bir şirketin muhasebesindeki iki cepli ceket",
+      "narration": "İlk sırla başlayalım: Sadakat Vergisi."
+    },
+    {
+      "id": "s07-two-pockets-img",
+      "type": "editorial-image",
+      "durationSec": 11.0,
+      "sfx": "whoosh",
+      "imageFile": "assets/merak-ep01/flow_01_iki_cep.jpg",
+      "kicker": "İKİ CEPLİ MUHASEBE",
+      "headline": "Kilitli cep vs. kuş gibi uçan bütçe",
+      "subheadline": "Sol cep zam havuzu; sağ cep yeni işe alım bütçesi.",
+      "zoomDirection": "in",
+      "narration": "Bir şirketin muhasebesi aslında iki cepli bir ceket gibidir. Sol cebin adı zam bütçesidir; kilidi sıkıdır, içine elini sokarsın, enflasyon çıkar, taş çatlasın beş on puan daha çıkar, biter."
+    },
+    {
+      "id": "s08-hiring-split",
+      "type": "split-compare",
+      "durationSec": 10.5,
+      "sfx": "whoosh",
+      "title": "İKİ FARKLI KASA, İKİ FARKLI KURAL",
+      "leftTitle": "ZAM BÜTÇESİ",
+      "leftValue": "SABİT",
+      "leftDetail": "Mevcut çalışan için tavanı önceden bellidir",
+      "rightTitle": "İŞE ALIM BÜTÇESİ",
+      "rightValue": "ESNEK",
+      "rightDetail": "Dışarıdan adam bulmak için piyasa fiyatı ödenir",
+      "narration": "Sağ cebin adı ise yeni işe alım bütçesidir. İşte orası bambaşka! Dışarıdan yeni birini getirmek istiyorsan piyasa ne istiyorsa onu vermek zorundasın. Yoksa o koltuk boş kalır, işler durur."
+    },
+    {
+      "id": "s09-comfort-quote",
+      "type": "newspaper-quote",
+      "durationSec": 10.5,
+      "sfx": "paper",
+      "publication": "KURUMSAL EKONOMİ NOTU",
+      "dateLabel": "BÖLÜM 01",
+      "headline": "Neden içeridekine piyasa fiyatı verilmez?",
+      "quote": "Mevcut çalışan zaten içeridedir, düzeni oturmuştur ve iş arama maliyeti yüksektir; bu yüzden şirket nasıl olsa gitmez varsayımıyla en düşük artışı sadık çalışana teklif eder.",
+      "highlightText": "nasıl olsa gitmez",
+      "narration": "Ama sen? Sen zaten içeridesin! Alışmışsın, düzenin var, koltuğun ısınmış, şimdi kim mülakata girecek diyorsun. Şirket de kafasında tek bir hesap yapıyor: nasıl olsa gitmez."
+    },
+    {
+      "id": "s10-gap-chart-3y",
+      "type": "animated-chart",
+      "durationSec": 11.0,
+      "accent": "gold",
+      "sfx": "whoosh",
+      "chartType": "bar",
+      "title": "3 Yılda Açılan Maaş Makası (Endeks)",
+      "unitPrefix": "",
+      "unitSuffix": "%",
+      "callout": "Aynı koltukta kalan ile dışarıdan giren arasındaki fark",
+      "data": [
+        { "label": "1. Yıl", "value": 100 },
+        { "label": "2. Yıl (Sen)", "value": 106 },
+        { "label": "3. Yıl (Sen)", "value": 112 },
+        { "label": "Yeni Gelen", "value": 138, "highlight": true }
+      ],
+      "narration": "Tabloya dikkatli bak. Birinci yıl yüzle başlıyorsun. İkinci yıl yüz altı, üçüncü yıl yüz on iki. Aynı yıl dışarıdan aynı göreve gelen yeni arkadaş ise yüz otuz sekizle masaya oturuyor!"
+    },
+    {
+      "id": "s11-five-year-stat",
+      "type": "kinetic-stat",
+      "durationSec": 9.5,
+      "accent": "red",
+      "sfx": "click",
+      "label": "3 YILLIK KAYIP HİSSİ",
+      "value": 23,
+      "prefix": "%",
+      "caption": "Sadece aynı masada sadık kalmanın sessiz maliyeti.",
+      "comparisonPct": 72,
+      "comparisonLabel": "Piyasa güncellemesi geciktikçe fark katlanır",
+      "narration": "Yani aynı masada üç yıl boyunca sadık kalmanın ödülü çoğu zaman teşekkür belgesi değil, sessizce ödediğin yüzde yirmiden fazla bir sadakat vergisi olur."
+    },
+    {
+      "id": "s12-switch-example",
+      "type": "animated-chart",
+      "durationSec": 10.5,
+      "accent": "green",
+      "sfx": "whoosh",
+      "chartType": "line",
+      "title": "Aynı Kişinin 5 Yıllık İki Farklı Senaryosu",
+      "unitPrefix": "",
+      "unitSuffix": "%",
+      "callout": "Gerçek artış değil, piyasa güncelleme sıklığı farkı",
+      "data": [
+        { "label": "Başlangıç", "value": 100 },
+        { "label": "2. Yıl", "value": 112 },
+        { "label": "3. Yıl", "value": 124 },
+        { "label": "4. Yıl", "value": 146 },
+        { "label": "5. Yıl", "value": 168, "highlight": true }
+      ],
+      "narration": "En ironik kısmı ne biliyor musun? Sen başka bir şirkete geçtiğinde seni de sağ cepten, yani piyasa bütçesinden alıyorlar. Senin ayrıldığın koltuğa gelen kişiyi de yine sağ cepten dolduruyorlar!"
+    },
+    {
+      "id": "s13-company-math",
+      "type": "hook-title",
+      "durationSec": 9.0,
+      "accent": "gold",
+      "sfx": "whoosh",
+      "kicker": "ACI İRONİ",
+      "headline": "KAYBETTİKTEN SONRA ÖDEMEK",
+      "subheadline": "Şirketler seni tutmak için değil, yerini doldurmak için kesenin ağzını açar.",
+      "narration": "Yani şirkete aslında aynı para çıkıyor ama senin yerine başkası alıyor! Özetle sistem, elindekini korumaya değil, kaybettiğini yerine koymaya bütçe ayırıyor."
+    },
+    {
+      "id": "s13b-inflation-feel",
+      "type": "split-compare",
+      "durationSec": 10.0,
+      "sfx": "whoosh",
+      "title": "TÜRKİYE GERÇEĞİ: KAĞIT ÜSTÜNDE ZAM",
+      "leftTitle": "BRÜT ARTIŞ",
+      "leftValue": "+%25",
+      "leftDetail": "Bordroda güzel görünen rakam",
+      "rightTitle": "GERÇEK GİDER",
+      "rightValue": "+%40",
+      "rightDetail": "Kira, market ve fatura sonrası gerçek erime",
+      "narration": "Hele Türkiye'de yaşıyorsan bu makas iki kat can yakıyor. Bordroda yüzde yirmi beş artış görünce seviniyorsun ama kira ve market faturası gelince reelde eksidesin. İşte tam bu yüzden dış piyasa rakamı kritik."
+    },
+    {
+      "id": "s14-ch2",
+      "type": "chapter-card",
+      "durationSec": 4.5,
+      "sfx": "sub-boom",
+      "chapterNumber": "BÖLÜM 02",
+      "title": "Vazgeçilmezlik Tuzağı",
+      "subtitle": "Bel kemiği olan neden terfi edemez?",
+      "narration": "Gelelim ikinci sırra. Bu biraz acıtacak: Vazgeçilmezlik Tuzağı."
+    },
+    {
+      "id": "s15-backbone-img",
+      "type": "editorial-image",
+      "durationSec": 11.0,
+      "sfx": "whoosh",
+      "imageFile": "assets/merak-ep01/flow_02_asansor.jpg",
+      "kicker": "OFİS MİMARİSİ",
+      "headline": "Kimse bel kemiğini yerinden sökmez.",
+      "subheadline": "Aşağıda sistemi ayakta tutan sabit kalır; görünen asansörle çıkar.",
+      "zoomDirection": "in",
+      "narration": "İş yerinde her yangını söndüren, herkesin yarım bıraktığı işi toparlayan, bunu sadece o çözer denen o süper kahraman çalışan var ya... neden bir türlü müdür olamıyor, hiç düşündün mü?"
+    },
+    {
+      "id": "s16-replace-cost",
+      "type": "split-compare",
+      "durationSec": 10.5,
+      "sfx": "whoosh",
+      "title": "TERFİ EDERSEN NE OLUR?",
+      "leftTitle": "SENİN MASAN",
+      "leftValue": "2 KİŞİ",
+      "leftDetail": "Yerine en az iki yeni maaş gerekecek",
+      "rightTitle": "SUNUMCU ARKADAŞ",
+      "rightValue": "KOLAY",
+      "rightDetail": "Yerini doldurmak ucuz, üst katta görünür",
+      "narration": "Cevap çok basit ama zalimce: çünkü seni oradan alıp yukarı koyarlarsa, senin eski masana iki yeni kişi almaları gerekecek! Patronun gözünde sen şirketin bel kemiğisin."
+    },
+    {
+      "id": "s17-skeleton-quote",
+      "type": "newspaper-quote",
+      "durationSec": 9.5,
+      "sfx": "paper",
+      "publication": "TERFİ GERÇEĞİ",
+      "dateLabel": "BÖLÜM 02",
+      "headline": "Neden görünmez emek ödüllendirilmez?",
+      "quote": "Hiçbir yönetici sağlam çalışan bel kemiğini yerinden söküp üst kata taşımaz, çünkü iskeletin çökeceğinden korkar.",
+      "highlightText": "bel kemiğini yerinden söküp",
+      "narration": "Ve hiç kimse sağlam çalışan bel kemiğini yerinden söküp üst kata taşımaz — iskelet çöker! Onun yerine kimi yukarı taşırlar, az çok tahmin ediyorsun."
+    },
+    {
+      "id": "s18-presenter-vs-doer",
+      "type": "kinetic-stat",
+      "durationSec": 10.0,
+      "accent": "gold",
+      "sfx": "click",
+      "label": "GÖRÜNÜR İŞİN GÜCÜ",
+      "value": 5,
+      "suffix": " KAT",
+      "caption": "Yaptığı bir işi doğru toplantıda beş iş gibi anlatanın etkisi.",
+      "comparisonPct": 85,
+      "comparisonLabel": "Sessiz çalışma çoğu zaman radardan kaçar",
+      "narration": "İşini ortalama yapıp yöneticinin masasına her cuma renkli bir grafikle giden, yaptığı bir işi beş iş gibi anlatan o arkadaşını! Çünkü yönetici arka plandaki teri değil, ekrandaki sunumu görür."
+    },
+    {
+      "id": "s19-visibility-rule",
+      "type": "hook-title",
+      "durationSec": 9.0,
+      "accent": "green",
+      "sfx": "whoosh",
+      "kicker": "ALTIN KURAL",
+      "headline": "GÖRÜNÜR OLMAK",
+      "subheadline": "İyi çalışmak seni işte tutar; görünür olmak seni yukarı taşır.",
+      "narration": "Buradaki hin gerçek tek bir cümlede saklı: İyi çalışmak seni işte tutar. Görünür olmak seni yukarı taşır. İkisini birlikte yapmayan hep başkasının başarısına alkış tutar."
+    },
+    {
+      "id": "s19b-not-flattery",
+      "type": "newspaper-quote",
+      "durationSec": 9.5,
+      "sfx": "paper",
+      "publication": "ÖNEMLİ AYRIM",
+      "dateLabel": "BÖLÜM 02",
+      "headline": "Görünür olmak yalakalık değildir",
+      "quote": "Görünür olmak boş övünmek değildir; haftada bir kez çözdüğün sorunu iki cümlelik net bir özetle kayda geçirmektir.",
+      "highlightText": "iki cümlelik net bir özetle",
+      "narration": "Yanlış anlama, kimse senden yalakalık yapmanı istemiyor. Görünür olmak boş övünmek değil; haftada bir kez çözdüğün işi iki cümlelik sakin bir maille kayda geçirmektir. Hepsi bu."
+    },
+    {
+      "id": "s20-quiet-work",
+      "type": "editorial-image",
+      "durationSec": 9.5,
+      "sfx": "whoosh",
+      "imageFile": "assets/merak-ep01/flow_05_evening_phone.jpg",
+      "kicker": "GECE MESAİSİ",
+      "headline": "Sessiz fedakârlık madalya getirmez.",
+      "subheadline": "Sadece yarına bir dosya daha ekler.",
+      "zoomDirection": "out",
+      "narration": "Saat gece yarısına gelirken sessizce düzelttiğin o rapor var ya, sabah kimse onu senin kurtardığını bilmiyor. Masada sadece sorunsuz bir dosya görünüyor."
+    },
+    {
+      "id": "s21-ch3",
+      "type": "chapter-card",
+      "durationSec": 4.5,
+      "sfx": "sub-boom",
+      "chapterNumber": "BÖLÜM 03",
+      "title": "Zam Masasındaki 3 Hin Kart",
+      "subtitle": "Kibar cümlelerin gerçek Türkçe çevirisi",
+      "narration": "Geldik Aralık ayının en sevilen tiyatrosuna: Zam görüşmesi!"
+    },
+    {
+      "id": "s22-cards-img",
+      "type": "editorial-image",
+      "durationSec": 9.0,
+      "sfx": "paper",
+      "imageFile": "assets/merak-ep01/flow_03_uc_kart.jpg",
+      "kicker": "ARALIK TİYATROSU",
+      "headline": "Masaya sürülen 3 klasik kart",
+      "subheadline": "Ev, kilit ve terazi: her birinin gizli bir karşılığı var.",
+      "zoomDirection": "in",
+      "narration": "Kapıyı çalıp oturduğunda karşı tarafın cebinden neredeyse hep aynı üç klasik kart çıkar. Gel bugün o üç kartın gerçek Türkçe tercümesine bakalım."
+    },
+    {
+      "id": "s23-card-flip-all",
+      "type": "editorial-card-flip",
+      "durationSec": 12.0,
+      "sfx": "click",
+      "title": "3 Klasik Cümle — Gerçek Çeviri",
+      "cards": [
+        {
+          "label": "KART 01",
+          "frontText": "“Biz burada bir aileyiz.”",
+          "backText": "MESAİ ÜCRETSİZ",
+          "note": "Duygusal bağla ödeme",
+          "accent": "red"
+        },
+        {
+          "label": "KART 02",
+          "frontText": "“Bu yıl bütçe sıkışık.”",
+          "backText": "YENİ ALIMA AÇIK",
+          "note": "Dışarıya hep bütçe var",
+          "accent": "gold"
+        },
+        {
+          "label": "KART 03",
+          "frontText": "“Sen ne bekliyorsun?”",
+          "backText": "UCUZ KAPAN",
+          "note": "İlk rakamı söyleyen kaybeder",
+          "accent": "slate"
+        }
+      ],
+      "narration": "Birincisi: biz bir aileyiz. İkincisi: bu yıl bütçeler sıkışık. Üçüncüsü: peki sen ne kadar bekliyorsun? Kartlar dönünce altından bambaşka bir sözlük çıkıyor!"
+    },
+    {
+      "id": "s24-card1-detail",
+      "type": "phone-mockup",
+      "durationSec": 10.5,
+      "accent": "red",
+      "sfx": "click",
+      "appName": "AİLE GRUBU (?)",
+      "badge": "KART 01",
+      "headline": "“Pazartesiye şu sunumu bitir.”",
+      "priceTag": "0 TL",
+      "subline": "Hangi ailede teyzen Pazar akşamı rapor ister?",
+      "alertText": "KURUMSAL ÇEVİRİ: MESAİ BEDAVA",
+      "narration": "Bir yönetici aile kelimesini kurduğu an elini usulca cüzdanına götür. Çünkü hangi ailede teyzen seni Pazar akşamı arayıp pazartesiye sunum istiyor? Aileyiz demek, mesaiyi duygusal bağla ödeyeceğiz demektir."
+    },
+    {
+      "id": "s25-card2-detail",
+      "type": "split-compare",
+      "durationSec": 10.5,
+      "sfx": "whoosh",
+      "title": "KART 02: “SEKTÖR ÇOK ZOR”",
+      "leftTitle": "SANA SÖYLENEN",
+      "leftValue": "YOK",
+      "leftDetail": "Bu yıl zam bütçemiz gerçekten çok dar",
+      "rightTitle": "GERÇEKTE OLAN",
+      "rightValue": "VAR",
+      "rightDetail": "Yeni müdürün makam aracı geçen ay yenilendi",
+      "narration": "İkinci kart: bu yıl sektör çok zor, bütçeler sıkışık. Tercümesi mi? Bütçe sadece senin maaşın için sıkışık; geçen ay yenilenen makam aracını ve dışarıdan alınan uzmanı sakın karıştırma!"
+    },
+    {
+      "id": "s26-card3-market",
+      "type": "newspaper-quote",
+      "durationSec": 11.0,
+      "sfx": "paper",
+      "publication": "PAZARLIK PSİKOLOJİSİ",
+      "dateLabel": "KART 03",
+      "headline": "İlk rakamı neden sen söylememelisin?",
+      "quote": "Pazarda satıcıya bu domatese yüz lira veririm demezsin; çünkü belki o zaten altmış lira diyecekti. Zam masasında düşük açılış yapan, kendi tavanını kendi eliyle indirir.",
+      "highlightText": "kendi tavanını kendi eliyle indirir",
+      "narration": "Üçüncü kart en hin tuzaktır: peki sen ne bekliyorsun? Pazarda satıcıya kendi kendine yüksek fiyat söyler misin? Hayır! Düşük söylersen yönetici içinden sevinip tamam seni kırmayayım der, sen de kazandım sanırsın."
+    },
+    {
+      "id": "s27-anchor-stat",
+      "type": "kinetic-stat",
+      "durationSec": 9.0,
+      "accent": "gold",
+      "sfx": "click",
+      "label": "ÇIPALAMA ETKİSİ",
+      "value": 1,
+      "suffix": ". RAKAM",
+      "caption": "Masada konuşulan ilk sayı, bütün pazarlığın eksenini belirler.",
+      "comparisonPct": 80,
+      "comparisonLabel": "Kendi değerini düşük çıpalama riski",
+      "narration": "Ekonomide buna çıpalama etkisi denir. Masaya atılan ilk rakam, ne kadar mantıksız olursa olsun bütün görüşmeyi o sayının etrafına kilitler."
+    },
+    {
+      "id": "s28-ch4",
+      "type": "chapter-card",
+      "durationSec": 4.5,
+      "sfx": "sub-boom",
+      "chapterNumber": "BÖLÜM 04",
+      "title": "3 Zeki Hamle",
+      "subtitle": "Kavga etmeden, gülümseyerek masayı tersine çevir",
+      "narration": "Tamam anladık, her yer tuzak. Peki gidip masayı mı devireceğiz? Hayır!"
+    },
+    {
+      "id": "s29-calm-win",
+      "type": "hook-title",
+      "durationSec": 8.0,
+      "accent": "green",
+      "sfx": "whoosh",
+      "kicker": "OYUN PLANI",
+      "headline": "KURALLARI BİLEN KAZANIR",
+      "subheadline": "Kavga eden kaybeder. Veriyle konuşan, gülümseyerek masadan kârla kalkar.",
+      "narration": "Öfkeyle masaya vuran genelde kaybeder. Ama kuralları bilen, sakin ve net konuşan her zaman daha güçlü çıkar. İşte yıl sonu görüşmesinde işe yarayan üç profesyonel hamle."
+    },
+    {
+      "id": "s30-move1-split",
+      "type": "split-compare",
+      "durationSec": 11.0,
+      "sfx": "whoosh",
+      "title": "HAMLE 1: DUYGU DEĞİL VERİ",
+      "leftTitle": "YANLIŞ CÜMLE",
+      "leftValue": "KİRA",
+      "leftDetail": "“Geçinmekte zorlanıyorum, kiram arttı.”",
+      "rightTitle": "DOĞRU CÜMLE",
+      "rightValue": "PİYASA",
+      "rightDetail": "“Bu rolün güncel piyasa bandı şu aralıkta.”",
+      "narration": "Birinci hamle: kiram arttı deme, piyasa verisiyle gel. Şirket senin ev sahibini değil, seni kaybetmenin maliyetini umursar. Benzer pozisyonların güncel bandını koyduğunda konuşma duygudan matematiğe döner."
+    },
+    {
+      "id": "s31-move2-ledger-img",
+      "type": "editorial-image",
+      "durationSec": 11.0,
+      "sfx": "paper",
+      "imageFile": "assets/merak-ep01/flow_06_ledger_desk.jpg",
+      "kicker": "HAMLE 2 · SOMUT FATURA",
+      "headline": "Görünmez emeğini 1 sayfaya yaz",
+      "subheadline": "İnsan beyni 11 ay önceki iyiliği unutur; yazılı listeyi inkâr edemez.",
+      "zoomDirection": "in",
+      "narration": "İkinci hamle: görünmez emeğini tek sayfalık faturaya çevir. Görüşmeden bir gün önce, bu yıl çözdüğün üç büyük krizi, kurtardığın müşteriyi veya hızlandırdığın işi madde madde yazıp masaya koy."
+    },
+    {
+      "id": "s32-move2-checklist",
+      "type": "kinetic-stat",
+      "durationSec": 9.5,
+      "accent": "green",
+      "sfx": "click",
+      "label": "TEKLİFTEN 1 GÜN ÖNCE",
+      "value": 3,
+      "suffix": " KANIT",
+      "caption": "Rakamlaştırılmış 3 başarı maddesi, 1 saatlik konuşmadan etkilidir.",
+      "comparisonPct": 90,
+      "comparisonLabel": "Somut katkı unutulmaz ve savunulabilir",
+      "narration": "Bütün yıl çok çalıştım demek havada kalır. Ama şu süreci üç saat kısalttım, şu krizde şu kaybı önledim dediğin an, karşı taraf artık bir bahane değil bir bilanço görür."
+    },
+    {
+      "id": "s33-move3-cards",
+      "type": "editorial-card-flip",
+      "durationSec": 11.5,
+      "sfx": "click",
+      "title": "Hamle 3: “Bütçe Yok” Cevabına Karşılık",
+      "cards": [
+        {
+          "label": "ESKİ TEPKİ",
+          "frontText": "“Peki, sağlık olsun...”",
+          "backText": "1 YIL DAHA BEKLE",
+          "note": "Seneye yine aynı cümleyi duyarsın",
+          "accent": "red"
+        },
+        {
+          "label": "AKILLI HAMLE",
+          "frontText": "“6 ay sonra hangi 2 hedef?”",
+          "backText": "TARİHİ KİLİTLE",
+          "note": "Sözlü bahaneyi yazılı sözleşmeye çevir",
+          "accent": "green"
+        }
+      ],
+      "narration": "Üçüncü hamle en güçlüsü: şu an bütçe yok derlerse peki deyip çıkma. Tarih kilitle! Altı ay sonra bu rakama çıkmam için hangi iki hedefi tutturmam gerekiyor, bugün netleştirelim de."
+    },
+    {
+      "id": "s34-move3-quote",
+      "type": "newspaper-quote",
+      "durationSec": 10.0,
+      "sfx": "paper",
+      "publication": "MASADAKİ SÖZLEŞME",
+      "dateLabel": "HAMLE 3",
+      "headline": "Ertelenmiş bahane yerine somut hedef",
+      "quote": "Anlıyorum, şu an bütçe elvermiyor; o zaman altı ay sonra bu rakama çıkmam için hangi iki hedefi tutturmam gerekiyor, bugün yazılı olarak netleştirelim.",
+      "highlightText": "yazılı olarak netleştirelim",
+      "narration": "Bu tek cümle karşısındakini kilitleyip oyunu ertelenmiş bir bahaneden somut bir anlaşmaya çevirir. Ve kimin gerçekten değer verdiğini de saniyesinde ortaya çıkarır."
+    },
+    {
+      "id": "s35-bonus-market",
+      "type": "split-compare",
+      "durationSec": 10.0,
+      "sfx": "whoosh",
+      "title": "BONUS: GERÇEK DEĞERİNİ BİLMEK",
+      "leftTitle": "KÖRLEMESİNE OTURMAK",
+      "leftValue": "TAHMİN",
+      "leftDetail": "Sadece kendi şirketinin verdiği rakamı bilirsin",
+      "rightTitle": "NABIZ YOKLAMAK",
+      "rightValue": "BİLGİ",
+      "rightDetail": "Yılda 1–2 görüşme sana piyasa fiyatını öğretir",
+      "narration": "Küçük bir bonus not: ille iş değiştirmek zorunda değilsin ama yılda bir iki kez dışarıdaki ilanlara bakmak, piyasadaki gerçek değerini unutmamanı sağlar. Özgüvenin yarısı bilgiyle gelir."
+    },
+    {
+      "id": "s35b-side-benefits",
+      "type": "editorial-card-flip",
+      "durationSec": 10.5,
+      "sfx": "click",
+      "title": "Maaş Artmıyorsa Masadaki 3 Yan Hak",
+      "cards": [
+        {
+          "label": "YAN HAK 1",
+          "frontText": "Uzaktan / Hibrit Gün",
+          "backText": "ZAMAN + YOL PARASI",
+          "note": "Haftada 2 gün = ciddi net tasarruf",
+          "accent": "green"
+        },
+        {
+          "label": "YAN HAK 2",
+          "frontText": "Ekstra İzin Günü",
+          "backText": "ENERJİ & ÖZGÜRLÜK",
+          "note": "Şirkete nakit çıkışı sıfır",
+          "accent": "slate"
+        },
+        {
+          "label": "YAN HAK 3",
+          "frontText": "Eğitim / Yemek / Prim",
+          "backText": "GİZLİ GELİR",
+          "note": "Vergi dışı kalemler çok değerlidir",
+          "accent": "gold"
+        }
+      ],
+      "narration": "Diyelim ki nakit maaş kapısı gerçekten kapandı. Yine de eli boş çıkma! Haftada bir iki gün uzaktan çalışma, ekstra izin günü ya da prim ve eğitim desteği iste. Bunlar şirketin bütçesine ağır gelmez ama senin hayatına nefes aldırır."
+    },
+    {
+      "id": "s36-ch5",
+      "type": "chapter-card",
+      "durationSec": 4.5,
+      "sfx": "sub-boom",
+      "chapterNumber": "FİNAL",
+      "title": "Emeğinin Karşılığı",
+      "subtitle": "İyi çalışan olmakla kendini ucuzlatmak farklıdır",
+      "narration": "Bitirmeden önce sana küçük ama önemli bir şey hatırlatmak istiyorum."
+    },
+    {
+      "id": "s37-not-hate",
+      "type": "hook-title",
+      "durationSec": 9.5,
+      "accent": "gold",
+      "sfx": "whoosh",
+      "kicker": "SON SÖZ",
+      "headline": "ÇALIŞKANLIK DEĞERLİDİR",
+      "subheadline": "Bu video işinden soğuman için değil, kendi emeğini tanıman için.",
+      "narration": "Bak, bu videoyu işinden soğuman ya da patronuna düşman olman için yapmadım. Çalışkan olmak, işini düzgün yapmak hâlâ bu dünyadaki en kıymetli şeylerden biri."
+    },
+    {
+      "id": "s38-fine-line",
+      "type": "split-compare",
+      "durationSec": 10.0,
+      "sfx": "whoosh",
+      "title": "KAÇIRMAMAN GEREKEN İNCE ÇİZGİ",
+      "leftTitle": "SESSİZ FEDAKÂRLIK",
+      "leftValue": "YÜK",
+      "leftDetail": "“Ayıp olmasın” dedikçe masana dosya eklenir",
+      "rightTitle": "EMEĞİ KORUMAK",
+      "rightValue": "SAYGI",
+      "rightDetail": "Değerini savunmak bencillik değil dengedir",
+      "narration": "Ama aradaki ince çizgiyi sakın kaçırma. İyi bir çalışan olmakla kendi emeğini ucuzlatmak aynı şey değil. Sistem sessiz fedakârlığa madalya takmıyor; sadece sırtındaki yükü büyütüyor."
+    },
+    {
+      "id": "s39-golden-door",
+      "type": "editorial-image",
+      "durationSec": 12.0,
+      "sfx": "whoosh",
+      "imageFile": "assets/merak-ep01/flow_04_kapi.jpg",
+      "kicker": "YENİ YIL · YENİ MASA",
+      "headline": "O kapıdan başın dik gir.",
+      "subheadline": "Sadece ne kadar yorulduğunu değil, ne kadar değer kattığını hatırla.",
+      "zoomDirection": "in",
+      "narration": "Bu yıl sonu o toplantı kapısından içeri girerken sadece ne kadar yorulduğunu değil, o masaya ne kadar değer kattığını da hatırlayarak otur. Çünkü hak ettiğini istemek ayıp değil; tam tersine, kendine duyduğun saygının ilk adımı."
+    },
+    {
+      "id": "s40-recap-summary",
+      "type": "editorial-card-flip",
+      "durationSec": 10.5,
+      "sfx": "click",
+      "title": "Görüşmeye Girerken Cebinde Olsun",
+      "cards": [
+        {
+          "label": "KURAL 1",
+          "frontText": "Piyasa Bandı",
+          "backText": "VERİYLE KONUŞ",
+          "note": "Kiranı değil, kaybetme maliyetini anlat",
+          "accent": "slate"
+        },
+        {
+          "label": "KURAL 2",
+          "frontText": "Tek Sayfa Kanıt",
+          "backText": "3 SOMUT KRİZ",
+          "note": "Unutulan iyilikleri görünür yap",
+          "accent": "gold"
+        },
+        {
+          "label": "KURAL 3",
+          "frontText": "Bütçe Yoksa",
+          "backText": "TARİH KİLİTLE",
+          "note": "6 ay + 2 net hedef",
+          "accent": "green"
+        }
+      ],
+      "narration": "Hızlı özet: veriyle konuş, üç somut kanıtını tek sayfaya yaz, bütçe yoksa altı ay sonrasının tarihini kilitle. Bu üçü cebinde oldukça masada asla yalnız değilsin."
+    },
+    {
+      "id": "s41-outro-cta",
+      "type": "hook-title",
+      "durationSec": 9.0,
+      "accent": "green",
+      "sfx": "click",
+      "kicker": "MERAK PAYI",
+      "headline": "EN KOMİK BAHANE NEYDİ?",
+      "subheadline": "Bugüne kadar duyduğun en yaratıcı zam bahanesini yorumlara yaz.",
+      "narration": "Peki senin bu listede en çok canını yakan madde hangisiydi? Ya da bugüne kadar duyduğun en komik zam bahanesi neydi? Aşağıya yaz, hep birlikte okuyalım. Yeni dosyada görüşmek üzere!"
+    }
+  ]
+}

@@ -11,6 +11,7 @@ interface SceneWrapperProps {
   sceneIndex: number;
   totalScenes: number;
   bgmStyle?: 'documentary' | 'gameshow' | 'fun-gameshow';
+  visualTheme?: 'dark' | 'warm-editorial';
   noFadeIn?: boolean;
   noFadeOut?: boolean;
   staticCamera?: boolean;
@@ -25,6 +26,7 @@ export const SceneWrapper: React.FC<SceneWrapperProps> = ({
   sceneIndex,
   totalScenes,
   bgmStyle = 'documentary',
+  visualTheme = 'dark',
   noFadeIn = false,
   noFadeOut = false,
   staticCamera = false,
@@ -33,6 +35,7 @@ export const SceneWrapper: React.FC<SceneWrapperProps> = ({
   const { width, fps } = useVideoConfig();
 
   const isFun = bgmStyle === 'fun-gameshow';
+  const isWarm = visualTheme === 'warm-editorial' && !isFun;
 
   // Snappy spring zoom-in entrance (disabled cleanly between consecutive wheel scenes)
   const enterSpring = spring({ frame, fps, config: SPRINGS.crisp });
@@ -101,9 +104,9 @@ export const SceneWrapper: React.FC<SceneWrapperProps> = ({
               style={{
                 width: 11,
                 height: 11,
-                backgroundColor: COLORS.gold,
+                backgroundColor: isWarm ? '#D97706' : COLORS.gold,
                 transform: 'rotate(45deg)',
-                boxShadow: `0 0 14px ${COLORS.gold}`,
+                boxShadow: isWarm ? undefined : `0 0 14px ${COLORS.gold}`,
               }}
             />
             <span
@@ -112,7 +115,7 @@ export const SceneWrapper: React.FC<SceneWrapperProps> = ({
                 fontSize: isShort ? 22 : 18,
                 fontWeight: 700,
                 letterSpacing: 4,
-                color: COLORS.textMuted,
+                color: isWarm ? '#1E293B' : COLORS.textMuted,
                 textTransform: 'uppercase',
               }}
             >

@@ -66,6 +66,8 @@ for (const file of files) {
     'deal-or-trap',
     'split-or-steal',
     'press-one-button',
+    'editorial-image',
+    'editorial-card-flip',
   ]);
   const QUIZ_TYPES = new Set([
     'ironic-quiz',
@@ -76,6 +78,8 @@ for (const file of files) {
     'deal-or-trap',
     'split-or-steal',
     'press-one-button',
+    'editorial-image',
+    'editorial-card-flip',
   ]);
 
   for (let i = 0; i < sb.scenes.length; i++) {

@@ -20,6 +20,7 @@ import { DealOrTrapCard } from '../components/DealOrTrapCard';
 import { SplitOrStealCard } from '../components/SplitOrStealCard';
 import { PressOneButtonCard } from '../components/PressOneButtonCard';
 import { EditorialImage } from '../components/EditorialImage';
+import { EditorialCardFlip } from '../components/EditorialCardFlip';
 import { WordSyncedCaptions } from '../components/WordSyncedCaptions';
 
 const SEAMLESS_STAGE_TYPES = new Set([
@@ -33,11 +34,12 @@ function renderScene(
   scene: Scene,
   isShort: boolean,
   bgmStyle?: 'documentary' | 'gameshow' | 'fun-gameshow',
+  visualTheme?: 'dark' | 'warm-editorial',
   computedPriorStates?: Record<string, 'correct' | 'wrong'>
 ): React.ReactNode {
   switch (scene.type) {
     case 'hook-title':
-      return <HookTitle {...scene} isShort={isShort} bgmStyle={bgmStyle} />;
+      return <HookTitle {...scene} isShort={isShort} bgmStyle={bgmStyle} visualTheme={visualTheme} />;
     case 'kinetic-stat':
       return <KineticStat {...scene} isShort={isShort} />;
     case 'animated-chart':
@@ -49,9 +51,9 @@ function renderScene(
     case 'phone-mockup':
       return <PhoneMockup {...scene} isShort={isShort} />;
     case 'chapter-card':
-      return <ChapterCard {...scene} isShort={isShort} />;
+      return <ChapterCard {...scene} isShort={isShort} visualTheme={visualTheme} />;
     case 'split-compare':
-      return <SplitCompare {...scene} isShort={isShort} />;
+      return <SplitCompare {...scene} isShort={isShort} visualTheme={visualTheme} />;
     case 'ironic-quiz':
       return <IronicQuizCard {...scene} isShort={isShort} />;
     case 'kelime-oyunu':
@@ -75,7 +77,9 @@ function renderScene(
     case 'press-one-button':
       return <PressOneButtonCard {...scene} isShort={isShort} />;
     case 'editorial-image':
-      return <EditorialImage {...scene} isShort={isShort} />;
+      return <EditorialImage {...scene} isShort={isShort} visualTheme={visualTheme} />;
+    case 'editorial-card-flip':
+      return <EditorialCardFlip {...scene} isShort={isShort} visualTheme={visualTheme} />;
   }
 }
 
@@ -106,7 +110,11 @@ export const LedgerComposition: React.FC<{ storyboard: EpisodeStoryboard; isShor
 
   return (
     <AbsoluteFill>
-      <FilmBackdrop isShort={isShort} bgmStyle={storyboard.bgmStyle} />
+      <FilmBackdrop
+        isShort={isShort}
+        bgmStyle={storyboard.bgmStyle}
+        visualTheme={storyboard.visualTheme}
+      />
 
       {scheduled.map(({ scene, index, from, durationInFrames, priorStatesSnapshot }) => {
         const isSeamless = SEAMLESS_STAGE_TYPES.has(scene.type);
@@ -123,11 +131,18 @@ export const LedgerComposition: React.FC<{ storyboard: EpisodeStoryboard; isShor
               sceneIndex={index}
               totalScenes={storyboard.scenes.length}
               bgmStyle={storyboard.bgmStyle}
+              visualTheme={storyboard.visualTheme}
               noFadeIn={isSeamless && prevIsSame}
               noFadeOut={isSeamless && nextIsSame}
               staticCamera={scene.type === 'editorial-image' || isSeamless}
             >
-              {renderScene(scene, isShort, storyboard.bgmStyle, priorStatesSnapshot)}
+              {renderScene(
+                scene,
+                isShort,
+                storyboard.bgmStyle,
+                storyboard.visualTheme,
+                priorStatesSnapshot
+              )}
             </SceneWrapper>
           </Sequence>
         );

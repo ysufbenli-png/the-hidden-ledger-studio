@@ -1,0 +1,68 @@
+{
+  "id": "mp02-vazgecilmezlik-tuzagi",
+  "title": "İşini En İyi Yapan Neden Terfi Alamaz? #shorts",
+  "format": "short",
+  "language": "tr",
+  "visualTheme": "warm-editorial",
+  "fps": 30,
+  "voice": "am_michael",
+  "edgeVoice": "tr-TR-AhmetNeural",
+  "ttsRate": "+8%",
+  "ttsPitch": "-1Hz",
+  "bgmStyle": "documentary",
+  "showCaptions": true,
+  "seriesLabel": "MERAK PAYI",
+  "scenes": [
+    {
+      "id": "mp2-hook",
+      "type": "editorial-image",
+      "durationSec": 5.8,
+      "sfx": "sub-boom",
+      "imageFile": "assets/merak-ep01/flow_02_asansor.jpg",
+      "kicker": "TERFİ GERÇEĞİ",
+      "headline": "İşini çok iyi yapan neden terfi etmez?",
+      "subheadline": "Kimse bel kemiğini yerinden sökmez.",
+      "zoomDirection": "in",
+      "narration": "Her yangını söndüren çalışan neden bir türlü müdür olamıyor? Çünkü kimse bel kemiğini yerinden sökmez!"
+    },
+    {
+      "id": "mp2-split",
+      "type": "split-compare",
+      "durationSec": 5.8,
+      "sfx": "whoosh",
+      "title": "PATRONUN HESABI",
+      "leftTitle": "SENİ TAŞIRSA",
+      "leftValue": "2 KİŞİ",
+      "leftDetail": "Eski masana 2 yeni maaş lazım",
+      "rightTitle": "SUNUMCUYU TAŞIRSA",
+      "rightValue": "KOLAY",
+      "rightDetail": "Yerini doldurmak çok ucuz",
+      "narration": "Seni yukarı alırlarsa eski masana iki yeni kişi almaları gerekir. O yüzden sessiz kahraman sabit kalır."
+    },
+    {
+      "id": "mp2-stat",
+      "type": "kinetic-stat",
+      "durationSec": 5.5,
+      "accent": "gold",
+      "sfx": "click",
+      "label": "ALTIN KURAL",
+      "value": 5,
+      "suffix": "x ETKİ",
+      "caption": "Görünür olan, sessiz çalışanın önüne geçer.",
+      "comparisonPct": 85,
+      "comparisonLabel": "İyi çalışmak tutar, görünür olmak yükseltir",
+      "narration": "Unutma: iyi çalışmak seni işte tutar, görünür olmak seni yukarı taşır!"
+    },
+    {
+      "id": "mp2-cta",
+      "type": "hook-title",
+      "durationSec": 4.8,
+      "accent": "green",
+      "sfx": "click",
+      "kicker": "MERAK PAYI",
+      "headline": "Ofiste bunu yaşayan var mı?",
+      "subheadline": "Tamamı kanalda. Yoruma yaz!",
+      "narration": "Ofisinde bunu yaşayan var mı? Yorumlara yaz, tam bölüm kanalda!"
+    }
+  ]
+}

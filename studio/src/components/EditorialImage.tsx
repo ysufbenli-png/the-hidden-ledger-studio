@@ -3,7 +3,10 @@ import { AbsoluteFill, Img, interpolate, spring, staticFile, useCurrentFrame, us
 import { COLORS, FONTS, SPRINGS } from '../theme/tokens';
 import type { Scene } from '../schemas/storyboard';
 
-type EditorialProps = Extract<Scene, { type: 'editorial-image' }> & { isShort: boolean };
+type EditorialProps = Extract<Scene, { type: 'editorial-image' }> & {
+  isShort: boolean;
+  visualTheme?: 'dark' | 'warm-editorial';
+};
 
 export const EditorialImage: React.FC<EditorialProps> = ({
   imageFile,
@@ -12,7 +15,9 @@ export const EditorialImage: React.FC<EditorialProps> = ({
   subheadline,
   zoomDirection = 'in',
   isShort,
+  visualTheme = 'dark',
 }) => {
+  const isWarm = visualTheme === 'warm-editorial';
   const frame = useCurrentFrame();
   const { fps, durationInFrames } = useVideoConfig();
 
@@ -50,23 +55,26 @@ export const EditorialImage: React.FC<EditorialProps> = ({
         }}
       />
 
-      {/* Cinematic top & bottom scrim so headline & captions pop clearly */}
+      {/* Scrim: keep upper 70% bright on warm-editorial, soft warm espresso fade at bottom */}
       <AbsoluteFill
         style={{
-          background:
-            'linear-gradient(180deg, rgba(5,8,16,0.58) 0%, rgba(5,8,16,0.12) 32%, rgba(5,8,16,0.34) 60%, rgba(5,8,16,0.88) 100%)',
+          background: isWarm
+            ? 'linear-gradient(180deg, rgba(248,244,236,0) 0%, rgba(248,244,236,0) 58%, rgba(28,25,23,0.72) 82%, rgba(28,25,23,0.90) 100%)'
+            : 'linear-gradient(180deg, rgba(5,8,16,0.58) 0%, rgba(5,8,16,0.12) 32%, rgba(5,8,16,0.34) 60%, rgba(5,8,16,0.88) 100%)',
           pointerEvents: 'none',
         }}
       />
 
-      {/* Subtle warm golden edge vignette */}
-      <AbsoluteFill
-        style={{
-          background:
-            'radial-gradient(ellipse at center, transparent 48%, rgba(5,8,16,0.52) 100%)',
-          pointerEvents: 'none',
-        }}
-      />
+      {/* Subtle edge vignette */}
+      {!isWarm && (
+        <AbsoluteFill
+          style={{
+            background:
+              'radial-gradient(ellipse at center, transparent 48%, rgba(5,8,16,0.52) 100%)',
+            pointerEvents: 'none',
+          }}
+        />
+      )}
 
       {/* Editorial headline stack safely above WordSyncedCaptions */}
       <div

@@ -1,0 +1,72 @@
+{
+  "id": "mp01-sadakat-vergisi",
+  "title": "Sadakat Vergisi: Yeni Gelen Neden Senden %30 Fazla Alıyor? #shorts",
+  "format": "short",
+  "language": "tr",
+  "visualTheme": "warm-editorial",
+  "fps": 30,
+  "voice": "am_michael",
+  "edgeVoice": "tr-TR-AhmetNeural",
+  "ttsRate": "+8%",
+  "ttsPitch": "-1Hz",
+  "bgmStyle": "documentary",
+  "showCaptions": true,
+  "seriesLabel": "MERAK PAYI",
+  "scenes": [
+    {
+      "id": "mp1-hook",
+      "type": "editorial-image",
+      "durationSec": 5.5,
+      "sfx": "sub-boom",
+      "imageFile": "assets/merak-ep01/flow_01_iki_cep.jpg",
+      "kicker": "SADAKAT VERGİSİ",
+      "headline": "Yeni gelen neden daha çok alıyor?",
+      "subheadline": "Çünkü şirketlerin iki ayrı cebi var.",
+      "zoomDirection": "in",
+      "narration": "Senden iki yıl sonra işe giren yeni arkadaş senden yüzde otuz fazla maaş alıyor olabilir. Sebebi çok hin: iki ayrı cep!"
+    },
+    {
+      "id": "mp1-pockets",
+      "type": "split-compare",
+      "durationSec": 5.5,
+      "sfx": "whoosh",
+      "title": "İKİ CEPLİ BÜTÇE",
+      "leftTitle": "ZAM CEBİ",
+      "leftValue": "DAR",
+      "leftDetail": "Nasıl olsa gitmez hesabı",
+      "rightTitle": "İŞE ALIM CEBİ",
+      "rightValue": "AÇIK",
+      "rightDetail": "Piyasa fiyatından teklif",
+      "narration": "Sol cep zam bütçesi, daracıktır. Sağ cep yeni işe alım bütçesi, piyasa fiyatından açıktır."
+    },
+    {
+      "id": "mp1-chart",
+      "type": "animated-chart",
+      "durationSec": 6.0,
+      "accent": "gold",
+      "sfx": "whoosh",
+      "chartType": "bar",
+      "title": "3 Yılda Açılan Maaş Makası",
+      "unitPrefix": "",
+      "unitSuffix": "%",
+      "callout": "Sadakatin görünmez faturası",
+      "data": [
+        { "label": "1. Yıl", "value": 100 },
+        { "label": "3. Yıl", "value": 112 },
+        { "label": "Yeni Gelen", "value": 138, "highlight": true }
+      ],
+      "narration": "Üç yılda yüz on ikide kalırken yeni gelen yüz otuz sekizle başlar. İşte buna Sadakat Vergisi denir!"
+    },
+    {
+      "id": "mp1-cta",
+      "type": "hook-title",
+      "durationSec": 5.0,
+      "accent": "red",
+      "sfx": "click",
+      "kicker": "SENİN DURUMUN?",
+      "headline": "Aynı şirkette kaçıncı yıldasın?",
+      "subheadline": "Tam video kanalda yayında. Yorumlara yaz!",
+      "narration": "Sen aynı şirkette kaçıncı yıldasın? Yorumlara yaz, tam analiz kanalda!"
+    }
+  ]
+}

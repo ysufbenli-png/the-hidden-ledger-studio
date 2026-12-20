@@ -58,7 +58,7 @@ def main() -> None:
 
     model_name = args.model
     if lang != "en" and model_name.endswith(".en"):
-        model_name = model_name[:-3]  # e.g. base.en -> multilingual base
+        model_name = "small"  # Upgrade multilingual Turkish accuracy from base -> small
 
     from faster_whisper import WhisperModel  # type: ignore
 

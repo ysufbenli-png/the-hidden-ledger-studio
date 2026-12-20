@@ -11,9 +11,14 @@ const PARTICLES = Array.from({ length: 20 }, (_, i) => ({
   phase: i * 1.3,
 }));
 
-export const FilmBackdrop: React.FC<{ isShort?: boolean; bgmStyle?: 'documentary' | 'gameshow' | 'fun-gameshow' }> = ({
+export const FilmBackdrop: React.FC<{
+  isShort?: boolean;
+  bgmStyle?: 'documentary' | 'gameshow' | 'fun-gameshow';
+  visualTheme?: 'dark' | 'warm-editorial';
+}> = ({
   isShort = false,
   bgmStyle = 'documentary',
+  visualTheme = 'dark',
 }) => {
   const frame = useCurrentFrame();
   const { durationInFrames } = useVideoConfig();
@@ -25,6 +30,93 @@ export const FilmBackdrop: React.FC<{ isShort?: boolean; bgmStyle?: 'documentary
   const gridOffset = (frame * 0.3) % 80;
   const beamShift = interpolate(frame % 420, [0, 210, 420], [-12, 12, -12]);
   const progress = Math.min(1, frame / Math.max(1, durationInFrames - 1));
+
+  if (visualTheme === 'warm-editorial' && bgmStyle !== 'fun-gameshow') {
+    return (
+      <AbsoluteFill style={{ backgroundColor: '#F6F1E7', overflow: 'hidden' }}>
+        {/* Sunlit sandstone-ivory archival paper */}
+        <AbsoluteFill
+          style={{
+            background: 'linear-gradient(155deg, #F8F4EC 0%, #EFE6D5 100%)',
+          }}
+        />
+        {/* Warm diagonal golden sunlight wash */}
+        <div
+          style={{
+            position: 'absolute',
+            top: '-30%',
+            left: `${16 + beamShift * 0.5}%`,
+            width: isShort ? '55%' : '36%',
+            height: '160%',
+            background:
+              'linear-gradient(90deg, transparent 0%, rgba(217,119,6,0.08) 50%, transparent 100%)',
+            transform: 'rotate(-18deg)',
+            pointerEvents: 'none',
+          }}
+        />
+        {/* Subtle architectural drafting grid */}
+        <AbsoluteFill
+          style={{
+            backgroundImage:
+              'linear-gradient(rgba(30,41,59,0.048) 1px, transparent 1px), linear-gradient(90deg, rgba(30,41,59,0.048) 1px, transparent 1px)',
+            backgroundSize: '64px 64px',
+            backgroundPosition: `${gridOffset * 0.4}px ${gridOffset * 0.25}px`,
+          }}
+        />
+        {/* Gentle floating gold & slate dust motes */}
+        <AbsoluteFill style={{ pointerEvents: 'none' }}>
+          {PARTICLES.slice(0, 14).map((p, idx) => {
+            const yPos = (p.y - frame * (p.speed * 0.5) + 200) % 100;
+            const xDrift = p.x + Math.sin(frame * 0.015 + p.phase) * 1.1;
+            const opacity = 0.08 + 0.08 * Math.sin(frame * 0.03 + p.phase);
+            const isGold = idx % 2 === 0;
+            return (
+              <div
+                key={idx}
+                style={{
+                  position: 'absolute',
+                  left: `${xDrift}%`,
+                  top: `${yPos}%`,
+                  width: p.size * 1.1,
+                  height: p.size * 1.1,
+                  borderRadius: '50%',
+                  backgroundColor: isGold ? '#D97706' : '#334155',
+                  opacity,
+                }}
+              />
+            );
+          })}
+        </AbsoluteFill>
+        {/* Crisp warm paper edge vignette */}
+        <AbsoluteFill
+          style={{
+            background:
+              'radial-gradient(ellipse at center, transparent 60%, rgba(120, 96, 68, 0.14) 100%)',
+          }}
+        />
+        {/* Burgundy-to-gold editorial top progress bar */}
+        <div
+          style={{
+            position: 'absolute',
+            top: 0,
+            left: 0,
+            right: 0,
+            height: isShort ? 7 : 5,
+            backgroundColor: 'rgba(30,41,59,0.10)',
+            zIndex: 50,
+          }}
+        >
+          <div
+            style={{
+              width: `${progress * 100}%`,
+              height: '100%',
+              background: 'linear-gradient(90deg, #991B1B, #D97706)',
+            }}
+          />
+        </div>
+      </AbsoluteFill>
+    );
+  }
 
   if (bgmStyle === 'fun-gameshow') {
     const bubbleColors = ['#FDE047', '#FB7185', '#34D399', '#38BDF8', '#F472B6'];
