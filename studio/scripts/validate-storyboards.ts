@@ -56,20 +56,24 @@ for (const file of files) {
   const maxSceneSec = sb.format === 'short' ? 6.0 : 13.0;
   const warnings: string[] = [];
 
+  const REPEATABLE_TYPES = new Set([
+    'chapter-card',
+    'ironic-quiz',
+    'kelime-oyunu',
+    'missing-vowels',
+    'lingo-word',
+  ]);
+  const QUIZ_TYPES = new Set(['ironic-quiz', 'kelime-oyunu', 'missing-vowels', 'lingo-word']);
+
   for (let i = 0; i < sb.scenes.length; i++) {
     const scene = sb.scenes[i];
-    const sceneLimit = scene.type === 'ironic-quiz' ? 14.5 : maxSceneSec;
+    const sceneLimit = QUIZ_TYPES.has(scene.type) ? 14.5 : maxSceneSec;
     if (scene.durationSec > sceneLimit) {
       warnings.push(
         `Scene "${scene.id}" duration ${scene.durationSec}s exceeds pacing target (${sceneLimit}s)`
       );
     }
-    if (
-      i > 0 &&
-      sb.scenes[i - 1].type === scene.type &&
-      scene.type !== 'chapter-card' &&
-      scene.type !== 'ironic-quiz'
-    ) {
+    if (i > 0 && sb.scenes[i - 1].type === scene.type && !REPEATABLE_TYPES.has(scene.type)) {
       warnings.push(
         `Consecutive duplicate scene type "${scene.type}" at "${sb.scenes[i - 1].id}" -> "${scene.id}"`
       );

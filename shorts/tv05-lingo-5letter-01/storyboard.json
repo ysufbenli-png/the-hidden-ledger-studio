@@ -1,0 +1,82 @@
+{
+  "id": "tv05-lingo-5letter-01",
+  "title": "Lingo TV Challenge: Solve Row 3 in 3 Seconds!",
+  "format": "short",
+  "fps": 30,
+  "voice": "am_michael",
+  "edgeVoice": "en-US-GuyNeural",
+  "ttsRate": "+6%",
+  "ttsPitch": "+0Hz",
+  "bgmStyle": "gameshow",
+  "showCaptions": true,
+  "seriesLabel": "THE HIDDEN LEDGER",
+  "scenes": [
+    {
+      "id": "hook",
+      "type": "hook-title",
+      "kicker": "LINGO TV QUIZ · 5 LETTERS",
+      "headline": "Solve Row 3 in 3 Seconds!",
+      "subheadline": "Green = right spot. Yellow = wrong spot.",
+      "narration": "Lingo challenge. Use the green and yellow clues to solve row three.",
+      "durationSec": 4.4,
+      "accent": "green",
+      "sfx": "sub-boom"
+    },
+    {
+      "id": "l1-money",
+      "type": "lingo-word",
+      "difficulty": "EASY",
+      "clue": "What every hidden system is secretly built around.",
+      "answer": "MONEY",
+      "guesses": ["MONTH", "MINTY"],
+      "narrationSetup": "Board one. What every hidden system is built around.",
+      "narrationReveal": "Money!",
+      "narration": "Board one. What every hidden system is built around. Money!",
+      "countdownSec": 3.2,
+      "durationSec": 10.2,
+      "accent": "green",
+      "sfx": "whoosh"
+    },
+    {
+      "id": "l2-fraud",
+      "type": "lingo-word",
+      "difficulty": "MEDIUM",
+      "clue": "Financial deception designed to steal cash legally or illegally.",
+      "answer": "FRAUD",
+      "guesses": ["FRAME", "FLUID"],
+      "narrationSetup": "Board two. Financial deception designed to steal your cash.",
+      "narrationReveal": "Fraud!",
+      "narration": "Board two. Financial deception designed to steal your cash. Fraud!",
+      "countdownSec": 3.2,
+      "durationSec": 10.2,
+      "accent": "gold",
+      "sfx": "whoosh"
+    },
+    {
+      "id": "l3-vault",
+      "type": "lingo-word",
+      "difficulty": "ONLY 1%",
+      "clue": "A heavy steel bank room where billions sit locked away.",
+      "answer": "VAULT",
+      "guesses": ["VALUE", "VISIT"],
+      "narrationSetup": "Final board. A steel room where billions sit locked away.",
+      "narrationReveal": "Vault!",
+      "narration": "Final board. A steel room where billions sit locked away. Vault!",
+      "countdownSec": 3.2,
+      "durationSec": 10.2,
+      "accent": "red",
+      "sfx": "whoosh"
+    },
+    {
+      "id": "outro",
+      "type": "hook-title",
+      "kicker": "GAME OVER",
+      "headline": "Comment Your Lingo Score!",
+      "subheadline": "Follow for a fresh 3-board challenge daily.",
+      "narration": "Did you sweep all three boards? Drop your score below.",
+      "durationSec": 4.2,
+      "accent": "green",
+      "sfx": "sub-boom"
+    }
+  ]
+}

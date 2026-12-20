@@ -14,6 +14,7 @@ on:
           - batch-3
           - batch-4
           - batch-quiz
+          - batch-tv
       edge_voice:
         description: 'Free fallback Edge-TTS voice (overridden by storyboard.json edgeVoice if set)'
         required: false
@@ -44,6 +45,9 @@ jobs:
               ;;
             batch-quiz)
               PATHS='["shorts/q01-corporate-dictionary-01","shorts/q02-tech-and-apps-irony","shorts/q03-airport-and-travel-irony","shorts/q04-finance-and-wallstreet-irony","shorts/q05-workplace-and-hr-irony"]'
+              ;;
+            batch-tv)
+              PATHS='["shorts/tv01-kelime-oyunu-money","shorts/tv02-kelime-oyunu-world","shorts/tv03-missing-vowels-brands","shorts/tv04-missing-vowels-tech","shorts/tv05-lingo-5letter-01","shorts/tv06-lingo-5letter-02"]'
               ;;
             *)
               echo "Unknown batch: ${{ inputs.batch }}"

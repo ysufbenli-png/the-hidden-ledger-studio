@@ -1,0 +1,82 @@
+{
+  "id": "tv03-missing-vowels-brands",
+  "title": "Only Connect: Read the Brand Without Vowels!",
+  "format": "short",
+  "fps": 30,
+  "voice": "bm_george",
+  "edgeVoice": "en-GB-RyanNeural",
+  "ttsRate": "+6%",
+  "ttsPitch": "+0Hz",
+  "bgmStyle": "gameshow",
+  "showCaptions": true,
+  "seriesLabel": "THE HIDDEN LEDGER",
+  "scenes": [
+    {
+      "id": "hook",
+      "type": "hook-title",
+      "kicker": "MISSING VOWELS QUIZ",
+      "headline": "Read This Without Vowels!",
+      "subheadline": "Three famous global brands — 3 seconds each.",
+      "narration": "Missing Vowels challenge. All A, E, I, O, and U are gone — name the brand.",
+      "durationSec": 4.6,
+      "accent": "blue",
+      "sfx": "sub-boom"
+    },
+    {
+      "id": "mv1-starbucks",
+      "type": "missing-vowels",
+      "category": "GLOBAL BRANDS",
+      "difficulty": "EASY",
+      "disemvoweled": "ST RB CKS",
+      "answer": "STARBUCKS",
+      "narrationSetup": "Round one. Easy. Name this famous brand.",
+      "narrationReveal": "Starbucks!",
+      "narration": "Round one. Easy. Name this famous brand. Starbucks!",
+      "countdownSec": 3.0,
+      "durationSec": 9.4,
+      "accent": "blue",
+      "sfx": "whoosh"
+    },
+    {
+      "id": "mv2-mcdonalds",
+      "type": "missing-vowels",
+      "category": "GLOBAL BRANDS",
+      "difficulty": "MEDIUM",
+      "disemvoweled": "MC DNL DS",
+      "answer": "MCDONALDS",
+      "narrationSetup": "Round two. Medium. What brand is hiding here?",
+      "narrationReveal": "McDonald's!",
+      "narration": "Round two. Medium. What brand is hiding here? McDonald's!",
+      "countdownSec": 3.0,
+      "durationSec": 9.4,
+      "accent": "blue",
+      "sfx": "whoosh"
+    },
+    {
+      "id": "mv3-lamborghini",
+      "type": "missing-vowels",
+      "category": "LUXURY CARS",
+      "difficulty": "ONLY 1%",
+      "disemvoweled": "LMB RGH N",
+      "answer": "LAMBORGHINI",
+      "narrationSetup": "Round three. Hard mode. Read this luxury brand in three seconds.",
+      "narrationReveal": "Lamborghini!",
+      "narration": "Round three. Hard mode. Read this luxury brand in three seconds. Lamborghini!",
+      "countdownSec": 3.0,
+      "durationSec": 9.8,
+      "accent": "blue",
+      "sfx": "whoosh"
+    },
+    {
+      "id": "outro",
+      "type": "hook-title",
+      "kicker": "SCORE CHECK",
+      "headline": "Got All 3 in Time?",
+      "subheadline": "Comment your score & follow for more.",
+      "narration": "How fast did you read all three? Drop your score in the comments.",
+      "durationSec": 4.2,
+      "accent": "gold",
+      "sfx": "sub-boom"
+    }
+  ]
+}

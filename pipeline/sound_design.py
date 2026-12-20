@@ -1,13 +1,18 @@
 #!/usr/bin/env python3
 """
-Procedural Cinema Sound Design Engine (100% Free, Pure NumPy + SoundFile).
+Procedural Cinema & TV Game Show Sound Design Engine (100% Free, Pure NumPy + SoundFile).
 Zero external downloads, zero copyright risk, zero CI flakiness.
 
-Generates inside <episode_dir>/audio/:
-  - bgm_bed.wav   : Dark D-minor documentary underscore pad + subtle pulse
-  - sfx_track.wav : Frame-accurate transition SFX synced to storyboard.resolved.json
-                    ('sub-boom', 'whoosh', 'click', 'paper') + ironic-quiz cues
-                    (countdown 'tick' x3, dry 'buzzer' on wrongGuess, bright 'ding' on reveal)
+BGM Styles (via storyboard.json `bgmStyle`):
+  - "documentary" (default): Dark D-minor cinematic underscore pad + subtle pulse
+  - "gameshow"             : 120 BPM TV-studio tension pulse (Countdown / Millionaire feel)
+
+Synced SFX cues:
+  - Documentary: sub-boom, whoosh, click, paper
+  - ironic-quiz: tick x3, dry buzzer, satirical ding
+  - kelime-oyunu: tick x3, tile-flip per revealed letter, bright fanfare
+  - missing-vowels: tick x3, whoosh, bright fanfare
+  - lingo-word: rapid tile-flips on guess rows, tick x3, bright fanfare
 """
 
 import argparse
@@ -63,6 +68,43 @@ def make_bgm_bed(duration_sec: float) -> np.ndarray:
     return (bed / peak * 0.75).astype(np.float32)
 
 
+def make_gameshow_bgm(duration_sec: float) -> np.ndarray:
+    """120 BPM suspenseful TV game show pulse (clean, copyright-free)."""
+    n = int(round((duration_sec + 1.5) * SR))
+    t = np.linspace(0, duration_sec + 1.5, n, endpoint=False, dtype=np.float32)
+
+    beat_hz = 2.0  # 120 BPM
+    kick_env = np.exp(-((t * beat_hz) % 1.0) * 9.5)
+    bass = 0.38 * kick_env * np.sin(2.0 * np.pi * 65.41 * t)  # C2 muted pulse
+
+    # Alternating suspenseful arpeggio ostinato (eighth notes: 4 Hz)
+    step = (np.floor(t * 4.0).astype(np.int64)) % 4
+    arp_freqs = np.where(
+        step == 0,
+        261.63,  # C4
+        np.where(step == 1, 311.13, np.where(step == 2, 392.00, 311.13)),  # Eb4, G4, Eb4
+    ).astype(np.float32)
+    arp_env = np.exp(-((t * 4.0) % 1.0) * 7.5)
+    arp = 0.14 * arp_env * np.sin(2.0 * np.pi * np.cumsum(arp_freqs) / SR)
+
+    # Shimmering studio tension pad
+    pad = (
+        0.12 * np.sin(2.0 * np.pi * 130.81 * t)
+        + 0.08 * np.sin(2.0 * np.pi * 196.00 * t)
+        + 0.06 * np.sin(2.0 * np.pi * 233.08 * t)
+    ) * (0.7 + 0.3 * np.sin(2.0 * np.pi * 0.15 * t))
+
+    bed = bass + arp + pad
+
+    fade_in = min(n // 4, int(0.8 * SR))
+    fade_out = min(n // 4, int(1.6 * SR))
+    bed[:fade_in] *= np.linspace(0.0, 1.0, fade_in, dtype=np.float32)
+    bed[-fade_out:] *= np.linspace(1.0, 0.0, fade_out, dtype=np.float32)
+
+    peak = float(np.max(np.abs(bed))) or 1.0
+    return (bed / peak * 0.72).astype(np.float32)
+
+
 def sfx_sub_boom() -> np.ndarray:
     dur = 1.15
     n = int(dur * SR)
@@ -113,7 +155,6 @@ def sfx_paper(seed: int = 19) -> np.ndarray:
 
 
 def sfx_tick() -> np.ndarray:
-    """Crisp clock tick for ironic-quiz countdowns."""
     dur = 0.08
     n = int(dur * SR)
     t = np.linspace(0, dur, n, endpoint=False, dtype=np.float32)
@@ -123,8 +164,21 @@ def sfx_tick() -> np.ndarray:
     return (sig / peak * 0.65).astype(np.float32)
 
 
+def sfx_tile_flip() -> np.ndarray:
+    """Crisp mechanical TV-board letter tile snap."""
+    dur = 0.11
+    n = int(dur * SR)
+    t = np.linspace(0, dur, n, endpoint=False, dtype=np.float32)
+    env = np.exp(-t * 52.0)
+    sig = (
+        0.55 * np.sin(2.0 * np.pi * 780.0 * t)
+        + 0.45 * np.sin(2.0 * np.pi * 1560.0 * t)
+    ) * env
+    peak = float(np.max(np.abs(sig))) or 1.0
+    return (sig / peak * 0.62).astype(np.float32)
+
+
 def sfx_buzzer() -> np.ndarray:
-    """Dry satirical game-show wrong-answer buzz."""
     dur = 0.34
     n = int(dur * SR)
     t = np.linspace(0, dur, n, endpoint=False, dtype=np.float32)
@@ -139,7 +193,6 @@ def sfx_buzzer() -> np.ndarray:
 
 
 def sfx_ding() -> np.ndarray:
-    """Bright satirical bell ding for the corporate translation reveal."""
     dur = 0.95
     n = int(dur * SR)
     t = np.linspace(0, dur, n, endpoint=False, dtype=np.float32)
@@ -150,6 +203,22 @@ def sfx_ding() -> np.ndarray:
     )
     peak = float(np.max(np.abs(sig))) or 1.0
     return (sig / peak * 0.65).astype(np.float32)
+
+
+def sfx_fanfare() -> np.ndarray:
+    """Short bright TV game show correct-answer chord (C5-E5-G5-C6)."""
+    dur = 0.90
+    n = int(dur * SR)
+    t = np.linspace(0, dur, n, endpoint=False, dtype=np.float32)
+    notes = [(523.25, 0.0), (659.25, 0.06), (783.99, 0.12), (1046.50, 0.18)]
+    sig = np.zeros(n, dtype=np.float32)
+    for freq, delay in notes:
+        dt = np.maximum(0.0, t - delay)
+        active = (t >= delay).astype(np.float32)
+        env = active * np.clip(dt / 0.015, 0.0, 1.0) * np.exp(-dt * 4.2)
+        sig += 0.30 * env * np.sin(2.0 * np.pi * freq * dt)
+    peak = float(np.max(np.abs(sig))) or 1.0
+    return (sig / peak * 0.72).astype(np.float32)
 
 
 def place(track: np.ndarray, clip: np.ndarray, start_sec: float, gain: float = 1.0) -> None:
@@ -174,11 +243,12 @@ def main() -> None:
     sb = json.loads(resolved_path.read_text(encoding="utf-8"))
     scenes = sb.get("scenes", [])
     total_dur = float(sum(s.get("durationSec", 4.0) for s in scenes))
+    bgm_style = sb.get("bgmStyle", "documentary")
 
     audio_dir = ep_dir / "audio"
     audio_dir.mkdir(parents=True, exist_ok=True)
 
-    bgm = make_bgm_bed(total_dur)
+    bgm = make_gameshow_bgm(total_dur) if bgm_style == "gameshow" else make_bgm_bed(total_dur)
     bgm_path = audio_dir / "bgm_bed.wav"
     sf.write(str(bgm_path), bgm, SR)
 
@@ -186,19 +256,45 @@ def main() -> None:
     cursor = 0.0
     for idx, scene in enumerate(scenes):
         scene_dur = float(scene.get("durationSec", 4.0))
-        if scene.get("type") == "ironic-quiz":
+        stype = scene.get("type")
+        if stype == "ironic-quiz":
             setup_dur = float(scene.get("setupDurSec", scene_dur * 0.44))
             countdown_sec = float(scene.get("countdownSec", 2.2))
             place(sfx_track, sfx_whoosh(seed=50 + idx), max(0.0, cursor - 0.06), gain=0.45)
-            # 3 crisp ticking beats across countdown pause
             for k in range(3):
-                t_tick = cursor + setup_dur + (k * (countdown_sec / 3.0))
-                place(sfx_track, sfx_tick(), t_tick, gain=0.85)
-            # Dry buzzer on wrong guess slash
+                place(sfx_track, sfx_tick(), cursor + setup_dur + (k * countdown_sec / 3.0), gain=0.85)
             buzzer_t = cursor + setup_dur + countdown_sec
             place(sfx_track, sfx_buzzer(), buzzer_t, gain=0.78)
-            # Bright ding when ironic corporate translation slams in
             place(sfx_track, sfx_ding(), buzzer_t + 0.85, gain=0.82)
+        elif stype == "kelime-oyunu":
+            setup_dur = float(scene.get("setupDurSec", scene_dur * 0.42))
+            countdown_sec = float(scene.get("countdownSec", 3.0))
+            reveal_order = scene.get("revealOrder", [])
+            place(sfx_track, sfx_whoosh(seed=60 + idx), max(0.0, cursor - 0.05), gain=0.45)
+            for k in range(3):
+                place(sfx_track, sfx_tick(), cursor + setup_dur + (k * countdown_sec / 3.0), gain=0.72)
+            for r_idx in range(len(reveal_order)):
+                t_flip = cursor + setup_dur + ((r_idx + 0.35) / (len(reveal_order) + 0.35)) * countdown_sec
+                place(sfx_track, sfx_tile_flip(), t_flip, gain=0.85)
+            place(sfx_track, sfx_fanfare(), cursor + setup_dur + countdown_sec, gain=0.80)
+        elif stype == "missing-vowels":
+            setup_dur = float(scene.get("setupDurSec", scene_dur * 0.42))
+            countdown_sec = float(scene.get("countdownSec", 3.0))
+            place(sfx_track, sfx_whoosh(seed=70 + idx), max(0.0, cursor - 0.05), gain=0.48)
+            for k in range(3):
+                place(sfx_track, sfx_tick(), cursor + setup_dur + (k * countdown_sec / 3.0), gain=0.85)
+            place(sfx_track, sfx_fanfare(), cursor + setup_dur + countdown_sec, gain=0.80)
+        elif stype == "lingo-word":
+            setup_dur = float(scene.get("setupDurSec", scene_dur * 0.44))
+            countdown_sec = float(scene.get("countdownSec", 3.2))
+            place(sfx_track, sfx_whoosh(seed=80 + idx), max(0.0, cursor - 0.05), gain=0.42)
+            # Rapid tile flip pops for rows 1 & 2
+            for row_i in range(len(scene.get("guesses", []))):
+                for col_i in range(5):
+                    place(sfx_track, sfx_tile_flip(), cursor + (8 + row_i * 24 + col_i * 4) / 30.0, gain=0.48)
+            for k in range(3):
+                place(sfx_track, sfx_tick(), cursor + setup_dur + (k * countdown_sec / 3.0), gain=0.82)
+            place(sfx_track, sfx_fanfare(), cursor + setup_dur + countdown_sec, gain=0.82)
         else:
             sfx_kind = scene.get("sfx", "whoosh")
             if sfx_kind == "sub-boom":
@@ -215,7 +311,7 @@ def main() -> None:
     sfx_track = np.clip(sfx_track, -0.95, 0.95)
     sfx_path = audio_dir / "sfx_track.wav"
     sf.write(str(sfx_path), sfx_track, SR)
-    print(f"Generated cinema sound design: {bgm_path.name}, {sfx_path.name} ({total_dur:.2f}s)")
+    print(f"Generated {bgm_style} sound design: {bgm_path.name}, {sfx_path.name} ({total_dur:.2f}s)")
 
 
 if __name__ == "__main__":

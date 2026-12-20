@@ -12,6 +12,9 @@ import { PhoneMockup } from '../components/PhoneMockup';
 import { ChapterCard } from '../components/ChapterCard';
 import { SplitCompare } from '../components/SplitCompare';
 import { IronicQuizCard } from '../components/IronicQuizCard';
+import { KelimeOyunuCard } from '../components/KelimeOyunuCard';
+import { MissingVowelsCard } from '../components/MissingVowelsCard';
+import { LingoWordCard } from '../components/LingoWordCard';
 import { WordSyncedCaptions } from '../components/WordSyncedCaptions';
 
 function renderScene(scene: Scene, isShort: boolean): React.ReactNode {
@@ -34,6 +37,12 @@ function renderScene(scene: Scene, isShort: boolean): React.ReactNode {
       return <SplitCompare {...scene} isShort={isShort} />;
     case 'ironic-quiz':
       return <IronicQuizCard {...scene} isShort={isShort} />;
+    case 'kelime-oyunu':
+      return <KelimeOyunuCard {...scene} isShort={isShort} />;
+    case 'missing-vowels':
+      return <MissingVowelsCard {...scene} isShort={isShort} />;
+    case 'lingo-word':
+      return <LingoWordCard {...scene} isShort={isShort} />;
   }
 }
 

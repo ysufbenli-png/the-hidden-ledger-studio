@@ -110,6 +110,44 @@ export const IronicQuizSceneSchema = BaseSceneSchema.extend({
   setupDurSec: z.number().optional(),
 });
 
+const DifficultySchema = z.enum(['EASY', 'MEDIUM', 'HARD', 'ONLY 1%']).default('MEDIUM').optional();
+
+export const KelimeOyunuSceneSchema = BaseSceneSchema.extend({
+  type: z.literal('kelime-oyunu'),
+  clue: z.string().min(1),
+  answer: z.string().min(3).max(14),
+  revealOrder: z.array(z.number().int().min(0)).min(1).max(5),
+  difficulty: DifficultySchema,
+  narrationSetup: z.string().min(1).optional(),
+  narrationReveal: z.string().min(1).optional(),
+  countdownSec: z.number().min(1.5).max(6.0).default(3.0).optional(),
+  setupDurSec: z.number().optional(),
+});
+
+export const MissingVowelsSceneSchema = BaseSceneSchema.extend({
+  type: z.literal('missing-vowels'),
+  category: z.string().min(1),
+  disemvoweled: z.string().min(1),
+  answer: z.string().min(1),
+  difficulty: DifficultySchema,
+  narrationSetup: z.string().min(1).optional(),
+  narrationReveal: z.string().min(1).optional(),
+  countdownSec: z.number().min(1.5).max(6.0).default(3.0).optional(),
+  setupDurSec: z.number().optional(),
+});
+
+export const LingoWordSceneSchema = BaseSceneSchema.extend({
+  type: z.literal('lingo-word'),
+  clue: z.string().min(1),
+  answer: z.string().length(5),
+  guesses: z.array(z.string().length(5)).min(1).max(3),
+  difficulty: DifficultySchema,
+  narrationSetup: z.string().min(1).optional(),
+  narrationReveal: z.string().min(1).optional(),
+  countdownSec: z.number().min(1.5).max(6.0).default(3.2).optional(),
+  setupDurSec: z.number().optional(),
+});
+
 export const SceneSchema = z.discriminatedUnion('type', [
   HookTitleSceneSchema,
   KineticStatSceneSchema,
@@ -120,6 +158,9 @@ export const SceneSchema = z.discriminatedUnion('type', [
   ChapterCardSceneSchema,
   SplitCompareSceneSchema,
   IronicQuizSceneSchema,
+  KelimeOyunuSceneSchema,
+  MissingVowelsSceneSchema,
+  LingoWordSceneSchema,
 ]);
 
 export const WordTimestampSchema = z.object({
@@ -137,6 +178,7 @@ export const EpisodeStoryboardSchema = z.object({
   edgeVoice: z.string().optional(),
   ttsRate: z.string().optional(),
   ttsPitch: z.string().optional(),
+  bgmStyle: z.enum(['documentary', 'gameshow']).default('documentary').optional(),
   audioFile: z.string().optional(),
   showCaptions: z.boolean().default(true),
   seriesLabel: z.string().default('THE HIDDEN LEDGER'),

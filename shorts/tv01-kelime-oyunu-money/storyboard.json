@@ -1,0 +1,82 @@
+{
+  "id": "tv01-kelime-oyunu-money",
+  "title": "Guess the Word Before Letter 3 Flips (Money Edition)",
+  "format": "short",
+  "fps": 30,
+  "voice": "am_michael",
+  "edgeVoice": "en-US-GuyNeural",
+  "ttsRate": "+6%",
+  "ttsPitch": "+0Hz",
+  "bgmStyle": "gameshow",
+  "showCaptions": true,
+  "seriesLabel": "THE HIDDEN LEDGER",
+  "scenes": [
+    {
+      "id": "hook",
+      "type": "hook-title",
+      "kicker": "TV WORD GAME · 3 ROUNDS",
+      "headline": "Guess Before Letter 3 Flips!",
+      "subheadline": "Money Edition — Only 1% beat Level 3.",
+      "narration": "Three rounds. Guess the word before the third letter flips.",
+      "durationSec": 4.2,
+      "accent": "gold",
+      "sfx": "sub-boom"
+    },
+    {
+      "id": "r1-inflation",
+      "type": "kelime-oyunu",
+      "difficulty": "EASY",
+      "clue": "When prices keep climbing while your paycheck buys less every year.",
+      "answer": "INFLATION",
+      "revealOrder": [0, 4, 8],
+      "narrationSetup": "Level one. When prices climb while your paycheck buys less every year.",
+      "narrationReveal": "Inflation!",
+      "narration": "Level one. When prices climb while your paycheck buys less every year. Inflation!",
+      "countdownSec": 3.0,
+      "durationSec": 10.0,
+      "accent": "green",
+      "sfx": "whoosh"
+    },
+    {
+      "id": "r2-monopoly",
+      "type": "kelime-oyunu",
+      "difficulty": "MEDIUM",
+      "clue": "One single company controlling an entire market with zero real rivals.",
+      "answer": "MONOPOLY",
+      "revealOrder": [0, 3, 7],
+      "narrationSetup": "Level two. One company controlling an entire market with zero real rivals.",
+      "narrationReveal": "Monopoly!",
+      "narration": "Level two. One company controlling an entire market with zero real rivals. Monopoly!",
+      "countdownSec": 3.0,
+      "durationSec": 10.0,
+      "accent": "gold",
+      "sfx": "whoosh"
+    },
+    {
+      "id": "r3-bankrupt",
+      "type": "kelime-oyunu",
+      "difficulty": "ONLY 1%",
+      "clue": "Legally unable to pay your debts — also a famous spinning wheel wedge.",
+      "answer": "BANKRUPT",
+      "revealOrder": [0, 4, 7],
+      "narrationSetup": "Final level. Legally unable to pay your debts — and a famous game show wedge.",
+      "narrationReveal": "Bankrupt!",
+      "narration": "Final level. Legally unable to pay your debts — and a famous game show wedge. Bankrupt!",
+      "countdownSec": 3.0,
+      "durationSec": 10.2,
+      "accent": "red",
+      "sfx": "whoosh"
+    },
+    {
+      "id": "outro",
+      "type": "hook-title",
+      "kicker": "YOUR SCORE?",
+      "headline": "Comment 1/3, 2/3, or 3/3!",
+      "subheadline": "Follow for a new TV word game daily.",
+      "narration": "Drop your score in the comments — did you beat Level three?",
+      "durationSec": 4.2,
+      "accent": "gold",
+      "sfx": "sub-boom"
+    }
+  ]
+}

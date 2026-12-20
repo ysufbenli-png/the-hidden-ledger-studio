@@ -1,0 +1,82 @@
+{
+  "id": "tv02-kelime-oyunu-world",
+  "title": "Only 1% Beat Level 3 (Genius Word Reveal)",
+  "format": "short",
+  "fps": 30,
+  "voice": "am_michael",
+  "edgeVoice": "en-US-GuyNeural",
+  "ttsRate": "+6%",
+  "ttsPitch": "+0Hz",
+  "bgmStyle": "gameshow",
+  "showCaptions": true,
+  "seriesLabel": "THE HIDDEN LEDGER",
+  "scenes": [
+    {
+      "id": "hook",
+      "type": "hook-title",
+      "kicker": "TV WORD GAME · GENIUS MODE",
+      "headline": "Only 1% Beat Level 3",
+      "subheadline": "Guess the hidden word before time expires.",
+      "narration": "Easy to impossible. Can you guess all three hidden words before the timer ends?",
+      "durationSec": 4.4,
+      "accent": "gold",
+      "sfx": "sub-boom"
+    },
+    {
+      "id": "r1-passport",
+      "type": "kelime-oyunu",
+      "difficulty": "EASY",
+      "clue": "The stamped booklet that lets you legally cross international borders.",
+      "answer": "PASSPORT",
+      "revealOrder": [0, 3, 7],
+      "narrationSetup": "Level one. The stamped booklet that lets you cross international borders.",
+      "narrationReveal": "Passport!",
+      "narration": "Level one. The stamped booklet that lets you cross international borders. Passport!",
+      "countdownSec": 3.0,
+      "durationSec": 9.8,
+      "accent": "green",
+      "sfx": "whoosh"
+    },
+    {
+      "id": "r2-algorithm",
+      "type": "kelime-oyunu",
+      "difficulty": "MEDIUM",
+      "clue": "The invisible code deciding which video appears on your screen right now.",
+      "answer": "ALGORITHM",
+      "revealOrder": [0, 4, 8],
+      "narrationSetup": "Level two. The invisible code picking which video appears on your screen right now.",
+      "narrationReveal": "Algorithm!",
+      "narration": "Level two. The invisible code picking which video appears on your screen right now. Algorithm!",
+      "countdownSec": 3.0,
+      "durationSec": 10.2,
+      "accent": "gold",
+      "sfx": "whoosh"
+    },
+    {
+      "id": "r3-labyrinth",
+      "type": "kelime-oyunu",
+      "difficulty": "ONLY 1%",
+      "clue": "A confusing one-way maze designed so you never find the exit fast.",
+      "answer": "LABYRINTH",
+      "revealOrder": [0, 3, 8],
+      "narrationSetup": "Level three. A twisting maze designed so it is almost impossible to leave.",
+      "narrationReveal": "Labyrinth!",
+      "narration": "Level three. A twisting maze designed so it is almost impossible to leave. Labyrinth!",
+      "countdownSec": 3.0,
+      "durationSec": 10.2,
+      "accent": "red",
+      "sfx": "whoosh"
+    },
+    {
+      "id": "outro",
+      "type": "hook-title",
+      "kicker": "RESULT CHECK",
+      "headline": "Did You Get 3 / 3?",
+      "subheadline": "Subscribe for tomorrow's challenge.",
+      "narration": "Comment your exact score — and subscribe for tomorrow's word challenge.",
+      "durationSec": 4.2,
+      "accent": "gold",
+      "sfx": "sub-boom"
+    }
+  ]
+}

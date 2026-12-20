@@ -1,0 +1,82 @@
+{
+  "id": "tv06-lingo-5letter-02",
+  "title": "Only 4% Solve All 3 Lingo Boards!",
+  "format": "short",
+  "fps": 30,
+  "voice": "am_michael",
+  "edgeVoice": "en-US-GuyNeural",
+  "ttsRate": "+6%",
+  "ttsPitch": "+0Hz",
+  "bgmStyle": "gameshow",
+  "showCaptions": true,
+  "seriesLabel": "THE HIDDEN LEDGER",
+  "scenes": [
+    {
+      "id": "hook",
+      "type": "hook-title",
+      "kicker": "LINGO SPEED ROUND",
+      "headline": "Only 4% Go 3 For 3!",
+      "subheadline": "Three 5-letter boards. Zero pausing.",
+      "narration": "Lingo speed round. Only four percent sweep all three boards.",
+      "durationSec": 4.2,
+      "accent": "green",
+      "sfx": "sub-boom"
+    },
+    {
+      "id": "l1-brain",
+      "type": "lingo-word",
+      "difficulty": "EASY",
+      "clue": "The organ marketing tricks try to hack every single day.",
+      "answer": "BRAIN",
+      "guesses": ["BREAD", "BRINK"],
+      "narrationSetup": "Board one. The organ marketing tricks hack every day.",
+      "narrationReveal": "Brain!",
+      "narration": "Board one. The organ marketing tricks hack every day. Brain!",
+      "countdownSec": 3.2,
+      "durationSec": 10.0,
+      "accent": "green",
+      "sfx": "whoosh"
+    },
+    {
+      "id": "l2-price",
+      "type": "lingo-word",
+      "difficulty": "MEDIUM",
+      "clue": "The number on the tag — rarely the real cost.",
+      "answer": "PRICE",
+      "guesses": ["PRIZE", "PRIME"],
+      "narrationSetup": "Board two. The number on the tag that hides the real cost.",
+      "narrationReveal": "Price!",
+      "narration": "Board two. The number on the tag that hides the real cost. Price!",
+      "countdownSec": 3.2,
+      "durationSec": 10.2,
+      "accent": "gold",
+      "sfx": "whoosh"
+    },
+    {
+      "id": "l3-trick",
+      "type": "lingo-word",
+      "difficulty": "ONLY 1%",
+      "clue": "A clever psychological illusion hiding in plain sight.",
+      "answer": "TRICK",
+      "guesses": ["TRACK", "TRUCK"],
+      "narrationSetup": "Final board. A clever illusion hiding in plain sight.",
+      "narrationReveal": "Trick!",
+      "narration": "Final board. A clever illusion hiding in plain sight. Trick!",
+      "countdownSec": 3.2,
+      "durationSec": 10.0,
+      "accent": "red",
+      "sfx": "whoosh"
+    },
+    {
+      "id": "outro",
+      "type": "hook-title",
+      "kicker": "RESULT CHECK",
+      "headline": "Drop Your Score Below!",
+      "subheadline": "Follow for daily TV word puzzles.",
+      "narration": "Drop your score in the comments — see you tomorrow.",
+      "durationSec": 4.2,
+      "accent": "green",
+      "sfx": "sub-boom"
+    }
+  ]
+}

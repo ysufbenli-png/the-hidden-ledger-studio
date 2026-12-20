@@ -186,12 +186,14 @@ def main() -> None:
     for idx, scene in enumerate(sb["scenes"]):
         scene_wav = audio_dir / f"scene_{idx:02d}_{scene['id']}.wav"
 
+        reveal_text = scene.get("narrationPunchline") or scene.get("narrationReveal")
         if (
-            scene.get("type") == "ironic-quiz"
+            scene.get("type") in ("ironic-quiz", "kelime-oyunu", "missing-vowels", "lingo-word")
             and scene.get("narrationSetup")
-            and scene.get("narrationPunchline")
+            and reveal_text
         ):
-            countdown_sec = float(scene.get("countdownSec", 2.2))
+            default_cd = 2.2 if scene.get("type") == "ironic-quiz" else 3.0
+            countdown_sec = float(scene.get("countdownSec", default_cd))
             setup_wav = audio_dir / f"scene_{idx:02d}_setup.wav"
             gap_wav = audio_dir / f"scene_{idx:02d}_gap.wav"
             punch_wav = audio_dir / f"scene_{idx:02d}_punch.wav"
@@ -207,7 +209,7 @@ def main() -> None:
             )
             create_silence_wav(gap_wav, countdown_sec)
             generate_segment_audio(
-                scene["narrationPunchline"],
+                reveal_text,
                 punch_wav,
                 kokoro_voice=kokoro_voice,
                 edge_voice=edge_voice,

@@ -1,0 +1,82 @@
+{
+  "id": "tv04-missing-vowels-tech",
+  "title": "Read the Tech Word Without Vowels (Hard Mode)",
+  "format": "short",
+  "fps": 30,
+  "voice": "bm_george",
+  "edgeVoice": "en-GB-RyanNeural",
+  "ttsRate": "+6%",
+  "ttsPitch": "+0Hz",
+  "bgmStyle": "gameshow",
+  "showCaptions": true,
+  "seriesLabel": "THE HIDDEN LEDGER",
+  "scenes": [
+    {
+      "id": "hook",
+      "type": "hook-title",
+      "kicker": "MISSING VOWELS · TECH EDITION",
+      "headline": "Only Tech Brains Pass!",
+      "subheadline": "Every vowel removed. Three seconds per round.",
+      "narration": "Tech Missing Vowels. Can your brain fill the gaps in three seconds?",
+      "durationSec": 4.4,
+      "accent": "blue",
+      "sfx": "sub-boom"
+    },
+    {
+      "id": "mv1-bluetooth",
+      "type": "missing-vowels",
+      "category": "EVERYDAY TECH",
+      "difficulty": "EASY",
+      "disemvoweled": "BL T TH",
+      "answer": "BLUETOOTH",
+      "narrationSetup": "Round one. You use this wireless tech every single day.",
+      "narrationReveal": "Bluetooth!",
+      "narration": "Round one. You use this wireless tech every single day. Bluetooth!",
+      "countdownSec": 3.0,
+      "durationSec": 9.4,
+      "accent": "blue",
+      "sfx": "whoosh"
+    },
+    {
+      "id": "mv2-password",
+      "type": "missing-vowels",
+      "category": "CYBER SECURITY",
+      "difficulty": "MEDIUM",
+      "disemvoweled": "PS SW RD",
+      "answer": "PASSWORD",
+      "narrationSetup": "Round two. Something you forget on every single website.",
+      "narrationReveal": "Password!",
+      "narration": "Round two. Something you forget on every single website. Password!",
+      "countdownSec": 3.0,
+      "durationSec": 9.4,
+      "accent": "blue",
+      "sfx": "whoosh"
+    },
+    {
+      "id": "mv3-cybersecurity",
+      "type": "missing-vowels",
+      "category": "HARD MODE",
+      "difficulty": "ONLY 1%",
+      "disemvoweled": "CY BR SC RTY",
+      "answer": "CYBERSECURITY",
+      "narrationSetup": "Final round. Only one percent read this before the buzzer.",
+      "narrationReveal": "Cybersecurity!",
+      "narration": "Final round. Only one percent read this before the buzzer. Cybersecurity!",
+      "countdownSec": 3.0,
+      "durationSec": 9.6,
+      "accent": "blue",
+      "sfx": "whoosh"
+    },
+    {
+      "id": "outro",
+      "type": "hook-title",
+      "kicker": "TIME UP",
+      "headline": "Comment Your Score Below!",
+      "subheadline": "Follow for daily Missing Vowels rounds.",
+      "narration": "Score check! One, two, or three out of three?",
+      "durationSec": 4.2,
+      "accent": "gold",
+      "sfx": "sub-boom"
+    }
+  ]
+}
