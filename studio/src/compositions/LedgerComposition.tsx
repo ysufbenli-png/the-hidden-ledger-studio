@@ -15,12 +15,18 @@ import { IronicQuizCard } from '../components/IronicQuizCard';
 import { KelimeOyunuCard } from '../components/KelimeOyunuCard';
 import { MissingVowelsCard } from '../components/MissingVowelsCard';
 import { LingoWordCard } from '../components/LingoWordCard';
+import { PassaparolaWheel } from '../components/PassaparolaWheel';
 import { WordSyncedCaptions } from '../components/WordSyncedCaptions';
 
-function renderScene(scene: Scene, isShort: boolean): React.ReactNode {
+function renderScene(
+  scene: Scene,
+  isShort: boolean,
+  bgmStyle?: 'documentary' | 'gameshow' | 'fun-gameshow',
+  computedPriorStates?: Record<string, 'correct' | 'wrong'>
+): React.ReactNode {
   switch (scene.type) {
     case 'hook-title':
-      return <HookTitle {...scene} isShort={isShort} />;
+      return <HookTitle {...scene} isShort={isShort} bgmStyle={bgmStyle} />;
     case 'kinetic-stat':
       return <KineticStat {...scene} isShort={isShort} />;
     case 'animated-chart':
@@ -43,6 +49,14 @@ function renderScene(scene: Scene, isShort: boolean): React.ReactNode {
       return <MissingVowelsCard {...scene} isShort={isShort} />;
     case 'lingo-word':
       return <LingoWordCard {...scene} isShort={isShort} />;
+    case 'passaparola-wheel':
+      return (
+        <PassaparolaWheel
+          {...scene}
+          isShort={isShort}
+          computedPriorStates={computedPriorStates}
+        />
+      );
   }
 }
 
@@ -53,34 +67,59 @@ export const LedgerComposition: React.FC<{ storyboard: EpisodeStoryboard; isShor
   const { fps } = useVideoConfig();
 
   let cursorFrame = 0;
+  let runningWheelStates: Record<string, 'correct' | 'wrong'> = {};
   const scheduled = storyboard.scenes.map((scene, index) => {
     const durationInFrames = Math.max(1, Math.round(scene.durationSec * fps));
     const from = cursorFrame;
     cursorFrame += durationInFrames;
-    return { scene, index, from, durationInFrames };
+
+    let priorStatesSnapshot: Record<string, 'correct' | 'wrong'> | undefined;
+    if (scene.type === 'passaparola-wheel') {
+      priorStatesSnapshot = { ...(scene.priorStates ?? {}), ...runningWheelStates };
+      runningWheelStates = {
+        ...runningWheelStates,
+        [scene.letter]: scene.outcome,
+      };
+    }
+
+    return { scene, index, from, durationInFrames, priorStatesSnapshot };
   });
 
   return (
     <AbsoluteFill>
       <FilmBackdrop isShort={isShort} bgmStyle={storyboard.bgmStyle} />
 
-      {scheduled.map(({ scene, index, from, durationInFrames }) => (
-        <Sequence key={scene.id} from={from} durationInFrames={durationInFrames}>
-          <SceneWrapper
-            durationInFrames={durationInFrames}
-            isShort={isShort}
-            seriesLabel={storyboard.seriesLabel}
-            source={scene.source}
-            sceneIndex={index}
-            totalScenes={storyboard.scenes.length}
-          >
-            {renderScene(scene, isShort)}
-          </SceneWrapper>
-        </Sequence>
-      ))}
+      {scheduled.map(({ scene, index, from, durationInFrames, priorStatesSnapshot }) => {
+        const isWheel = scene.type === 'passaparola-wheel';
+        const prevIsWheel = index > 0 && scheduled[index - 1].scene.type === 'passaparola-wheel';
+        const nextIsWheel =
+          index < scheduled.length - 1 && scheduled[index + 1].scene.type === 'passaparola-wheel';
+        return (
+          <Sequence key={scene.id} from={from} durationInFrames={durationInFrames}>
+            <SceneWrapper
+              durationInFrames={durationInFrames}
+              isShort={isShort}
+              seriesLabel={storyboard.seriesLabel}
+              source={scene.source}
+              sceneIndex={index}
+              totalScenes={storyboard.scenes.length}
+              bgmStyle={storyboard.bgmStyle}
+              noFadeIn={isWheel && prevIsWheel}
+              noFadeOut={isWheel && nextIsWheel}
+              staticCamera={isWheel}
+            >
+              {renderScene(scene, isShort, storyboard.bgmStyle, priorStatesSnapshot)}
+            </SceneWrapper>
+          </Sequence>
+        );
+      })}
 
       {storyboard.showCaptions && (
-        <WordSyncedCaptions words={storyboard.wordTimestamps} isShort={isShort} />
+        <WordSyncedCaptions
+          words={storyboard.wordTimestamps}
+          isShort={isShort}
+          bgmStyle={storyboard.bgmStyle}
+        />
       )}
 
       {storyboard.audioFile && <Audio src={staticFile(storyboard.audioFile)} />}

@@ -188,11 +188,16 @@ def main() -> None:
 
         reveal_text = scene.get("narrationPunchline") or scene.get("narrationReveal")
         if (
-            scene.get("type") in ("ironic-quiz", "kelime-oyunu", "missing-vowels", "lingo-word")
+            scene.get("type") in ("ironic-quiz", "kelime-oyunu", "missing-vowels", "lingo-word", "passaparola-wheel")
             and scene.get("narrationSetup")
             and reveal_text
         ):
-            default_cd = 2.2 if scene.get("type") == "ironic-quiz" else 3.0
+            if scene.get("type") == "passaparola-wheel":
+                default_cd = 1.8
+            elif scene.get("type") == "ironic-quiz":
+                default_cd = 2.2
+            else:
+                default_cd = 3.0
             countdown_sec = float(scene.get("countdownSec", default_cd))
             setup_wav = audio_dir / f"scene_{idx:02d}_setup.wav"
             gap_wav = audio_dir / f"scene_{idx:02d}_gap.wav"

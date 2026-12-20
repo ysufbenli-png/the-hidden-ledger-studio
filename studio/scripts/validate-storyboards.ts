@@ -62,8 +62,15 @@ for (const file of files) {
     'kelime-oyunu',
     'missing-vowels',
     'lingo-word',
+    'passaparola-wheel',
   ]);
-  const QUIZ_TYPES = new Set(['ironic-quiz', 'kelime-oyunu', 'missing-vowels', 'lingo-word']);
+  const QUIZ_TYPES = new Set([
+    'ironic-quiz',
+    'kelime-oyunu',
+    'missing-vowels',
+    'lingo-word',
+    'passaparola-wheel',
+  ]);
 
   for (let i = 0; i < sb.scenes.length; i++) {
     const scene = sb.scenes[i];

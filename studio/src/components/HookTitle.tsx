@@ -3,7 +3,10 @@ import { interpolate, spring, useCurrentFrame, useVideoConfig } from 'remotion';
 import { ACCENT_MAP, COLORS, FONTS, SPRINGS } from '../theme/tokens';
 import type { Scene } from '../schemas/storyboard';
 
-type HookProps = Extract<Scene, { type: 'hook-title' }> & { isShort: boolean };
+type HookProps = Extract<Scene, { type: 'hook-title' }> & {
+  isShort: boolean;
+  bgmStyle?: 'documentary' | 'gameshow' | 'fun-gameshow';
+};
 
 export const HookTitle: React.FC<HookProps> = ({
   kicker,
@@ -11,9 +14,11 @@ export const HookTitle: React.FC<HookProps> = ({
   subheadline,
   accent = 'gold',
   isShort,
+  bgmStyle = 'documentary',
 }) => {
   const frame = useCurrentFrame();
   const { fps } = useVideoConfig();
+  const isFun = bgmStyle === 'fun-gameshow';
   const color = ACCENT_MAP[accent].hex;
   const soft = ACCENT_MAP[accent].soft;
 
@@ -35,6 +40,100 @@ export const HookTitle: React.FC<HookProps> = ({
   // Extract a bold symbol/number for the giant cinema watermark
   const numMatch = headline.match(/\$[\d,.]+[BMK]?|\d+%/);
   const watermark = numMatch ? numMatch[0] : '$';
+
+  if (isFun) {
+    return (
+      <div
+        style={{
+          position: 'relative',
+          width: '100%',
+          maxWidth: isShort ? 920 : 1280,
+          padding: isShort ? '64px 36px' : '56px 56px',
+          display: 'flex',
+          flexDirection: 'column',
+          alignItems: 'center',
+          textAlign: 'center',
+          gap: isShort ? 34 : 26,
+        }}
+      >
+        {kicker && (
+          <div
+            style={{
+              transform: `scale(${badgeProgress}) rotate(-2deg)`,
+              padding: isShort ? '14px 34px' : '12px 30px',
+              borderRadius: 999,
+              border: '4px solid #FFFFFF',
+              backgroundColor: '#FDE047',
+              color: '#1E1B4B',
+              fontFamily: FONTS.display,
+              fontSize: isShort ? 30 : 26,
+              fontWeight: 700,
+              letterSpacing: 3,
+              textTransform: 'uppercase',
+              boxShadow: '0 8px 0 rgba(30,27,75,0.28), 0 16px 32px rgba(30,27,75,0.28)',
+            }}
+          >
+            {kicker}
+          </div>
+        )}
+
+        <h1
+          style={{
+            margin: 0,
+            fontFamily: FONTS.display,
+            fontSize: isShort ? 98 : 108,
+            fontWeight: 700,
+            lineHeight: 1.02,
+            color: '#FFFFFF',
+            transform: `translateY(${(1 - titleProgress) * 32}px) scale(${0.92 + 0.08 * titleProgress})`,
+            opacity: titleProgress,
+            textShadow: '0 8px 0 rgba(30,27,75,0.42), 0 18px 34px rgba(30,27,75,0.45)',
+            letterSpacing: 0.5,
+          }}
+        >
+          {headline}
+        </h1>
+
+        <div
+          style={{
+            width: `${lineWidth * (isShort ? 0.68 : 0.44)}%`,
+            height: 10,
+            background: 'linear-gradient(90deg, #FDE047, #FB7185, #34D399)',
+            boxShadow: '0 6px 20px rgba(30,27,75,0.32)',
+            borderRadius: 999,
+            border: '2px solid rgba(255,255,255,0.8)',
+          }}
+        />
+
+        {subheadline && (
+          <div
+            style={{
+              opacity: subOpacity,
+              padding: isShort ? '16px 32px' : '14px 28px',
+              borderRadius: 26,
+              backgroundColor: 'rgba(30,27,75,0.48)',
+              border: '2.5px solid rgba(255,255,255,0.38)',
+              boxShadow: '0 10px 26px rgba(30,27,75,0.28)',
+            }}
+          >
+            <p
+              style={{
+                margin: 0,
+                maxWidth: isShort ? 800 : 940,
+                fontFamily: FONTS.display,
+                fontSize: isShort ? 38 : 32,
+                fontWeight: 600,
+                lineHeight: 1.28,
+                color: '#FFFFFF',
+              }}
+            >
+              {subheadline}
+            </p>
+          </div>
+        )}
+      </div>
+    );
+  }
 
   return (
     <div

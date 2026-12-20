@@ -11,7 +11,7 @@ const PARTICLES = Array.from({ length: 20 }, (_, i) => ({
   phase: i * 1.3,
 }));
 
-export const FilmBackdrop: React.FC<{ isShort?: boolean; bgmStyle?: 'documentary' | 'gameshow' }> = ({
+export const FilmBackdrop: React.FC<{ isShort?: boolean; bgmStyle?: 'documentary' | 'gameshow' | 'fun-gameshow' }> = ({
   isShort = false,
   bgmStyle = 'documentary',
 }) => {
@@ -25,6 +25,115 @@ export const FilmBackdrop: React.FC<{ isShort?: boolean; bgmStyle?: 'documentary
   const gridOffset = (frame * 0.3) % 80;
   const beamShift = interpolate(frame % 420, [0, 210, 420], [-12, 12, -12]);
   const progress = Math.min(1, frame / Math.max(1, durationInFrames - 1));
+
+  if (bgmStyle === 'fun-gameshow') {
+    const bubbleColors = ['#FDE047', '#FB7185', '#34D399', '#38BDF8', '#F472B6'];
+    const rayAngle = (frame * 0.16) % 360;
+    return (
+      <AbsoluteFill style={{ backgroundColor: '#4F46E5', overflow: 'hidden' }}>
+        {/* Cheerful bright turquoise-sky-to-indigo TV game show stage */}
+        <AbsoluteFill
+          style={{
+            background:
+              'radial-gradient(circle at 50% 34%, #2DD4BF 0%, #0EA5E9 34%, #4F46E5 78%, #312E81 100%)',
+          }}
+        />
+
+        {/* Slowly rotating carnival / TV-studio sunburst rays */}
+        <AbsoluteFill
+          style={{
+            display: 'flex',
+            justifyContent: 'center',
+            alignItems: 'center',
+            pointerEvents: 'none',
+          }}
+        >
+          <div
+            style={{
+              position: 'absolute',
+              width: isShort ? 2600 : 2800,
+              height: isShort ? 2600 : 2800,
+              top: isShort ? '34%' : '45%',
+              left: '50%',
+              transform: `translate(-50%, -50%) rotate(${rayAngle}deg)`,
+              background:
+                'repeating-conic-gradient(from 0deg, rgba(255,255,255,0.12) 0deg 12deg, rgba(255,255,255,0) 12deg 24deg)',
+              borderRadius: '50%',
+            }}
+          />
+        </AbsoluteFill>
+
+        {/* Warm sunny spotlight glow behind wheel */}
+        <AbsoluteFill
+          style={{
+            background:
+              `radial-gradient(circle at 50% ${isShort ? 34 : 44}%, rgba(254,240,138,0.28) 0%, transparent 44%)`,
+            pointerEvents: 'none',
+          }}
+        />
+
+        {/* Cheerful floating confetti & pastel bokeh bubbles */}
+        <AbsoluteFill style={{ pointerEvents: 'none' }}>
+          {PARTICLES.map((p, idx) => {
+            const yPos = (p.y - frame * (p.speed * 1.15) + 200) % 100;
+            const xDrift = p.x + Math.sin(frame * 0.03 + p.phase) * 2.2;
+            const color = bubbleColors[idx % bubbleColors.length];
+            const size = p.size * 2.6 + (idx % 3) * 5;
+            const opacity = 0.22 + 0.16 * Math.sin(frame * 0.045 + p.phase);
+            return (
+              <div
+                key={idx}
+                style={{
+                  position: 'absolute',
+                  left: `${xDrift}%`,
+                  top: `${yPos}%`,
+                  width: size,
+                  height: size,
+                  borderRadius: idx % 4 === 0 ? 8 : '50%',
+                  transform: `rotate(${frame * 1.1 + idx * 35}deg)`,
+                  backgroundColor: color,
+                  opacity,
+                  boxShadow: `0 0 ${size * 0.8}px ${color}`,
+                }}
+              />
+            );
+          })}
+        </AbsoluteFill>
+
+        {/* Soft bottom radial depth so cards pop nicely */}
+        <AbsoluteFill
+          style={{
+            background:
+              'radial-gradient(ellipse at 50% 42%, transparent 56%, rgba(49, 46, 129, 0.36) 100%)',
+            pointerEvents: 'none',
+          }}
+        />
+
+        {/* Rainbow-gold top progress bar */}
+        <div
+          style={{
+            position: 'absolute',
+            top: 0,
+            left: 0,
+            right: 0,
+            height: isShort ? 10 : 7,
+            backgroundColor: 'rgba(255,255,255,0.22)',
+            zIndex: 50,
+          }}
+        >
+          <div
+            style={{
+              width: `${progress * 100}%`,
+              height: '100%',
+              background: 'linear-gradient(90deg, #FACC15, #FB7185, #34D399)',
+              boxShadow: '0 0 18px rgba(250,204,21,0.85)',
+              borderRadius: '0 6px 6px 0',
+            }}
+          />
+        </div>
+      </AbsoluteFill>
+    );
+  }
 
   if (bgmStyle === 'gameshow') {
     const particleColors = ['#FACC15', '#38BDF8', '#FB7185'];

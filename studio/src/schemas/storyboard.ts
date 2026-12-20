@@ -148,6 +148,22 @@ export const LingoWordSceneSchema = BaseSceneSchema.extend({
   setupDurSec: z.number().optional(),
 });
 
+export const PassaparolaWheelSceneSchema = BaseSceneSchema.extend({
+  type: z.literal('passaparola-wheel'),
+  wheelLetters: z.array(z.string().min(1).max(2)).min(6).max(26),
+  letter: z.string().min(1).max(2),
+  priorStates: z.record(z.string(), z.enum(['correct', 'wrong'])).default({}).optional(),
+  question: z.string().min(1),
+  guessedAnswer: z.string().min(1),
+  correctAnswer: z.string().min(1),
+  outcome: z.enum(['correct', 'wrong']),
+  category: z.string().optional(),
+  narrationSetup: z.string().min(1).optional(),
+  narrationReveal: z.string().min(1).optional(),
+  countdownSec: z.number().min(1.2).max(4.5).default(1.8).optional(),
+  setupDurSec: z.number().optional(),
+});
+
 export const SceneSchema = z.discriminatedUnion('type', [
   HookTitleSceneSchema,
   KineticStatSceneSchema,
@@ -161,6 +177,7 @@ export const SceneSchema = z.discriminatedUnion('type', [
   KelimeOyunuSceneSchema,
   MissingVowelsSceneSchema,
   LingoWordSceneSchema,
+  PassaparolaWheelSceneSchema,
 ]);
 
 export const WordTimestampSchema = z.object({
@@ -178,7 +195,7 @@ export const EpisodeStoryboardSchema = z.object({
   edgeVoice: z.string().optional(),
   ttsRate: z.string().optional(),
   ttsPitch: z.string().optional(),
-  bgmStyle: z.enum(['documentary', 'gameshow']).default('documentary').optional(),
+  bgmStyle: z.enum(['documentary', 'gameshow', 'fun-gameshow']).default('documentary').optional(),
   audioFile: z.string().optional(),
   showCaptions: z.boolean().default(true),
   seriesLabel: z.string().default('THE HIDDEN LEDGER'),

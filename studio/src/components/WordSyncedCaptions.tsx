@@ -6,6 +6,7 @@ import type { WordTimestamp } from '../schemas/storyboard';
 interface CaptionsProps {
   words?: WordTimestamp[];
   isShort: boolean;
+  bgmStyle?: 'documentary' | 'gameshow' | 'fun-gameshow';
 }
 
 const END_PUNCT = /[.!?—:;]$/;
@@ -46,9 +47,10 @@ function buildPhrases(words: WordTimestamp[], maxWords: number): { words: WordTi
   return phrases;
 }
 
-export const WordSyncedCaptions: React.FC<CaptionsProps> = ({ words, isShort }) => {
+export const WordSyncedCaptions: React.FC<CaptionsProps> = ({ words, isShort, bgmStyle = 'documentary' }) => {
   const frame = useCurrentFrame();
   const { fps } = useVideoConfig();
+  const isFun = bgmStyle === 'fun-gameshow';
 
   const phrases = useMemo(() => {
     if (!words || words.length === 0) return [];
@@ -82,10 +84,10 @@ export const WordSyncedCaptions: React.FC<CaptionsProps> = ({ words, isShort }) 
       <div
         style={{
           padding: isShort ? '16px 30px' : '12px 26px',
-          borderRadius: 18,
-          backgroundColor: 'rgba(5, 8, 16, 0.88)',
-          border: `1.5px solid rgba(248, 250, 252, 0.14)`,
-          boxShadow: '0 14px 44px rgba(0,0,0,0.68)',
+          borderRadius: isFun ? 26 : 18,
+          backgroundColor: isFun ? 'rgba(30, 27, 75, 0.90)' : 'rgba(5, 8, 16, 0.88)',
+          border: isFun ? '3px solid #FDE047' : '1.5px solid rgba(248, 250, 252, 0.14)',
+          boxShadow: isFun ? '0 10px 30px rgba(30,27,75,0.45)' : '0 14px 44px rgba(0,0,0,0.68)',
           display: 'flex',
           flexWrap: 'wrap',
           justifyContent: 'center',
@@ -101,13 +103,23 @@ export const WordSyncedCaptions: React.FC<CaptionsProps> = ({ words, isShort }) 
             <span
               key={`${w.start}-${i}`}
               style={{
-                fontFamily: FONTS.sans,
-                fontSize: isShort ? 46 : 30,
-                fontWeight: isCurrent ? 800 : 600,
-                color: isCurrent ? COLORS.goldLight : isPast ? COLORS.text : 'rgba(248,250,252,0.62)',
+                fontFamily: isFun ? FONTS.display : FONTS.sans,
+                fontSize: isShort ? (isFun ? 48 : 46) : 30,
+                fontWeight: isFun ? 700 : isCurrent ? 800 : 600,
+                color: isCurrent
+                  ? isFun
+                    ? '#FDE047'
+                    : COLORS.goldLight
+                  : isPast
+                    ? COLORS.text
+                    : 'rgba(248,250,252,0.72)',
                 transform: isCurrent ? 'scale(1.09)' : 'scale(1)',
                 display: 'inline-block',
-                textShadow: isCurrent ? `0 0 22px rgba(245,158,11,0.65)` : undefined,
+                textShadow: isCurrent
+                  ? isFun
+                    ? '0 0 18px rgba(253,224,71,0.55)'
+                    : '0 0 22px rgba(245,158,11,0.65)'
+                  : undefined,
                 padding: isCurrent ? '0 3px' : 0,
               }}
             >

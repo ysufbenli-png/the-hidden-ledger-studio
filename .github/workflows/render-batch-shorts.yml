@@ -15,6 +15,7 @@ on:
           - batch-4
           - batch-quiz
           - batch-tv
+          - batch-passaparola
       edge_voice:
         description: 'Free fallback Edge-TTS voice (overridden by storyboard.json edgeVoice if set)'
         required: false
@@ -48,6 +49,9 @@ jobs:
               ;;
             batch-tv)
               PATHS='["shorts/tv01-kelime-oyunu-money","shorts/tv02-kelime-oyunu-world","shorts/tv03-missing-vowels-brands","shorts/tv04-missing-vowels-tech","shorts/tv05-lingo-5letter-01","shorts/tv06-lingo-5letter-02"]'
+              ;;
+            batch-passaparola)
+              PATHS='["shorts/p01-passaparola-wheel-01"]'
               ;;
             *)
               echo "Unknown batch: ${{ inputs.batch }}"

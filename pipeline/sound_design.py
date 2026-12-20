@@ -105,6 +105,69 @@ def make_gameshow_bgm(duration_sec: float) -> np.ndarray:
     return (bed / peak * 0.72).astype(np.float32)
 
 
+def make_fun_gameshow_bgm(duration_sec: float) -> np.ndarray:
+    """Cheerful 124 BPM major-key (C-G-Am-F) bouncy TV game show groove (copyright-free)."""
+    n = int(round((duration_sec + 1.5) * SR))
+    t = np.linspace(0, duration_sec + 1.5, n, endpoint=False, dtype=np.float32)
+
+    beat_hz = 124.0 / 60.0  # 124 BPM
+    beat_phase = t * beat_hz
+    bar_idx = (np.floor(beat_phase / 4.0).astype(np.int64)) % 4
+
+    # Bouncy C - G - Am - F bass roots
+    bass_freq = np.where(
+        bar_idx == 0, 130.81, np.where(bar_idx == 1, 98.00, np.where(bar_idx == 2, 110.00, 87.31))
+    ).astype(np.float32)
+    kick_env = np.exp(-(beat_phase % 1.0) * 8.5)
+    bass_env = np.exp(-((beat_phase * 2.0) % 1.0) * 7.0)
+    kick = 0.34 * kick_env * np.sin(2.0 * np.pi * (52.0 + 70.0 * np.exp(-(beat_phase % 1.0) * 28.0)) * t)
+    bass = 0.24 * bass_env * np.sin(2.0 * np.pi * np.cumsum(bass_freq) / SR)
+
+    # Playful marimba / synth eighth-note arpeggios matching C, G, Am, F
+    eighth_idx = (np.floor(beat_phase * 2.0).astype(np.int64)) % 8
+    c_arp = np.array([523.25, 659.25, 783.99, 1046.50, 783.99, 659.25, 783.99, 659.25], dtype=np.float32)
+    g_arp = np.array([392.00, 493.88, 587.33, 783.99, 587.33, 493.88, 587.33, 493.88], dtype=np.float32)
+    a_arp = np.array([440.00, 523.25, 659.25, 880.00, 659.25, 523.25, 659.25, 523.25], dtype=np.float32)
+    f_arp = np.array([349.23, 440.00, 523.25, 698.46, 523.25, 440.00, 523.25, 440.00], dtype=np.float32)
+    arp_freq = np.where(
+        bar_idx == 0,
+        c_arp[eighth_idx],
+        np.where(bar_idx == 1, g_arp[eighth_idx], np.where(bar_idx == 2, a_arp[eighth_idx], f_arp[eighth_idx])),
+    ).astype(np.float32)
+    arp_env = np.exp(-((beat_phase * 2.0) % 1.0) * 9.0)
+    arp_phase = 2.0 * np.pi * np.cumsum(arp_freq) / SR
+    marimba = 0.16 * arp_env * (np.sin(arp_phase) + 0.25 * np.sin(2.0 * arp_phase))
+
+    # Crisp offbeat shaker / hi-hat pulse
+    rng = np.random.default_rng(108)
+    hat_noise = bandpass_fft(rng.standard_normal(n).astype(np.float32), 6200.0, 12500.0)
+    offbeat = ((beat_phase + 0.5) % 1.0)
+    hat_env = np.exp(-offbeat * 36.0)
+    hat = 0.08 * hat_env * hat_noise
+
+    # Warm sunny major pad
+    pad_root = np.where(
+        bar_idx == 0, 261.63, np.where(bar_idx == 1, 196.00, np.where(bar_idx == 2, 220.00, 174.61))
+    ).astype(np.float32)
+    pad_third = np.where(
+        bar_idx == 0, 329.63, np.where(bar_idx == 1, 246.94, np.where(bar_idx == 2, 261.63, 220.00))
+    ).astype(np.float32)
+    pad = (
+        0.065 * np.sin(2.0 * np.pi * np.cumsum(pad_root) / SR)
+        + 0.055 * np.sin(2.0 * np.pi * np.cumsum(pad_third) / SR)
+    )
+
+    bed = kick + bass + marimba + hat + pad
+
+    fade_in = min(n // 4, int(0.5 * SR))
+    fade_out = min(n // 4, int(1.4 * SR))
+    bed[:fade_in] *= np.linspace(0.0, 1.0, fade_in, dtype=np.float32)
+    bed[-fade_out:] *= np.linspace(1.0, 0.0, fade_out, dtype=np.float32)
+
+    peak = float(np.max(np.abs(bed))) or 1.0
+    return (bed / peak * 0.72).astype(np.float32)
+
+
 def sfx_sub_boom() -> np.ndarray:
     dur = 1.15
     n = int(dur * SR)
@@ -221,6 +284,38 @@ def sfx_fanfare() -> np.ndarray:
     return (sig / peak * 0.72).astype(np.float32)
 
 
+def sfx_pop() -> np.ndarray:
+    """Playful rising pitch pop when advancing to the next wheel letter."""
+    dur = 0.16
+    n = int(dur * SR)
+    t = np.linspace(0, dur, n, endpoint=False, dtype=np.float32)
+    freq = 440.0 + 520.0 * (1.0 - np.exp(-t * 22.0))
+    phase = 2.0 * np.pi * np.cumsum(freq) / SR
+    env = np.clip(t / 0.008, 0.0, 1.0) * np.exp(-t * 24.0)
+    sig = np.sin(phase) * env
+    peak = float(np.max(np.abs(sig))) or 1.0
+    return (sig / peak * 0.65).astype(np.float32)
+
+
+def sfx_wrong_funny() -> np.ndarray:
+    """Comical descending two-tone TV game show 'bzz-bzz' for wrong answers."""
+    dur = 0.56
+    n = int(dur * SR)
+    t = np.linspace(0, dur, n, endpoint=False, dtype=np.float32)
+    sig = np.zeros(n, dtype=np.float32)
+    for start, f1, f2, tone_dur in [(0.0, 260.0, 210.0, 0.22), (0.24, 195.0, 132.0, 0.30)]:
+        dt = np.maximum(0.0, t - start)
+        active = ((t >= start) & (t < start + tone_dur)).astype(np.float32)
+        freq = f1 + (f2 - f1) * np.clip(dt / tone_dur, 0.0, 1.0)
+        phase = 2.0 * np.pi * np.cumsum(freq) / SR
+        raw = 0.55 * np.sign(np.sin(phase)) + 0.45 * np.sin(phase)
+        env = active * np.clip(dt / 0.012, 0.0, 1.0) * np.exp(-dt * 4.8)
+        sig += raw * env
+    sig = bandpass_fft(sig.astype(np.float32), 110.0, 1450.0)
+    peak = float(np.max(np.abs(sig))) or 1.0
+    return (sig / peak * 0.68).astype(np.float32)
+
+
 def place(track: np.ndarray, clip: np.ndarray, start_sec: float, gain: float = 1.0) -> None:
     start_idx = max(0, int(round(start_sec * SR)))
     if start_idx >= len(track):
@@ -248,7 +343,12 @@ def main() -> None:
     audio_dir = ep_dir / "audio"
     audio_dir.mkdir(parents=True, exist_ok=True)
 
-    bgm = make_gameshow_bgm(total_dur) if bgm_style == "gameshow" else make_bgm_bed(total_dur)
+    if bgm_style == "fun-gameshow":
+        bgm = make_fun_gameshow_bgm(total_dur)
+    elif bgm_style == "gameshow":
+        bgm = make_gameshow_bgm(total_dur)
+    else:
+        bgm = make_bgm_bed(total_dur)
     bgm_path = audio_dir / "bgm_bed.wav"
     sf.write(str(bgm_path), bgm, SR)
 
@@ -284,6 +384,18 @@ def main() -> None:
             for k in range(3):
                 place(sfx_track, sfx_tick(), cursor + setup_dur + (k * countdown_sec / 3.0), gain=0.85)
             place(sfx_track, sfx_fanfare(), cursor + setup_dur + countdown_sec, gain=0.80)
+        elif stype == "passaparola-wheel":
+            setup_dur = float(scene.get("setupDurSec", scene_dur * 0.42))
+            countdown_sec = float(scene.get("countdownSec", 1.8))
+            place(sfx_track, sfx_pop(), cursor + 0.02, gain=0.80)
+            for k in range(3):
+                place(sfx_track, sfx_tick(), cursor + setup_dur + (k * countdown_sec / 3.0), gain=0.82)
+            reveal_t = cursor + setup_dur + countdown_sec
+            if scene.get("outcome") == "correct":
+                place(sfx_track, sfx_fanfare(), reveal_t, gain=0.82)
+                place(sfx_track, sfx_ding(), reveal_t + 0.12, gain=0.58)
+            else:
+                place(sfx_track, sfx_wrong_funny(), reveal_t, gain=0.85)
         elif stype == "lingo-word":
             setup_dur = float(scene.get("setupDurSec", scene_dur * 0.44))
             countdown_sec = float(scene.get("countdownSec", 3.2))
