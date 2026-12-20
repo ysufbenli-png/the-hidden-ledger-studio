@@ -13,6 +13,14 @@ on:
         required: false
         default: 'en-US-AndrewNeural'
         type: string
+      composition:
+        description: 'Remotion composition to render'
+        required: false
+        default: 'ViralShort'
+        type: choice
+        options:
+          - ViralShort
+          - DocumentaryVideo
 
 jobs:
   render-short:
@@ -57,11 +65,11 @@ jobs:
       - name: Master audio to -14 LUFS & build Remotion props
         run: python pipeline/master_audio.py "${{ inputs.episode_path }}" --studio-dir studio
 
-      - name: Render 1080x1920 Viral Short MP4 with Remotion
+      - name: Render MP4 with Remotion
         working-directory: studio
         run: |
           mkdir -p out
-          npx remotion render src/index.ts ViralShort out/short.mp4 \
+          npx remotion render src/index.ts "${{ inputs.composition || 'ViralShort' }}" out/short.mp4 \
             --props=public/current-episode.json \
             --codec=h264 \
             --crf=18 \

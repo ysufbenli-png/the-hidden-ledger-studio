@@ -1,0 +1,99 @@
+{
+  "id": "merak-sadakat-vergisi-demo",
+  "title": "Çalışkan Olan Neden Daha Az Kazanır? — Sadakat Vergisi (DEMO)",
+  "format": "longform",
+  "language": "tr",
+  "fps": 30,
+  "voice": "am_michael",
+  "edgeVoice": "tr-TR-AhmetNeural",
+  "ttsRate": "+4%",
+  "ttsPitch": "-1Hz",
+  "bgmStyle": "documentary",
+  "showCaptions": true,
+  "seriesLabel": "MERAK PAYI",
+  "scenes": [
+    {
+      "id": "demo-01-night-phone",
+      "type": "editorial-image",
+      "durationSec": 6.5,
+      "sfx": "sub-boom",
+      "imageFile": "assets/merak-demo/scene_night_phone.jpg",
+      "kicker": "23:14 · MESAİ DIŞI",
+      "headline": "Görüldü atmaya korkanlar, toplanın.",
+      "subheadline": "Yıl sonu zam masasına oturmadan önce bilmen gereken 1 gerçek.",
+      "zoomDirection": "in",
+      "narration": "Gece on birde patronun acil bakar mısın mesajına görüldü atmaya korkup bilgisayarı açanlar... bir saniye durun, toplanın."
+    },
+    {
+      "id": "demo-02-boss-msg",
+      "type": "phone-mockup",
+      "durationSec": 5.5,
+      "accent": "red",
+      "sfx": "click",
+      "appName": "PATRON · 23:14",
+      "badge": "YENİ MESAJ",
+      "headline": "“Acil bakar mısın?”",
+      "priceTag": "00:00 TL",
+      "subline": "Ek mesai ücreti: Yok. Ama “aileyiz”!",
+      "alertText": "YIL SONU ZAM GERÇEĞİ",
+      "narration": "Sana canını biraz sıkacak ama bu yıl sonu cebini kurtaracak bir şey söyleyeyim mi?"
+    },
+    {
+      "id": "demo-03-split-gap",
+      "type": "split-compare",
+      "durationSec": 6.5,
+      "accent": "gold",
+      "sfx": "whoosh",
+      "title": "AYNI OFİS · AYNI İŞ · FARKLI MAAŞ",
+      "leftTitle": "3 YILDIR BURADA",
+      "leftValue": "SEN",
+      "leftDetail": "Yazıcı şifresini bile hâlâ sen veriyorsun",
+      "rightTitle": "YENİ GELDİ",
+      "rightValue": "+%30",
+      "rightDetail": "Piyasa fiyatından işe alım bütçesiyle girdi",
+      "narration": "Senden iki yıl sonra işe giren ve hâlâ yazıcının şifresini sana soran o yeni arkadaş var ya... senden daha fazla maaş alıyor olabilir."
+    },
+    {
+      "id": "demo-04-loyalty-tax",
+      "type": "hook-title",
+      "durationSec": 6.0,
+      "accent": "red",
+      "sfx": "sub-boom",
+      "kicker": "GÖRÜNMEZ KURAL",
+      "headline": "SADAKAT VERGİSİ",
+      "subheadline": "Seni sevmedikleri için değil. Nasıl olsa gitmez diye düşündükleri için!",
+      "narration": "Hayır, seni sevmedikleri için değil. Tam tersine, seni çok sevdikleri için! Bunun ekonomide çok net bir adı var: Sadakat Vergisi."
+    },
+    {
+      "id": "demo-05-two-pockets",
+      "type": "editorial-image",
+      "durationSec": 7.5,
+      "sfx": "whoosh",
+      "imageFile": "assets/merak-demo/scene_two_pockets.jpg",
+      "kicker": "ŞİRKET MUHASEBESİ",
+      "headline": "İki cepli pantolon taktiği",
+      "subheadline": "Sol cep: Zam Bütçesi (dar). Sağ cep: Yeni İşe Alım (dipsiz kuyu).",
+      "zoomDirection": "out",
+      "narration": "Bir şirketin muhasebesi aslında iki cepli pantolon gibidir. Sol cep Zam Bütçesi, dardır. Sağ cep Yeni İşe Alım Bütçesi, dipsiz kuyu gibidir!"
+    },
+    {
+      "id": "demo-06-salary-chart",
+      "type": "animated-chart",
+      "durationSec": 7.5,
+      "accent": "gold",
+      "sfx": "whoosh",
+      "chartType": "bar",
+      "title": "3 Yılda Açılan Maaş Makası",
+      "unitPrefix": "",
+      "unitSuffix": "%",
+      "callout": "Aynı koltukta sadık kalmanın görünmez faturası",
+      "data": [
+        { "label": "1. Yıl", "value": 100 },
+        { "label": "2. Yıl (Sen)", "value": 106 },
+        { "label": "3. Yıl (Sen)", "value": 112 },
+        { "label": "Yeni Gelen", "value": 138, "highlight": true }
+      ],
+      "narration": "Yani aynı masada üç yıl sadık kalmanın ödülü çoğu zaman teşekkür belgesi değil, sessizce ödediğin bir Sadakat Vergisi olur."
+    }
+  ]
+}

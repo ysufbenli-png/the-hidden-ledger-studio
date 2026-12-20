@@ -228,6 +228,15 @@ export const PressOneButtonSceneSchema = BaseSceneSchema.extend({
   setupDurSec: z.number().optional(),
 });
 
+export const EditorialImageSceneSchema = BaseSceneSchema.extend({
+  type: z.literal('editorial-image'),
+  imageFile: z.string().min(1),
+  kicker: z.string().optional(),
+  headline: z.string().min(1),
+  subheadline: z.string().optional(),
+  zoomDirection: z.enum(['in', 'out']).default('in').optional(),
+});
+
 export const SceneSchema = z.discriminatedUnion('type', [
   HookTitleSceneSchema,
   KineticStatSceneSchema,
@@ -245,6 +254,7 @@ export const SceneSchema = z.discriminatedUnion('type', [
   DealOrTrapSceneSchema,
   SplitOrStealSceneSchema,
   PressOneButtonSceneSchema,
+  EditorialImageSceneSchema,
 ]);
 
 export const WordTimestampSchema = z.object({
@@ -257,6 +267,7 @@ export const EpisodeStoryboardSchema = z.object({
   id: z.string().min(1),
   title: z.string().min(1),
   format: z.enum(['short', 'longform']),
+  language: z.string().default('en').optional(),
   fps: z.number().int().min(24).max(60).default(30),
   voice: z.string().default('am_michael'),
   edgeVoice: z.string().optional(),

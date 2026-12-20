@@ -38,6 +38,7 @@ def main() -> None:
     parser = argparse.ArgumentParser()
     parser.add_argument("episode_dir")
     parser.add_argument("--model", default="base.en")
+    parser.add_argument("--language", default="", help="Override language code (defaults to storyboard.language or 'en')")
     args = parser.parse_args()
 
     ep_dir = Path(args.episode_dir).resolve()
@@ -48,11 +49,22 @@ def main() -> None:
         print(f"ERROR: Missing {wav_path}", file=sys.stderr)
         sys.exit(1)
 
+    lang = args.language.strip()
+    if not lang and resolved_path.exists():
+        sb_meta = json.loads(resolved_path.read_text(encoding="utf-8"))
+        lang = str(sb_meta.get("language", "en")).strip() or "en"
+    if not lang:
+        lang = "en"
+
+    model_name = args.model
+    if lang != "en" and model_name.endswith(".en"):
+        model_name = model_name[:-3]  # e.g. base.en -> multilingual base
+
     from faster_whisper import WhisperModel  # type: ignore
 
-    print(f"Running faster-whisper ({args.model}, cpu/int8) on {wav_path.name}...")
-    model = WhisperModel(args.model, device="cpu", compute_type="int8")
-    segments, _ = model.transcribe(str(wav_path), language="en", word_timestamps=True)
+    print(f"Running faster-whisper ({model_name}, lang={lang}, cpu/int8) on {wav_path.name}...")
+    model = WhisperModel(model_name, device="cpu", compute_type="int8")
+    segments, _ = model.transcribe(str(wav_path), language=lang, word_timestamps=True)
 
     words: list[dict] = []
     for seg in segments:

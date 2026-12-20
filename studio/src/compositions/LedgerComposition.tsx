@@ -19,6 +19,7 @@ import { PassaparolaWheel } from '../components/PassaparolaWheel';
 import { DealOrTrapCard } from '../components/DealOrTrapCard';
 import { SplitOrStealCard } from '../components/SplitOrStealCard';
 import { PressOneButtonCard } from '../components/PressOneButtonCard';
+import { EditorialImage } from '../components/EditorialImage';
 import { WordSyncedCaptions } from '../components/WordSyncedCaptions';
 
 const SEAMLESS_STAGE_TYPES = new Set([
@@ -73,6 +74,8 @@ function renderScene(
       return <SplitOrStealCard {...scene} isShort={isShort} />;
     case 'press-one-button':
       return <PressOneButtonCard {...scene} isShort={isShort} />;
+    case 'editorial-image':
+      return <EditorialImage {...scene} isShort={isShort} />;
   }
 }
 
@@ -122,7 +125,7 @@ export const LedgerComposition: React.FC<{ storyboard: EpisodeStoryboard; isShor
               bgmStyle={storyboard.bgmStyle}
               noFadeIn={isSeamless && prevIsSame}
               noFadeOut={isSeamless && nextIsSame}
-              staticCamera={isSeamless}
+              staticCamera={scene.type === 'editorial-image' || isSeamless}
             >
               {renderScene(scene, isShort, storyboard.bgmStyle, priorStatesSnapshot)}
             </SceneWrapper>
