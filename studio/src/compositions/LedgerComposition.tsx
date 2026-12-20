@@ -62,7 +62,7 @@ export const LedgerComposition: React.FC<{ storyboard: EpisodeStoryboard; isShor
 
   return (
     <AbsoluteFill>
-      <FilmBackdrop isShort={isShort} />
+      <FilmBackdrop isShort={isShort} bgmStyle={storyboard.bgmStyle} />
 
       {scheduled.map(({ scene, index, from, durationInFrames }) => (
         <Sequence key={scene.id} from={from} durationInFrames={durationInFrames}>
